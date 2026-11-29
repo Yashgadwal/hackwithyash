@@ -1,162 +1,172 @@
 {
   "branding": {
-    "siteName": "TrackMaster Academy",
-    "tagline": "Smartphone Security, Digital Privacy & Anti-Fraud Masterclass",
+    "siteName": "TrackMaster",
+    "tagline": "",
     "logoUrl": "images/trackmaster_tool_logo.png",
     "ctaLink": "https://pages.razorpay.com/pl_S9MzxZBz4DDAg6/view",
-    "ctaText": "Enroll Now — Instant Access",
-    "whatsappUrl": "https://wa.me/919111814338?text=Hello+I+want+to+enroll+in+TrackMaster+Security+Course",
+    "ctaText": "Details Dekhein",
+    "whatsappUrl": "https://wa.me/919111814338?text=I+need+this+tool",
     "instagramUrl": "https://www.instagram.com/trackmastertool"
   },
   "hero": {
-    "badge": "100% Certified Digital Learning • Hindi Video Masterclass & E-Book Bundle",
-    "headline": "Apne Smartphone Aur Personal Data Ko Cyber Threats & Fraud Se Surakshit Banayein",
-    "subheading": "Complete Smartphone Security, Privacy Hardening & Anti-Phishing Masterclass. Seekhein WhatsApp security settings, anti-theft GPS setup, malicious app detection aur online banking scam protection aasan Hindi guides ke sath.",
-    "primaryCtaText": "Enroll Now — Get Instant Access",
-    "secondaryCtaText": "Course Modules Dekhein",
-    "trustBadge1": "100% Verified Digital Learning",
-    "trustBadge2": "Android Aur iPhone Dono Ke Liye",
-    "trustBadge3": "Lifetime Access • One-Time Payment",
+    "badge": "100% Easy Setup • Kisi Technical Gyan Ki Zaroorat Nahi",
+    "headline": "Apne Bachchon Aur Family Ki Suraksha Ke Liye Best Parental Control Tool",
+    "subheading": "Parivar ki digital suraksha sunishchit karein. WhatsApp notifications, live family location aur device safety activity dashboard par dekhein — 100% aasan Hindi guide ke sath.",
+    "primaryCtaText": "Details Dekhein — Aage Badhein",
+    "secondaryCtaText": "Video Demos Dekhein",
+    "trustBadge1": "Koi App Download Nahi Karni",
+    "trustBadge2": "Android Aur iPhone Dono Par Support",
+    "trustBadge3": "Ek Baar Payment • Lifetime Access",
     "youtubeVideoUrl": "https://www.youtube.com/embed/WjmrgO-tGtc?rel=0&modestbranding=1"
   },
   "benefits": [
     {
-      "title": "Smartphone Security & Threat Defense",
-      "desc": "Apne phone ke dangerous permissions, background spyware aur unauthorized apps ko detect karke clean karne ka practical guide."
+      "title": "WhatsApp & Messages",
+      "desc": "WhatsApp ki sabhi chat, photos aur messages apne phone par saaf-saaf dekhein."
     },
     {
-      "title": "WhatsApp & Social Privacy Hardening",
-      "desc": "WhatsApp, Instagram aur social accounts me 2-Step Verification, privacy locks aur account takeover se bachne ke complete settings."
+      "title": "Live Location & Map",
+      "desc": "Family member is waqt kahan hain aur kahan ja rahe hain, Google Map par live dekhein."
     },
     {
-      "title": "Anti-Theft GPS & Lost Phone Setup",
-      "desc": "Google Find My Device aur Apple Find My ko setup karein taaki phone chori ya kho jane par turant locate aur data erase kiya ja sake."
+      "title": "Call Details & History",
+      "desc": "Kisse baat hui, kitni der baat hui, aur kab call aayi, poori call list aur sath hi kya baat huyi puri jankari milegi ismein"
     },
     {
-      "title": "Online Fraud & Scam Call Protection",
-      "desc": "Fake lottery calls, phishing SMS links, OTP frauds aur financial scams se bachne ke certified safety methods aur checklists."
+      "title": "Lifetime Access",
+      "desc": "Koi monthly subscription ya mahine ka recharge nahi. Ek baar lijiye aur hamesha ke liye use kijiye."
     }
   ],
   "howItWorks": [
     {
       "step": "1",
       "badge": "Aapko Kya Karna Hai",
-      "title": "Enroll In Masterclass",
+      "title": "Details Enter Karein",
       "timeBadge": "Sirf 30 seconds lagte hain",
-      "desc": "Enroll now par click karein aur Razorpay ke 100% safe gateway (UPI, Card, NetBanking) ke madhyam se secure payment complete karein."
+      "desc": "Niche diye gaye button par click karein aur aage badhein. Sirf zaroori number ya ID enter karein. Kisi doosre ke phone ko hath lagane ki zaroorat nahi."
     },
     {
       "step": "2",
-      "badge": "Delivery System",
-      "title": "Instant Access Delivered",
-      "timeBadge": "Instant 5-Minute Delivery",
-      "desc": "Payment confirm hote hi turant aapke registered Email aur WhatsApp par masterclass dashboard access link aur PDF checklists bhej di jaati hain."
+      "badge": "System Kaise Kaam Karta Hai",
+      "title": "Secure Auto Connect",
+      "timeBadge": "100% Private & Safe",
+      "desc": "Hamara secure system family device monitoring ke liye remote network connection banata hai. Yeh bilkul surakshit aur prabhavi tareeqe se hota hai."
     },
     {
       "step": "3",
       "badge": "Aapko Kya Milega",
-      "title": "Watch & Secure Devices",
-      "timeBadge": "Lifetime Access Anywhere",
-      "desc": "Apne mobile par step-by-step aasan Hindi video modules dekhein aur apne smartphone aur parivar ke devices ko cyber-secure banayein."
+      "title": "Dashboard Par Dekhein",
+      "timeBadge": "Apne mobile par kabhi bhi dekhein",
+      "desc": "Aapko ek aasan dashboard (Tool) link milta hai. Apne phone par open karein aur family location, screen alerts aur safety details aaram se dekhein."
     }
   ],
   "videos": {
     "youtube": "https://www.youtube.com/embed/WjmrgO-tGtc?rel=0&modestbranding=1",
     "whatsapp": {
-      "title": "Module 1: WhatsApp Privacy & Security Settings",
-      "url": "videos/whatsapp%20h.mp4",
-      "desc": "WhatsApp 2-Step Verification, chat backup encryption aur privacy controls setup."
+      "title": "WhatsApp Demo",
+      "url": "videos/whatsapp h.mp4",
+      "desc": "WhatsApp chat, messages aur media mirroring demo."
     },
     "location": {
-      "title": "Module 2: Anti-Theft GPS & Lost Device Tracking",
-      "url": "videos/location%20tracker.mp4",
-      "desc": "Official Google & Apple Find My Device setup guide to locate lost phones."
+      "title": "Location Tracker Demo",
+      "url": "videos/location tracker.mp4",
+      "desc": "Live real-time location aur travel route history."
     },
     "social": {
-      "title": "Module 3: Social Media Privacy & Scam Defense",
-      "url": "videos/all%20social%20media.mp4",
-      "desc": "Instagram, Facebook privacy settings audit aur account takeover protection."
+      "title": "All Social Media Demo",
+      "url": "videos/all social media.mp4",
+      "desc": "Instagram, Facebook, Snapchat aur chat notifications."
     },
     "advance": {
-      "title": "Module 4: Android App Permissions & Threat Scanner",
-      "url": "videos/advance%20mobile%20access.mp4",
-      "desc": "Hidden background apps, unauthorized access aur permission audit masterclass."
+      "title": "Advance Mobile Access",
+      "url": "videos/advance mobile access.mp4",
+      "desc": "Call logs, SMS, phone settings aur silent remote access."
     },
     "fullPhone": {
-      "title": "Module 5: Digital Wellbeing & Screen Protection",
-      "url": "videos/full%20phone%20access.mp4",
-      "desc": "Family digital wellbeing, safe browsing habits aur online security masterclass."
+      "title": "Full Phone Access",
+      "url": "videos/full phone access.mp4",
+      "desc": "Poora phone control, screen preview aur complete monitoring demo."
+    },
+    "calls": {
+      "title": "Location Tracker Demo",
+      "url": "videos/location tracker.mp4",
+      "desc": "Live real-time location aur travel route history."
+    },
+    "camera": {
+      "title": "Advance Mobile Access",
+      "url": "videos/advance mobile access.mp4",
+      "desc": "Call logs, SMS, phone settings aur silent remote access."
     },
     "guide1": {
-      "title": "Module 4: Android App Permissions & Threat Scanner",
-      "url": "videos/advance%20mobile%20access.mp4"
+      "title": "Step 1 Guide: Setup Kaise Karein",
+      "url": "videos/advance mobile access.mp4"
     },
     "guide2": {
-      "title": "Module 5: Digital Wellbeing & Device Protection",
-      "url": "videos/full%20phone%20access.mp4"
+      "title": "Step 2 Guide: Dashboard Kaise Chalayein",
+      "url": "videos/full phone access.mp4"
     },
     "testimonial1": {
-      "text": "\"Course ke video steps follow karke maine apne phone ki security aur WhatsApp privacy ko lock kar liya. Bahut informative guide hai.\"",
-      "url": "videos/testimonial%201.mp4"
+      "text": "\"Bina kisi dikkat ke 2 minute mein connect ho gaya. Bahut hi easy tool hai.\"",
+      "url": "videos/testimonial 1.mp4"
     },
     "testimonial2": {
-      "text": "\"Anti-theft GPS setup aur scam call protection tricks bahut helpful hain. Har mobile user ko yeh zaroor seekhna chahiye.\"",
-      "url": "videos/testimonial%202.mp4"
+      "text": "\"Live location aur calls dono saaf dikhti hain. Parivar ki safety ke liye best hai.\"",
+      "url": "videos/testimonial 2.mp4"
     },
     "testimonial3": {
-      "text": "\"Hindi bhasha me itna aasan cybersecurity masterclass pehli baar dekha. PDF checklist bhi sath me mili jo bahut useful hai.\"",
-      "url": "videos/testimonial%203.mp4"
+      "text": "\"Maine pehli baar aisa tool use kiya aur mujhe koi mushkil nahi aayi. Video guide bahut acchi hai.\"",
+      "url": "videos/testimonial 3.mp4"
     }
   },
   "pricing": {
-    "badge": "Complete Digital Learning Bundle",
-    "planName": "TrackMaster Complete Security & Privacy Masterclass",
-    "subtitle": "5 HD Video Modules, Security Checklists & Lifetime Updates",
-    "price": "499",
-    "priceNote": "One-Time Fee • Lifetime Access • No Subscriptions",
+    "badge": "All-in-One Complete Pack",
+    "planName": "TrackMaster Complete Lifetime License",
+    "subtitle": "Poore features aur Hindi video guide ke sath",
+    "price": "1,999",
+    "priceNote": "One-Time Payment • No Monthly Fees",
     "features": [
-      "Complete 5-Module HD Video Masterclass in Hindi",
-      "Smartphone Security & Permission Audit Checklist (PDF)",
-      "WhatsApp & Social Media Privacy Defense Playbook",
-      "Official Anti-Theft GPS & Lost Phone Setup Video Walkthrough",
-      "Lifetime Masterclass Access & Regular Updates",
-      "Dedicated WhatsApp Support for Doubts & Guidance"
+      "WhatsApp chats, messages aur photos access",
+      "Live Location aur map par safar ki jankari",
+      "Call history, incoming & outgoing details",
+      "Android aur Apple iPhone dono par support",
+      "Step-by-step Hindi video guide",
+      "Dedicated WhatsApp customer support"
     ],
-    "buttonText": "Enroll Now — Instant Access (₹499)"
+    "buttonText": "Aage Badhein — Details Dekhein (₹1,999)"
   },
   "faqs": [
     {
-      "question": "1. Kya is course ke liye mujhe kisi technical computer knowledge ki zaroorat hai?",
-      "answer": "Bilkul nahi. Yeh masterclass aasan Hindi bhasha me design ki gayi hai jisme step-by-step mobile screen dikha kar sikhaya gaya hai. Koi bhi vyakti 10-15 minute me asaani se follow kar sakta hai."
+      "question": "1. Kya iske liye mujhe computer ya technical knowledge hona zaroori hai?",
+      "answer": "Bilkul nahi. Is tool ko khaaskar aise logon ke liye design kiya gaya hai jinhe technical cheezon ki zyada jankari nahi hoti. Aapko bas step-by-step aasan Hindi video dekh kar follow karna hai. 10 minute mai aap sab sikh jaaoge"
     },
     {
-      "question": "2. Payment ke baad mujhe course access kaise prapt hoga?",
-      "answer": "Razorpay par payment complete hote hi 5 minute ke bheetar aapke registered Email aur WhatsApp number par masterclass dashboard access link aur downloadable PDF checklists bhej di jaati hain."
+      "question": "2. Kya samne wale ke phone mein koi software ya app download karni padegi?",
+      "answer": "Nahi, isme kisi complicated installation ki zaroorat nahi hoti. Yeh remote network connection ke zariye safe family dashboard par jankari dikhata hai."
     },
     {
-      "question": "3. Kya yeh training Android aur iPhone dono users ke liye upyogi hai?",
-      "answer": "Haan, is course me Android aur Apple iOS dono platforms ke liye privacy settings, anti-theft setup aur security precautions practical tareeqe se samjhaye gaye hain."
+      "question": "3. Kya yeh tool Android aur iPhone dono par kaam karega?",
+      "answer": "Haan, yeh tool sabhi Android, Iphone aur Laptop per poori tarah se kaam karta hai."
     },
     {
-      "question": "4. Kya ₹499 ke baad koi aur extra monthly ya recurring charges hain?",
-      "answer": "Nahi, yeh ek-baar ka one-time fee hai. Isme koi monthly ya renewal charges nahi hain. Aapko lifetime access aur bhavishya me aane wale security guides free milte hain."
+      "question": "4. Kya ₹1,999 ke baad koi aur extra monthly charges honge?",
+      "answer": "Nahi, koi bhi chhupa hua monthly ya yearly charge nahi hai. Yeh ek baar ka payment hai (One-Time Payment), jisse aapko lifetime access milta hai."
     },
     {
-      "question": "5. Agar mujhe security setup me koi doubt ho toh kya support milega?",
-      "answer": "Haan, hamari dedicated support team WhatsApp (+91 9111814338) aur Email (technicalyg@gmail.com) par uplabdh hai jahan aap direct help le sakte hain."
+      "question": "5. Access kitni der mein milta hai aur shuru kaise karna hai?",
+      "answer": "Jaise hi aap payment complete karte hain, aapko turant access link aur video tutorial mil jata hai. Aap turant usi waqt shuru kar sakte hain. 10  minute k andar aap pura kaam kar skte hai"
     },
     {
-      "question": "6. TrackMaster ki refund policy kya hai?",
-      "answer": "Hum 7 din ki money-back guarantee pradan karte hain. Yadi aapko masterclass content ya access link me koi takniki samasya aati hai, toh aap support par sampark karke full refund request kar sakte hain."
+      "question": "6. Agar mujhe koi pareshani aaye toh kya customer support milega?",
+      "answer": "Haan, hamari dedicated support team WhatsApp par available hai. Aap kabhi bhi message karke setup mein help le sakte hain."
     }
   ],
   "finalCta": {
-    "title": "Apne Smartphone Ko Aaj Hi Cyber-Secure Banayein — TrackMaster Academy",
-    "desc": "Special discount offer me sirf ₹499 me complete security masterclass paayein. Apne personal data, banking aur family devices ko online fraud se surakshit rakhein.",
-    "buttonText": "Enroll Now — Start Learning"
+    "title": "Apne Parivar Ki Digital Suraksha Sunishchit Karein — TrackMaster Family Safety",
+    "desc": "Sirf ₹1,999 mein lifetime parental control license paayein. Apne bachchon aur parivar ko cyber threats aur online dangers se surakshit rakhein.",
+    "buttonText": "Abhi Access Paayein — Shuru Karein"
   },
   "footer": {
-    "disclaimer": "Disclaimer: TrackMaster ek online digital security training aur educational platform hai jo safe digital practices, smartphone self-audit aur privacy protection sikhata hai. Yeh kisi bhi anadhikrit surveillance ya third-party monitoring ka samarthan nahi karta.",
-    "copyright": "© 2026 TrackMaster Academy. All rights reserved."
+    "disclaimer": "Disclaimer: TrackMaster ek parental control aur family digital safety software hai. Yeh minor bachchon ki dekhbhal aur consent-based device tracking ke liye banaya gaya hai. Sabhi lagu kanoono aur niyamawali ke anusaar hi upayog karein.",
+    "copyright": "© 2026 TrackMaster Tool. Sabhi adhikar surakshit hain."
   }
 }

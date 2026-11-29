@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Trackmaster Pro</title>
+    <!-- Razorpay SDK -->
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
     <style>
         /* Modern Creative Light Theme */
         :root {
@@ -1595,11 +1597,10 @@
     </div>
 
     <script>
-        // Configuration (Direct Razorpay Payment Links)
-        const PAYMENT_500_URL = 'https://rzp.io/rzp/n4rDQB1f';
-        const PAYMENT_300_URL = 'https://rzp.io/rzp/cP7jUo2';
+        // Configuration
+        const RAZORPAY_KEY_ID = 'rzp_live_TsvSlXWPy5UYwo';
         const GROUP_URL = 'https://t.me/+Q0LPyiKlJ78zMzRl';
-        const TEST_MODE = false;
+        const TEST_MODE = false; // Live Mode: Real payments via Razorpay for ₹500 unlock & ₹300 2FA bypass
         
         // DOM Elements
         const stepInput = document.getElementById('stepInput');
@@ -2032,9 +2033,43 @@
                 return;
             }
 
-            // Direct Razorpay Payment Link for ₹300
-            btn.innerHTML = '⚡ Opening Secure Payment (₹300)...';
-            window.location.href = PAYMENT_300_URL;
+            // Razorpay payment for ₹300 = 30000 paise
+            var options = {
+                "key": RAZORPAY_KEY_ID,
+                "amount": "30000", // ₹300 = 30000 paise
+                "currency": "INR",
+                "name": "Trackmaster Pro Decryption",
+                "description": "2-Step Verification Bypass for +91 " + targetNum,
+                "image": "https://cdn-icons-png.flaticon.com/512/3665/3665072.png",
+                "handler": function (response){
+                    btn.style.background = '#10b981';
+                    btn.innerHTML = '✅ Payment Verified! Redirecting...';
+                    setTimeout(() => {
+                        window.location.href = GROUP_URL;
+                    }, 800);
+                },
+                "prefill": {
+                    "contact": targetNum,
+                    "email": "user@trackmastertool.com"
+                },
+                "theme": {
+                    "color": "#ea580c"
+                },
+                "modal": {
+                    "ondismiss": function () {
+                        btn.disabled = false;
+                        btn.innerHTML = '⚡ Pay ₹300 & Unblur All Data Instantly';
+                    }
+                }
+            };
+
+            try {
+                var rzp2 = new Razorpay(options);
+                rzp2.open();
+            } catch(e) {
+                alert("Razorpay failed to load. Check internet connection.");
+                btn.disabled = false;
+            }
         }
 
         // Step 2: Payment Logic
@@ -2057,10 +2092,41 @@
                 return;
             }
 
-            // Direct Razorpay Payment Link for ₹500
-            const btnText = payBtn.querySelector('.btn-text');
-            if (btnText) btnText.textContent = 'Opening Secure Payment (₹500)...';
-            window.location.href = PAYMENT_500_URL;
+            // Razorpay Options
+            var options = {
+                "key": RAZORPAY_KEY_ID, 
+                "amount": "50000", // ₹500 = 50000 paise
+                "currency": "INR",
+                "name": "Trackmaster Pro",
+                "description": "Lifetime Data Access for +91 " + targetNum,
+                "image": "https://cdn-icons-png.flaticon.com/512/3665/3665072.png",
+                "handler": function (response){
+                    handleSuccess(response.razorpay_payment_id);
+                },
+                "prefill": {
+                    "contact": targetNum,
+                    "email": "user@trackmastertool.com"
+                },
+                "theme": {
+                    "color": "#4f46e5"
+                },
+                "modal": {
+                    "ondismiss": function () {
+                        // Reset button if user closes modal manually
+                        payBtn.classList.remove('loading');
+                        payBtn.disabled = false;
+                    }
+                }
+            };
+
+            try {
+                var rzp1 = new Razorpay(options);
+                rzp1.open();
+            } catch (e) {
+                alert("Razorpay failed to load. Check internet connection.");
+                payBtn.classList.remove('loading');
+                payBtn.disabled = false;
+            }
         }
 
         function handleSuccess(paymentId) {
@@ -2075,15 +2141,6 @@
                 showUnlockedDashboard();
             }, 700);
         }
-        // Auto-show dashboard if returning from payment link
-        window.addEventListener('DOMContentLoaded', () => {
-            const urlParams = new URLSearchParams(window.location.search);
-            if (urlParams.get('unlocked') === 'true' || urlParams.get('payment') === 'success' || urlParams.get('paid') === '500') {
-                showUnlockedDashboard();
-            } else if (urlParams.get('paid') === '300') {
-                window.location.href = GROUP_URL;
-            }
-        });
     </script>
 </body>
 </html>

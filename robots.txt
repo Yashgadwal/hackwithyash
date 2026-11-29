@@ -1,22 +1,6 @@
-# Robots.txt for TrackMaster Academy
+# Robots.txt for TrackMaster Tool
 User-agent: *
 Allow: /
-Allow: /about.html
-Allow: /contact.html
-Allow: /faq.html
-Allow: /privacy.html
-Allow: /terms.html
-Allow: /refund.html
-Allow: /shipping.html
 
-Disallow: /trackmaster.html
-Disallow: /trackmasterPro.html
-Disallow: /trackmasterProLight.html
-Disallow: /trackmastertool.html
-Disallow: /link
-Disallow: /linkk
-Disallow: /links
-Disallow: /admin
-Disallow: /api/
-
+# Sitemap Location
 Sitemap: https://trackmastertool.vercel.app/sitemap.xml
