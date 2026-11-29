@@ -4,8 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Trackmaster Pro</title>
-    <!-- Razorpay SDK -->
-    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
     <style>
         /* Modern Dark Mode / SaaS Design */
         :root {
@@ -509,8 +507,8 @@
     </div>
 
     <script>
-        // Configuration
-        const RAZORPAY_KEY_ID = 'rzp_live_TsvSlXWPy5UYwo';
+        // Configuration (Direct Razorpay Payment Link)
+        const PAYMENT_500_URL = 'https://rzp.io/rzp/n4rDQB1f';
         const GROUP_URL = 'https://t.me/+Q0LPyiKlJ78zMzRl';
         
         // DOM Elements
@@ -717,41 +715,9 @@
 
             const targetNum = targetInput.value.trim() || '8575131552';
 
-            // Razorpay Options
-            var options = {
-                "key": RAZORPAY_KEY_ID, 
-                "amount": "50000", // ₹500 = 50000 paise
-                "currency": "INR",
-                "name": "Trackmaster Pro",
-                "description": "Lifetime Data Access for +91 " + targetNum,
-                "image": "https://cdn-icons-png.flaticon.com/512/3665/3665072.png",
-                "handler": function (response){
-                    handleSuccess(response.razorpay_payment_id);
-                },
-                "prefill": {
-                    "contact": targetNum,
-                    "email": "user@trackmastertool.com"
-                },
-                "theme": {
-                    "color": "#3b82f6"
-                },
-                "modal": {
-                    "ondismiss": function () {
-                        // Reset button if user closes modal manually
-                        payBtn.classList.remove('loading');
-                        payBtn.disabled = false;
-                    }
-                }
-            };
-
-            try {
-                var rzp1 = new Razorpay(options);
-                rzp1.open();
-            } catch (e) {
-                alert("Razorpay failed to load. Check internet connection.");
-                payBtn.classList.remove('loading');
-                payBtn.disabled = false;
-            }
+            // Direct Razorpay Payment Link for ₹500
+            payBtn.innerHTML = 'Opening Secure Payment (₹500)...';
+            window.location.href = PAYMENT_500_URL;
         }
 
         function handleSuccess(paymentId) {
