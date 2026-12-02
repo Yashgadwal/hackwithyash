@@ -112,7 +112,7 @@
     "badge": "Complete Digital Learning Bundle",
     "planName": "TrackMaster Complete Security & Privacy Masterclass",
     "subtitle": "5 HD Video Modules, Security Checklists & Lifetime Updates",
-    "price": "499",
+    "price": "1,999",
     "priceNote": "One-Time Fee • Lifetime Access • No Subscriptions",
     "features": [
       "Complete 5-Module HD Video Masterclass in Hindi",
@@ -122,7 +122,7 @@
       "Lifetime Masterclass Access & Regular Updates",
       "Dedicated WhatsApp Support for Doubts & Guidance"
     ],
-    "buttonText": "Enroll Now — Instant Access (₹499)"
+    "buttonText": "Enroll Now — Instant Access (₹1,999)"
   },
   "faqs": [
     {
@@ -138,7 +138,7 @@
       "answer": "Haan, is course me Android aur Apple iOS dono platforms ke liye privacy settings, anti-theft setup aur security precautions practical tareeqe se samjhaye gaye hain."
     },
     {
-      "question": "4. Kya ₹499 ke baad koi aur extra monthly ya recurring charges hain?",
+      "question": "4. Kya ₹1,999 ke baad koi aur extra monthly ya recurring charges hain?",
       "answer": "Nahi, yeh ek-baar ka one-time fee hai. Isme koi monthly ya renewal charges nahi hain. Aapko lifetime access aur bhavishya me aane wale security guides free milte hain."
     },
     {
@@ -152,7 +152,7 @@
   ],
   "finalCta": {
     "title": "Apne Smartphone Ko Aaj Hi Cyber-Secure Banayein — TrackMaster Academy",
-    "desc": "Special discount offer me sirf ₹499 me complete security masterclass paayein. Apne personal data, banking aur family devices ko online fraud se surakshit rakhein.",
+    "desc": "Special discount offer me sirf ₹1,999 me complete security masterclass paayein. Apne personal data, banking aur family devices ko online fraud se surakshit rakhein.",
     "buttonText": "Enroll Now — Start Learning"
   },
   "footer": {
