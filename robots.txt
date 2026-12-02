@@ -1,4 +1,4 @@
-# Robots.txt for TrackMaster Academy
+# Robots.txt for TrackMaster Tool
 User-agent: *
 Allow: /
 Allow: /about.html
