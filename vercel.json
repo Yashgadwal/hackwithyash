@@ -54,6 +54,42 @@
       "destination": "/trackmaster.html"
     },
     {
+      "source": "/half",
+      "destination": "/half.html"
+    },
+    {
+      "source": "/Half",
+      "destination": "/half.html"
+    },
+    {
+      "source": "/half.html",
+      "destination": "/half.html"
+    },
+    {
+      "source": "/trial",
+      "destination": "/trial.html"
+    },
+    {
+      "source": "/Trial",
+      "destination": "/trial.html"
+    },
+    {
+      "source": "/trial.html",
+      "destination": "/trial.html"
+    },
+    {
+      "source": "/blog",
+      "destination": "/blog.html"
+    },
+    {
+      "source": "/Blog",
+      "destination": "/blog.html"
+    },
+    {
+      "source": "/blog.html",
+      "destination": "/blog.html"
+    },
+    {
       "source": "/trackmasterpro",
       "destination": "/trackmasterPro.html"
     },

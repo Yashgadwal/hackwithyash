@@ -118,6 +118,12 @@ const server = http.createServer((req, res) => {
     reqUrl = '/trackmasterProLight.html';
   } else if (reqUrl.toLowerCase() === '/trackmaster' || reqUrl.toLowerCase() === '/trackmaster.html') {
     reqUrl = '/trackmaster.html';
+  } else if (reqUrl.toLowerCase() === '/half' || reqUrl.toLowerCase() === '/half.html') {
+    reqUrl = '/half.html';
+  } else if (reqUrl.toLowerCase() === '/trial' || reqUrl.toLowerCase() === '/trial.html') {
+    reqUrl = '/trial.html';
+  } else if (reqUrl.toLowerCase() === '/blog' || reqUrl.toLowerCase() === '/blog.html') {
+    reqUrl = '/blog.html';
   } else if (reqUrl.toLowerCase() === '/links' || reqUrl.toLowerCase() === '/links.html') {
     reqUrl = '/links.html';
   } else if (reqUrl.toLowerCase() === '/link' || reqUrl.toLowerCase() === '/link.html' || reqUrl.toLowerCase() === '/linkk' || reqUrl.toLowerCase() === '/linkk.html') {

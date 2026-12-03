@@ -4,11 +4,17 @@ Allow: /
 Allow: /about.html
 Allow: /contact.html
 Allow: /faq.html
+Allow: /blog.html
+Allow: /blog/
 Allow: /privacy.html
 Allow: /terms.html
 Allow: /refund.html
 Allow: /shipping.html
 
+Disallow: /half
+Disallow: /half.html
+Disallow: /trial
+Disallow: /trial.html
 Disallow: /trackmaster.html
 Disallow: /trackmasterPro.html
 Disallow: /trackmasterProLight.html
