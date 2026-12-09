@@ -18,6 +18,22 @@
       "destination": "/links.html"
     },
     {
+      "source": "/demo-videos",
+      "destination": "/demo-videos.html"
+    },
+    {
+      "source": "/Demo-videos",
+      "destination": "/demo-videos.html"
+    },
+    {
+      "source": "/demo-videos.html",
+      "destination": "/demo-videos.html"
+    },
+    {
+      "source": "/demovideos",
+      "destination": "/demo-videos.html"
+    },
+    {
       "source": "/link",
       "destination": "/link.html"
     },

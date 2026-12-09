@@ -126,6 +126,8 @@ const server = http.createServer((req, res) => {
     reqUrl = '/blog.html';
   } else if (reqUrl.toLowerCase() === '/links' || reqUrl.toLowerCase() === '/links.html') {
     reqUrl = '/links.html';
+  } else if (reqUrl.toLowerCase() === '/demo-videos' || reqUrl.toLowerCase() === '/demo-videos.html' || reqUrl.toLowerCase() === '/demovideos') {
+    reqUrl = '/demo-videos.html';
   } else if (reqUrl.toLowerCase() === '/link' || reqUrl.toLowerCase() === '/link.html' || reqUrl.toLowerCase() === '/linkk' || reqUrl.toLowerCase() === '/linkk.html') {
     reqUrl = '/link.html';
   } else if (reqUrl.toLowerCase() === '/about' || reqUrl.toLowerCase() === '/about.html') {
