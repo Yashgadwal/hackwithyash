@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Truth Track | Demo Videos &amp; Testimonials</title>
-  <meta name="description" content="Watch TrackMaster tool demo videos, setup walkthroughs, and real customer testimonial videos.">
+  <title>TrackMaster Tool | Demo Videos &amp; Testimonials</title>
+  <meta name="description" content="Watch TrackMaster Tool demo videos, 10-minute Hindi setup walkthroughs, and verified customer testimonial videos.">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Demo Videos &amp; Testimonials | The Truth Track">
-  <meta property="og:description" content="Watch live tool demo videos and verified customer testimonial videos.">
+  <meta property="og:title" content="TrackMaster Tool | Demo Videos &amp; Testimonials">
+  <meta property="og:description" content="Watch TrackMaster Tool live demo videos and verified customer testimonial videos.">
   <meta property="og:url" content="https://trackmastertool.vercel.app/demo-videos">
+  <link rel="icon" type="image/png" href="images/trackmaster_tool_logo.png">
 
   <style>
     :root {
@@ -395,7 +396,7 @@
 
     <!-- Top Navigation Bar -->
     <div class="top-bar">
-      <a href="/links" class="nav-pill-btn">
+      <a href="/link" id="backToLinksBtn" class="nav-pill-btn">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
           <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
         </svg>
@@ -412,10 +413,10 @@
 
     <!-- Header -->
     <header class="page-header">
-      <span class="brand-badge">The Truth Track • Official Video Library</span>
+      <span class="brand-badge">TrackMaster Tool • Official Video Library</span>
       <h1 class="page-title">Demo Videos &amp; Testimonials</h1>
       <p class="page-subtitle">
-        Mobile screen par dekhein tool kaise kaam karta hai aur verified customers ke reviews sunein.
+        Mobile screen par dekhein TrackMaster Tool kaise kaam karta hai aur hamare verified customers ke reviews sunein.
       </p>
       <div class="jump-pills">
         <a href="#demo-videos" class="jump-pill">Demo Videos (5)</a>
@@ -590,16 +591,16 @@
 
     <!-- Bottom CTA -->
     <div class="cta-box">
-      <h2>Ready to Get Started?</h2>
-      <p>Official portal par jakar instant tool access aur 10-minute Hindi setup tutorial paayein.</p>
+      <h2>Abhi TrackMaster Tool Shuru Karein</h2>
+      <p>Official portal par jakar instant tool access aur 10-minute Hindi setup tutorial video paayein.</p>
       <div class="cta-actions">
-        <a href="https://trackmastertool.vercel.app/" target="_blank" rel="noopener noreferrer" class="cta-btn-white">Open TrackMaster Pro</a>
-        <a href="/links" class="cta-btn-outline">All Official Links</a>
+        <a href="https://trackmastertool.vercel.app/" target="_blank" rel="noopener noreferrer" class="cta-btn-white">Open TrackMaster Tool</a>
+        <a href="/link" id="allLinksBtn" class="cta-btn-outline">All Official Links</a>
       </div>
     </div>
 
     <footer class="footer">
-      <p>© 2026 <strong>The Truth Track</strong> • Official Video Library</p>
+      <p>© 2026 <strong>TrackMaster Tool</strong> • Managed by <strong>@trackmastertool</strong></p>
     </footer>
 
   </div>
@@ -697,6 +698,14 @@
       }
     })();
 
+    // Preserve exact origin hub (/links vs /link) for Back buttons
+    if (document.referrer && document.referrer.toLowerCase().includes('/links')) {
+      const backBtn = document.getElementById("backToLinksBtn");
+      const allBtn = document.getElementById("allLinksBtn");
+      if (backBtn) backBtn.href = "/links";
+      if (allBtn) allBtn.href = "/links";
+    }
+
     // Share functionality
     const shareBtn = document.getElementById("shareBtn");
     const toast = document.getElementById("toast");
@@ -709,8 +718,8 @@
 
     shareBtn.addEventListener("click", async () => {
       const shareData = {
-        title: "The Truth Track | Demo Videos & Testimonials",
-        text: "Watch TrackMaster Demo Videos & Customer Testimonials:",
+        title: "TrackMaster Tool | Demo Videos & Testimonials",
+        text: "Watch TrackMaster Tool Demo Videos & Customer Testimonials by @trackmastertool:",
         url: window.location.href.startsWith("http") ? window.location.href : "https://trackmastertool.vercel.app/demo-videos"
       };
 
