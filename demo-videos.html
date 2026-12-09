@@ -440,8 +440,8 @@
             <h3 class="card-title" id="demoTitle0">WhatsApp Privacy &amp; Security</h3>
           </div>
           <div class="video-frame">
-            <video id="demoVideo0" controls preload="none" playsinline poster="images/cover_whatsapp_demo.jpg">
-              <source src="videos/whatsapp%20h.mp4" type="video/mp4">
+            <video id="demoVideo0" controls preload="metadata" playsinline>
+              <source src="videos/whatsapp%20h.mp4?v=2#t=0.1" type="video/mp4">
               <source src="https://media.githubusercontent.com/media/Yashgadwal/hackwithyash/main/videos/whatsapp%20h.mp4" type="video/mp4">
             </video>
           </div>
@@ -455,8 +455,8 @@
             <h3 class="card-title" id="demoTitle1">Live GPS &amp; Anti-Theft Setup</h3>
           </div>
           <div class="video-frame">
-            <video id="demoVideo1" controls preload="none" playsinline poster="images/cover_location_tracker.jpg">
-              <source src="videos/location%20tracker.mp4" type="video/mp4">
+            <video id="demoVideo1" controls preload="metadata" playsinline>
+              <source src="videos/location%20tracker.mp4?v=2#t=0.1" type="video/mp4">
               <source src="https://media.githubusercontent.com/media/Yashgadwal/hackwithyash/main/videos/location%20tracker.mp4" type="video/mp4">
             </video>
           </div>
@@ -470,8 +470,8 @@
             <h3 class="card-title" id="demoTitle2">Social Account Protection</h3>
           </div>
           <div class="video-frame">
-            <video id="demoVideo2" controls preload="none" playsinline poster="images/cover_social_media.jpg">
-              <source src="videos/all%20social%20media.mp4" type="video/mp4">
+            <video id="demoVideo2" controls preload="metadata" playsinline>
+              <source src="videos/all%20social%20media.mp4?v=2#t=0.1" type="video/mp4">
               <source src="https://media.githubusercontent.com/media/Yashgadwal/hackwithyash/main/videos/all%20social%20media.mp4" type="video/mp4">
             </video>
           </div>
@@ -485,8 +485,8 @@
             <h3 class="card-title" id="guideTitle0">Step 1: 10-Min Setup Tutorial Preview</h3>
           </div>
           <div class="video-frame">
-            <video id="guideVideo0" controls preload="none" playsinline poster="images/cover_setup_guide.jpg">
-              <source src="videos/advance%20mobile%20access.mp4" type="video/mp4">
+            <video id="guideVideo0" controls preload="metadata" playsinline>
+              <source src="videos/advance%20mobile%20access.mp4?v=2#t=0.1" type="video/mp4">
               <source src="https://media.githubusercontent.com/media/Yashgadwal/hackwithyash/main/videos/advance%20mobile%20access.mp4" type="video/mp4">
             </video>
           </div>
@@ -500,8 +500,8 @@
             <h3 class="card-title" id="guideTitle1">Step 2: Tool Dashboard Kaise Use Karein</h3>
           </div>
           <div class="video-frame">
-            <video id="guideVideo1" controls preload="none" playsinline poster="images/cover_dashboard_guide.jpg">
-              <source src="videos/full%20phone%20access.mp4" type="video/mp4">
+            <video id="guideVideo1" controls preload="metadata" playsinline>
+              <source src="videos/full%20phone%20access.mp4?v=2#t=0.1" type="video/mp4">
               <source src="https://media.githubusercontent.com/media/Yashgadwal/hackwithyash/main/videos/full%20phone%20access.mp4" type="video/mp4">
             </video>
           </div>
@@ -527,8 +527,8 @@
             <h3 class="card-title">Customer Feedback #1</h3>
           </div>
           <div class="video-frame">
-            <video id="testimonialVideo0" controls preload="none" playsinline poster="images/cover_testimonial.jpg">
-              <source src="videos/testimonial%201.mp4" type="video/mp4">
+            <video id="testimonialVideo0" controls preload="metadata" playsinline>
+              <source src="videos/testimonial%201.mp4?v=2#t=0.1" type="video/mp4">
               <source src="https://media.githubusercontent.com/media/Yashgadwal/hackwithyash/main/videos/testimonial%201.mp4" type="video/mp4">
             </video>
           </div>
@@ -549,8 +549,8 @@
             <h3 class="card-title">Customer Feedback #2</h3>
           </div>
           <div class="video-frame">
-            <video id="testimonialVideo1" controls preload="none" playsinline poster="images/cover_testimonial.jpg">
-              <source src="videos/testimonial%202.mp4" type="video/mp4">
+            <video id="testimonialVideo1" controls preload="metadata" playsinline>
+              <source src="videos/testimonial%202.mp4?v=2#t=0.1" type="video/mp4">
               <source src="https://media.githubusercontent.com/media/Yashgadwal/hackwithyash/main/videos/testimonial%202.mp4" type="video/mp4">
             </video>
           </div>
@@ -571,8 +571,8 @@
             <h3 class="card-title">Customer Feedback #3</h3>
           </div>
           <div class="video-frame">
-            <video id="testimonialVideo2" controls preload="none" playsinline poster="images/cover_testimonial.jpg">
-              <source src="videos/testimonial%203.mp4" type="video/mp4">
+            <video id="testimonialVideo2" controls preload="metadata" playsinline>
+              <source src="videos/testimonial%203.mp4?v=2#t=0.1" type="video/mp4">
               <source src="https://media.githubusercontent.com/media/Yashgadwal/hackwithyash/main/videos/testimonial%203.mp4" type="video/mp4">
             </video>
           </div>
@@ -638,7 +638,7 @@
       });
     });
 
-    // Attach fallbacks to initial static video elements immediately
+    // Attach error fallback to initial static video elements without resetting preload
     [
       ["demoVideo0", "videos/whatsapp%20h.mp4"],
       ["demoVideo1", "videos/location%20tracker.mp4"],
@@ -648,7 +648,19 @@
       ["testimonialVideo0", "videos/testimonial%201.mp4"],
       ["testimonialVideo1", "videos/testimonial%202.mp4"],
       ["testimonialVideo2", "videos/testimonial%203.mp4"]
-    ].forEach(([id, path]) => setVideoWithFallback(id, path));
+    ].forEach(([id, vpath]) => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      const cleanName = decodeURIComponent(vpath.replace(/^videos\//, ""));
+      const cdnUrl = "https://media.githubusercontent.com/media/Yashgadwal/hackwithyash/main/videos/" + encodeURIComponent(cleanName);
+      el.addEventListener("error", function () {
+        if (!el.dataset.fallbackApplied) {
+          el.dataset.fallbackApplied = "true";
+          el.src = cdnUrl;
+          el.load();
+        }
+      }, true);
+    });
 
     // Hydrate dynamically from content.json via /api/content
     (async function loadVideos() {
