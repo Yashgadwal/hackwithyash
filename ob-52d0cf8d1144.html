@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Organizational Behaviour &amp; People Analytics — MBA Prep</title>
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f8f5f4;
+      --bg-elev: #ffffff;
+      --bg-soft: #f4ecea;
+      --bg-sidebar: #fcf9f8;
+      --border: #e8dcd9;
+      --border-strong: #d7c3be;
+
+      --text: #1f1e26;
+      --text-soft: #4f4e5c;
+      --text-muted: #767485;
+
+      /* Distinct Warm Terracotta / Rose accent for OB */
+      --primary: #be3b4f;
+      --primary-soft: #fdecef;
+      --primary-hover: #9f2c3e;
+
+      --teal: #0f766e;
+      --teal-soft: #e6f5f3;
+
+      --amber: #b45309;
+      --amber-soft: #fef4e2;
+      --amber-border: #f3d296;
+
+      --danger: #b91c1c;
+      --danger-soft: #feecec;
+
+      --success: #15803d;
+      --success-soft: #eaf8ef;
+
+      --mark-bg: #fff0b3;
+      --mark-text: #3d2c00;
+
+      --shadow-sm: 0 1px 2px rgba(28, 16, 22, 0.04), 0 4px 12px rgba(28, 16, 22, 0.03);
+      --shadow-md: 0 8px 26px rgba(40, 18, 28, 0.08);
+      --shadow-lg: 0 18px 48px rgba(22, 12, 18, 0.18);
+
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --sidebar-w: 280px;
+      --topbar-h: 64px;
+
+      --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+    }
+
+    [data-theme="dark"] {
+      --bg: #120f12;
+      --bg-elev: #1b171c;
+      --bg-soft: #262027;
+      --bg-sidebar: #161216;
+      --border: #332b34;
+      --border-strong: #463a47;
+
+      --text: #f5eff2;
+      --text-soft: #c7bac2;
+      --text-muted: #93868e;
+
+      --primary: #fb7185;
+      --primary-soft: rgba(251, 113, 133, 0.15);
+      --primary-hover: #fda4af;
+
+      --teal: #4ad0c3;
+      --teal-soft: rgba(74, 208, 195, 0.13);
+
+      --amber: #f5b942;
+      --amber-soft: rgba(245, 185, 66, 0.12);
+      --amber-border: rgba(245, 185, 66, 0.35);
+
+      --danger: #f87171;
+      --danger-soft: rgba(248, 113, 113, 0.13);
+
+      --success: #4ade80;
+      --success-soft: rgba(74, 222, 128, 0.12);
+
+      --mark-bg: rgba(245, 197, 66, 0.24);
+      --mark-text: #ffe599;
+
+      --shadow-sm: 0 2px 8px rgba(0,0,0,0.28);
+      --shadow-md: 0 10px 28px rgba(0,0,0,0.38);
+      --shadow-lg: 0 24px 60px rgba(0,0,0,0.58);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--topbar-h) + 22px); }
+    body {
+      margin: 0; font-family: var(--font-sans); background: var(--bg); color: var(--text);
+      line-height: 1.65; -webkit-font-smoothing: antialiased; overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, p, ul, ol, blockquote { margin-top: 0; }
+    a { color: inherit; text-decoration: none; }
+    button, input { font-family: inherit; }
+
+    mark { background: var(--mark-bg); color: var(--mark-text); padding: 1px 6px; border-radius: 5px; font-weight: 600; }
+    code { font-family: var(--font-mono); background: var(--bg-soft); padding: 2px 6px; border-radius: 5px; font-size: 0.87em; font-weight: 600; color: var(--primary); }
+    .muted { color: var(--text-muted); }
+    .mt-1 { margin-top: 1.15rem; }
+    .small-mt { margin-top: 0.85rem; }
+
+    /* Sidebar */
+    .sidebar {
+      position: fixed; inset: 0 auto 0 0; width: var(--sidebar-w);
+      background: var(--bg-sidebar); border-right: 1px solid var(--border);
+      display: flex; flex-direction: column; z-index: 40; transition: transform 0.25s ease;
+    }
+    .sidebar-brand { display: flex; align-items: center; gap: 0.75rem; padding: 1rem 1.15rem; border-bottom: 1px solid var(--border); }
+    .brand-mark {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary), #d97706);
+      color: #fff; font-family: var(--font-display); font-weight: 700; font-size: 1.15rem;
+      display: grid; place-items: center; flex-shrink: 0;
+    }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+    .brand-title { font-weight: 800; font-size: 0.94rem; }
+    .brand-sub { font-size: 0.73rem; color: var(--text-muted); }
+    .sidebar-close { display: none; margin-left: auto; font-size: 1.4rem; }
+
+    .progress-card { margin: 0.9rem 1rem 0.6rem; padding: 0.85rem; background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius-md); }
+    .progress-head { display: flex; justify-content: space-between; font-size: 0.78rem; font-weight: 700; margin-bottom: 0.45rem; }
+    .progress-count { font-family: var(--font-mono); color: var(--primary); }
+    .progress-track { height: 7px; background: var(--bg-soft); border-radius: 99px; overflow: hidden; }
+    .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--primary), #d97706); border-radius: 99px; transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1); }
+    .progress-hint { margin: 0.45rem 0 0; font-size: 0.72rem; color: var(--text-muted); }
+
+    .nav-scroll { flex: 1; overflow-y: auto; padding: 0.4rem 0.75rem 1rem; }
+    .nav-group { margin-bottom: 1rem; }
+    .nav-group-label { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); padding: 0.4rem 0.6rem 0.3rem; }
+    .nav-link { display: flex; align-items: center; gap: 0.55rem; padding: 0.44rem 0.6rem; border-radius: 8px; font-size: 0.83rem; font-weight: 500; color: var(--text-soft); transition: background 0.15s, color 0.15s; }
+    .nav-link:hover { background: var(--bg-soft); color: var(--text); }
+    .nav-link.active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+    .nav-emoji { width: 1.2rem; text-align: center; }
+
+    .q-badge { font-family: var(--font-mono); font-size: 0.68rem; font-weight: 700; min-width: 30px; text-align: center; padding: 2px 5px; border-radius: 6px; background: var(--bg-soft); color: var(--text-soft); }
+    .q-badge.prio-top { background: var(--primary-soft); color: var(--primary); }
+    .nav-q-title { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .done-dot { width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid var(--border-strong); flex-shrink: 0; }
+    .nav-q.is-done .done-dot { background: var(--success); border-color: var(--success); }
+    .sidebar-footer { padding: 0.75rem 1rem; border-top: 1px solid var(--border); }
+    .sidebar-overlay { display: none; position: fixed; inset: 0; background: rgba(16,10,14,0.48); z-index: 35; backdrop-filter: blur(2px); }
+
+    /* Shell & Topbar */
+    .main-shell { margin-left: var(--sidebar-w); min-height: 100vh; display: flex; flex-direction: column; }
+    .topbar {
+      position: sticky; top: 0; height: var(--topbar-h); padding: 0 1.75rem;
+      background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; gap: 1rem; z-index: 30;
+    }
+    .topbar-left { display: flex; align-items: center; gap: 0.75rem; flex: 1; min-width: 0; }
+    .menu-btn { display: none; }
+    .search-wrap { position: relative; width: 100%; max-width: 400px; }
+    .search-icon { position: absolute; left: 0.75rem; top: 50%; transform: translateY(-50%); color: var(--text-muted); pointer-events: none; }
+    .search-input { width: 100%; height: 38px; padding: 0 2rem 0 2.3rem; border-radius: 99px; border: 1px solid var(--border); background: var(--bg-elev); color: var(--text); font-size: 0.86rem; outline: none; }
+    .search-input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px var(--primary-soft); }
+    .search-clear { position: absolute; right: 0.6rem; top: 50%; transform: translateY(-50%); border: none; background: transparent; color: var(--text-muted); font-size: 1.15rem; cursor: pointer; }
+    .topbar-actions { display: flex; align-items: center; gap: 0.5rem; flex-shrink: 0; }
+
+    .icon-btn { width: 36px; height: 36px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg-elev); color: var(--text); display: grid; place-items: center; cursor: pointer; }
+    .icon-btn:hover { background: var(--bg-soft); border-color: var(--border-strong); }
+    .sun-icon { display: none; } .moon-icon { display: block; }
+    [data-theme="dark"] .sun-icon { display: block; }
+    [data-theme="dark"] .moon-icon { display: none; }
+
+    .pill-btn { display: inline-flex; align-items: center; gap: 0.45rem; height: 36px; padding: 0 0.85rem; border-radius: 99px; border: 1px solid var(--border); background: var(--bg-elev); color: var(--text); font-size: 0.82rem; font-weight: 600; cursor: pointer; }
+    .pill-btn:hover { background: var(--bg-soft); border-color: var(--border-strong); }
+    .pill-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--border-strong); }
+    .pill-btn.is-active { background: var(--amber-soft); border-color: var(--amber-border); color: var(--amber); }
+    .pill-btn.is-active .pill-dot { background: var(--amber); }
+
+    .btn-primary { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.7rem 1.25rem; border-radius: 10px; border: none; background: var(--primary); color: #fff; font-weight: 700; font-size: 0.9rem; cursor: pointer; }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-secondary { display: inline-flex; align-items: center; padding: 0.7rem 1.1rem; border-radius: 10px; border: 1px solid var(--border-strong); background: var(--bg-elev); color: var(--text); font-weight: 600; font-size: 0.88rem; cursor: pointer; }
+    .btn-secondary:hover { background: var(--bg-soft); }
+    .btn-small { padding: 0.42rem 0.78rem; border-radius: 8px; border: 1px solid var(--border); background: var(--bg-elev); color: var(--text-soft); font-size: 0.78rem; font-weight: 600; cursor: pointer; }
+    .btn-small:hover { background: var(--bg-soft); color: var(--text); }
+    .btn-subtle { width: 100%; padding: 0.48rem 0.8rem; border-radius: 8px; border: 1px dashed var(--border-strong); background: transparent; color: var(--text-muted); font-size: 0.78rem; font-weight: 600; cursor: pointer; }
+    .btn-subtle:hover { color: var(--danger); border-color: var(--danger); background: var(--danger-soft); }
+    .btn-tiny { padding: 0.34rem 0.72rem; border-radius: 99px; border: 1px solid var(--primary); background: var(--primary-soft); color: var(--primary); font-size: 0.76rem; font-weight: 700; cursor: pointer; }
+    .btn-tiny:hover { background: var(--primary); color: #fff; }
+    .link-btn { border: none; background: transparent; color: var(--primary); font-weight: 700; cursor: pointer; text-decoration: underline; }
+
+    /* Banners & Timer */
+    .search-banner, .recall-banner { margin: 0.9rem auto 0; width: min(100% - 2.5rem, 1020px); padding: 0.75rem 1.05rem; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: space-between; gap: 1rem; font-size: 0.86rem; }
+    .search-banner[hidden], .recall-banner[hidden], .floating-timer[hidden], .cheat-modal[hidden] { display: none !important; }
+    .search-banner { background: var(--primary-soft); border: 1px solid color-mix(in srgb, var(--primary) 28%, transparent); }
+    .recall-banner { background: var(--amber-soft); border: 1px solid var(--amber-border); }
+
+    .floating-timer { position: fixed; right: 1.5rem; bottom: 1.5rem; z-index: 45; display: flex; align-items: center; gap: 1rem; padding: 0.75rem 1rem; border-radius: 14px; background: var(--text); color: var(--bg); box-shadow: var(--shadow-lg); }
+    .timer-meta { display: flex; flex-direction: column; line-height: 1.15; }
+    .timer-label { font-size: 0.7rem; opacity: 0.75; font-weight: 600; }
+    .timer-display { font-family: var(--font-mono); font-size: 1.25rem; font-weight: 700; }
+    .timer-btns { display: flex; gap: 0.35rem; }
+    .timer-btn { padding: 0.32rem 0.65rem; border-radius: 8px; border: 1px solid rgba(255,255,255,0.22); background: rgba(255,255,255,0.1); color: inherit; font-size: 0.76rem; font-weight: 700; cursor: pointer; }
+    [data-theme="dark"] .timer-btn { border-color: rgba(0,0,0,0.22); background: rgba(0,0,0,0.1); }
+
+    /* Content */
+    .content { width: min(100% - 2.5rem, 1020px); margin: 0 auto; padding: 2rem 0 4rem; }
+
+    /* Hero */
+    .hero {
+      padding: 2.5rem 2.3rem; border-radius: 22px;
+      background:
+        radial-gradient(circle at 92% 10%, color-mix(in srgb, var(--primary) 17%, transparent), transparent 45%),
+        radial-gradient(circle at 8% 92%, color-mix(in srgb, #d97706 13%, transparent), transparent 42%),
+        var(--bg-elev);
+      border: 1px solid var(--border); box-shadow: var(--shadow-md); margin-bottom: 2.5rem;
+    }
+    .hero-kicker { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.32rem 0.8rem; border-radius: 99px; background: var(--primary-soft); color: var(--primary); font-size: 0.76rem; font-weight: 700; margin-bottom: 1rem; }
+    .kicker-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--primary); }
+    .hero-title { font-family: var(--font-display); font-size: clamp(1.95rem, 4vw, 2.9rem); line-height: 1.1; letter-spacing: -0.025em; margin-bottom: 0.85rem; }
+    .amp { font-style: italic; color: var(--primary); font-weight: 600; }
+    .hero-subtitle { max-width: 68ch; font-size: 1rem; color: var(--text-soft); margin-bottom: 1.45rem; }
+    .hero-stats { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-bottom: 1.5rem; }
+    .stat-chip { display: flex; align-items: baseline; gap: 0.45rem; padding: 0.5rem 0.9rem; border-radius: 10px; background: var(--bg-soft); border: 1px solid var(--border); }
+    .stat-num { font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; }
+    .stat-lbl { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+
+    /* Sections */
+    .section { margin-bottom: 2.9rem; }
+    .section-header { margin-bottom: 1.2rem; }
+    .section-header-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .section-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--primary); margin-bottom: 0.3rem; }
+    .tag-light { color: rgba(255,255,255,0.85); }
+    .section-header h2 { font-family: var(--font-display); font-size: clamp(1.45rem, 2.5vw, 1.88rem); letter-spacing: -0.02em; margin-bottom: 0.3rem; line-height: 1.2; }
+    .section-desc { color: var(--text-soft); font-size: 0.94rem; margin-bottom: 0; }
+
+    /* Universal Grid */
+    .universal-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+    .u-point-card { display: flex; gap: 0.8rem; padding: 0.9rem 1rem; background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); }
+    .u-num { font-family: var(--font-mono); font-size: 0.76rem; font-weight: 700; color: var(--primary); background: var(--primary-soft); height: 28px; min-width: 28px; display: grid; place-items: center; border-radius: 8px; flex-shrink: 0; }
+    .u-point-card h3 { font-size: 0.92rem; margin-bottom: 0.15rem; }
+    .u-point-card p { font-size: 0.84rem; color: var(--text-soft); margin: 0; }
+
+    /* Question Cards */
+    .q-controls { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .questions-stack { display: flex; flex-direction: column; gap: 1.15rem; }
+    .q-card { background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); overflow: hidden; }
+    .q-card.is-done { border-left: 4px solid var(--success); }
+    .q-card-header { display: flex; align-items: center; gap: 0.9rem; padding: 1.1rem 1.35rem; cursor: pointer; user-select: none; }
+    .q-card-header:hover { background: color-mix(in srgb, var(--bg-soft) 55%, transparent); }
+    .q-check { position: relative; width: 22px; height: 22px; flex-shrink: 0; cursor: pointer; }
+    .q-check input { position: absolute; opacity: 0; cursor: pointer; width: 100%; height: 100%; margin: 0; }
+    .checkmark { position: absolute; inset: 0; border-radius: 7px; border: 2px solid var(--border-strong); background: var(--bg-elev); }
+    .q-check input:checked + .checkmark { background: var(--success); border-color: var(--success); }
+    .q-check input:checked + .checkmark::after { content: ''; position: absolute; left: 6px; top: 2px; width: 6px; height: 11px; border: solid #fff; border-width: 0 2.3px 2.3px 0; transform: rotate(45deg); }
+    .q-head-main { flex: 1; min-width: 0; }
+    .q-meta { display: flex; align-items: center; gap: 0.45rem; margin-bottom: 0.25rem; flex-wrap: wrap; }
+    .q-number-pill { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 6px; background: var(--primary); color: #fff; }
+    .prio-pill { font-size: 0.7rem; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: var(--amber-soft); color: var(--amber); }
+    .mark-pill { font-size: 0.7rem; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: var(--teal-soft); color: var(--teal); }
+    .q-title { font-family: var(--font-display); font-size: 1.18rem; line-height: 1.3; margin: 0; }
+    .chevron { font-size: 1.3rem; color: var(--text-muted); transition: transform 0.22s ease; }
+    .q-card.is-collapsed .chevron { transform: rotate(-90deg); }
+    .q-card.is-collapsed .q-card-body { display: none; }
+    .q-card-body { padding: 1.2rem 1.35rem 1.4rem; border-top: 1px solid var(--border); }
+
+    .answer-block { margin-bottom: 0.95rem; }
+    .answer-block:last-child { margin-bottom: 0; }
+    .ans-heading { font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--primary); margin-bottom: 0.55rem; }
+    .ans-intro { margin: 0; padding: 0.85rem 1rem; border-radius: var(--radius-sm); background: color-mix(in srgb, var(--primary-soft) 55%, var(--bg-elev)); border: 1px solid color-mix(in srgb, var(--primary) 18%, transparent); font-size: 0.94rem; line-height: 1.7; }
+    .ans-def { margin: 0; padding: 0.85rem 1rem; border-radius: var(--radius-sm); background: var(--bg-soft); border-left: 3.5px solid var(--primary); font-size: 0.94rem; }
+    .q-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .q-grid-2-wide { display: grid; grid-template-columns: 1.15fr 1fr; gap: 1.1rem; align-items: start; }
+
+    .clean-list { margin: 0; padding-left: 1.15rem; font-size: 0.91rem; color: var(--text-soft); }
+    .clean-list li { margin-bottom: 0.5rem; line-height: 1.62; }
+    .clean-list li strong { color: var(--text); }
+    .two-col-list { columns: 2; column-gap: 1.5rem; }
+
+    .types-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.65rem; }
+    .type-item { padding: 0.78rem 0.92rem; border-radius: 10px; background: var(--bg-soft); border: 1px solid var(--border); }
+    .type-item strong { display: block; font-size: 0.89rem; margin-bottom: 0.22rem; }
+    .type-item p { margin: 0; font-size: 0.83rem; color: var(--text-soft); line-height: 1.5; }
+
+    .approach-card { background: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 1rem 1.1rem; font-size: 0.89rem; }
+    .approach-head { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.6rem; }
+    .approach-tag { font-weight: 800; font-size: 0.78rem; padding: 0.24rem 0.62rem; border-radius: 6px; }
+    .tag-rose { background: var(--primary-soft); color: var(--primary); }
+    .tag-teal { background: var(--teal-soft); color: var(--teal); }
+    .author-badge { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; color: var(--text-muted); }
+
+    .pros-cons-card { padding: 0.95rem 1.05rem; border-radius: var(--radius-md); border: 1px solid var(--border); }
+    .pros { background: var(--success-soft); border-color: color-mix(in srgb, var(--success) 25%, transparent); }
+    .pros .ans-heading { color: var(--success); }
+    .cons { background: var(--danger-soft); border-color: color-mix(in srgb, var(--danger) 25%, transparent); }
+    .cons .ans-heading { color: var(--danger); }
+
+    /* Step Pipeline */
+    .step-pipeline { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 0.65rem; }
+    .pipe-step { display: flex; align-items: flex-start; gap: 0.6rem; padding: 0.72rem 0.82rem; border-radius: 10px; background: var(--bg-soft); border: 1px solid var(--border); font-size: 0.84rem; }
+    .pipe-step small { display: block; color: var(--text-muted); font-size: 0.76rem; margin-top: 0.12rem; }
+    .pipe-num { width: 24px; height: 24px; border-radius: 50%; background: var(--primary); color: #fff; font-family: var(--font-mono); font-size: 0.74rem; font-weight: 700; display: grid; place-items: center; flex-shrink: 0; }
+
+    /* Boxes */
+    .example-box { padding: 0.88rem 1rem; border-radius: var(--radius-sm); background: var(--amber-soft); border: 1px solid var(--amber-border); font-size: 0.9rem; }
+    .ex-label { display: inline-block; font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--amber); margin-bottom: 0.22rem; }
+    .example-box p { margin: 0; }
+
+    .conclusion-box { padding: 0.9rem 1.05rem; border-radius: var(--radius-sm); background: var(--teal-soft); border: 1px solid color-mix(in srgb, var(--teal) 28%, transparent); font-size: 0.92rem; }
+    .con-label { display: inline-block; font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--teal); margin-bottom: 0.22rem; }
+    .conclusion-box p { margin: 0; }
+
+    /* Diagrams */
+    .diagram-box { background: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 1rem; }
+    .diagram-title { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); text-align: center; margin-bottom: 0.65rem; }
+    .ob-svg { width: 100%; height: auto; display: block; color: var(--text); background: var(--bg-elev); border: 1px solid var(--border); border-radius: 10px; padding: 0.45rem; }
+    .diagram-note { margin: 0.65rem 0 0; font-size: 0.76rem; color: var(--text-muted); text-align: center; }
+
+    /* Tables */
+    .table-wrap { width: 100%; overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius-md); }
+    .card-table { background: var(--bg-elev); box-shadow: var(--shadow-sm); }
+    .data-table { width: 100%; border-collapse: collapse; font-size: 0.87rem; }
+    .data-table th { text-align: left; padding: 0.7rem 0.9rem; background: var(--bg-soft); border-bottom: 1px solid var(--border); font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-soft); }
+    .data-table td { padding: 0.66rem 0.9rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .data-table tbody tr:last-child td { border-bottom: none; }
+
+    /* Flashcards */
+    .flashcard-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.85rem; }
+    .flashcard { perspective: 1000px; height: 132px; border: none; padding: 0; background: transparent; cursor: pointer; text-align: center; }
+    .fc-inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1); }
+    .flashcard.is-flipped .fc-inner { transform: rotateY(180deg); }
+    .fc-front, .fc-back { position: absolute; inset: 0; backface-visibility: hidden; border-radius: var(--radius-md); border: 1px solid var(--border); padding: 0.9rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.25rem; box-shadow: var(--shadow-sm); }
+    .fc-front { background: var(--bg-elev); color: var(--text); }
+    .fc-front small { font-size: 0.72rem; color: var(--text-muted); }
+    .fc-cat { font-family: var(--font-mono); font-size: 0.68rem; font-weight: 700; padding: 2px 7px; border-radius: 99px; background: var(--primary-soft); color: var(--primary); }
+    .fc-back { background: linear-gradient(135deg, var(--primary), #c2410c); color: #fff; transform: rotateY(180deg); border-color: transparent; }
+    .fc-code { font-family: var(--font-display); font-size: 1.06rem; font-weight: 700; }
+    .fc-back small { font-size: 0.74rem; opacity: 0.92; }
+
+    /* Final Card */
+    .final-card { padding: 2rem 2.2rem; border-radius: 22px; background: linear-gradient(135deg, #9f2c3e 0%, #b45309 100%); color: #fff; box-shadow: var(--shadow-md); }
+    .final-card h2 { font-family: var(--font-display); font-size: clamp(1.4rem, 2.5vw, 1.85rem); margin-bottom: 1rem; }
+    .top-5-list { margin: 0 0 1.25rem; padding-left: 1.3rem; font-size: 0.96rem; line-height: 1.85; }
+    .btn-white { padding: 0.72rem 1.25rem; border-radius: 10px; border: none; background: #fff; color: #881337; font-weight: 800; font-size: 0.9rem; cursor: pointer; }
+
+    .plan-table input[type="checkbox"] { width: 17px; height: 17px; accent-color: var(--success); cursor: pointer; }
+    .time-pill { font-family: var(--font-mono); font-size: 0.76rem; font-weight: 700; padding: 3px 9px; border-radius: 99px; background: var(--bg-soft); border: 1px solid var(--border); white-space: nowrap; }
+    .morning-pill { background: var(--amber-soft); border-color: var(--amber-border); color: var(--amber); }
+
+    .page-footer { text-align: center; padding: 1rem 0 0; color: var(--text-muted); font-size: 0.88rem; }
+
+    /* Recall Mode */
+    body.recall-mode .recallable { filter: blur(7px); opacity: 0.65; cursor: pointer; user-select: none; transition: filter 0.22s, opacity 0.22s; }
+    body.recall-mode .recallable.revealed { filter: none; opacity: 1; user-select: auto; }
+
+    /* Cheat Sheet Modal */
+    .cheat-modal { position: fixed; inset: 0; z-index: 60; background: rgba(18,10,14,0.72); backdrop-filter: blur(4px); overflow-y: auto; padding: 1.5rem 1rem; }
+    .cheat-shell { width: min(100%, 960px); margin: 0 auto; background: var(--bg-elev); border-radius: 18px; overflow: hidden; box-shadow: var(--shadow-lg); }
+    .cheat-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.1rem 1.4rem; background: var(--bg-soft); border-bottom: 1px solid var(--border); flex-wrap: wrap; }
+    .cheat-toolbar h2 { font-size: 1.1rem; margin: 0 0 0.15rem; }
+    .cheat-toolbar p { font-size: 0.82rem; margin: 0; }
+    .cheat-btns { display: flex; align-items: center; gap: 0.5rem; }
+    .cheat-paper { background: #fff; color: #161b26; padding: 1.6rem 1.8rem; }
+    .cheat-header { text-align: center; border-bottom: 2px solid #be3b4f; padding-bottom: 0.6rem; margin-bottom: 1rem; }
+    .cheat-header h1 { font-family: var(--font-display); font-size: 1.32rem; margin: 0 0 0.15rem; color: #161b26; }
+    .cheat-header p { margin: 0; font-size: 0.78rem; color: #525c70; }
+    .cheat-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.55rem; }
+    .cs-box { border: 1px solid #d5dbe6; border-radius: 8px; padding: 0.58rem 0.75rem; font-size: 0.77rem; line-height: 1.42; }
+    .cs-box h3 { font-size: 0.81rem; color: #9f2c3e; margin: 0 0 0.22rem; }
+    .cs-box p { margin: 0 0 0.2rem; }
+    .cs-wide { grid-column: 1 / -1; background: #fff5f6; }
+
+    .toast { position: fixed; left: 50%; bottom: 1.4rem; transform: translate(-50%, 20px); opacity: 0; pointer-events: none; background: var(--text); color: var(--bg); padding: 0.58rem 1.1rem; border-radius: 99px; font-size: 0.84rem; font-weight: 700; z-index: 80; transition: all 0.22s ease; box-shadow: var(--shadow-lg); }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+    .search-hidden { display: none !important; }
+
+    @media (max-width: 1024px) {
+      .sidebar { transform: translateX(-100%); box-shadow: var(--shadow-lg); }
+      .sidebar.open { transform: translateX(0); }
+      .sidebar-overlay.open { display: block; }
+      .sidebar-close { display: grid; }
+      .main-shell { margin-left: 0; }
+      .menu-btn { display: grid; }
+    }
+    @media (max-width: 760px) {
+      .topbar { padding: 0 1rem; }
+      .pill-text { display: none; }
+      .content { width: min(100% - 1.5rem, 1020px); padding-top: 1.25rem; }
+      .hero { padding: 1.7rem 1.3rem; }
+      .universal-grid, .q-grid-2, .q-grid-2-wide, .cheat-cols { grid-template-columns: 1fr; }
+      .two-col-list { columns: 1; }
+      .floating-timer { left: 1rem; right: 1rem; justify-content: space-between; }
+    }
+    @media print {
+      body { background: #fff !important; color: #000 !important; }
+      .sidebar, .topbar, .main-shell, .floating-timer, .toast, .no-print, .search-banner, .recall-banner { display: none !important; }
+      .cheat-modal { position: static !important; background: #fff !important; padding: 0 !important; display: block !important; }
+      .cheat-shell { width: 100% !important; box-shadow: none !important; }
+      .cheat-paper { padding: 0.3in !important; }
+      .cs-box { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <aside class="sidebar" id="sidebar" aria-label="Study guide navigation">
+    <div class="sidebar-brand">
+      <div class="brand-mark" aria-hidden="true">OB</div>
+      <div class="brand-text">
+        <span class="brand-title">OB &amp; People Analytics</span>
+        <span class="brand-sub">MBA Assignment &amp; Exam</span>
+      </div>
+      <button class="icon-btn sidebar-close" id="sidebarClose" aria-label="Close navigation">&times;</button>
+    </div>
+
+    <div class="progress-card">
+      <div class="progress-head">
+        <span class="progress-label">Preparation Progress</span>
+        <span class="progress-count" id="progressCount">0 / 10</span>
+      </div>
+      <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" id="progressBar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <p class="progress-hint" id="progressHint">Mark each question done as you revise.</p>
+    </div>
+
+    <nav class="nav-scroll">
+      <div class="nav-group">
+        <div class="nav-group-label">Smart Toolkit</div>
+        <a href="#universal-points" class="nav-link"><span class="nav-emoji">🎯</span> Universal OB Points</a>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group-label">All 10 Questions</div>
+        <a href="#q1" class="nav-link nav-q" data-q="1"><span class="q-badge prio-top">Q1</span><span class="nav-q-title">OB Nature &amp; Features</span><span class="done-dot"></span></a>
+        <a href="#q2" class="nav-link nav-q" data-q="2"><span class="q-badge">Q2</span><span class="nav-q-title">Individual vs OB</span><span class="done-dot"></span></a>
+        <a href="#q3" class="nav-link nav-q" data-q="3"><span class="q-badge prio-top">Q3</span><span class="nav-q-title">Elements of Perception</span><span class="done-dot"></span></a>
+        <a href="#q4" class="nav-link nav-q" data-q="4"><span class="q-badge">Q4</span><span class="nav-q-title">Effectiveness of Learning</span><span class="done-dot"></span></a>
+        <a href="#q5" class="nav-link nav-q" data-q="5"><span class="q-badge prio-top">Q5</span><span class="nav-q-title">Trait &amp; Freud's Theory</span><span class="done-dot"></span></a>
+        <a href="#q6" class="nav-link nav-q" data-q="6"><span class="q-badge">Q6</span><span class="nav-q-title">Job Satisfaction Factors</span><span class="done-dot"></span></a>
+        <a href="#q7" class="nav-link nav-q" data-q="7"><span class="q-badge prio-top">Q7</span><span class="nav-q-title">Maslow's Pyramid</span><span class="done-dot"></span></a>
+        <a href="#q8" class="nav-link nav-q" data-q="8"><span class="q-badge">Q8</span><span class="nav-q-title">Importance of Motivation</span><span class="done-dot"></span></a>
+        <a href="#q9" class="nav-link nav-q" data-q="9"><span class="q-badge">Q9</span><span class="nav-q-title">Organizational Politics</span><span class="done-dot"></span></a>
+        <a href="#q10" class="nav-link nav-q" data-q="10"><span class="q-badge prio-top">Q10</span><span class="nav-q-title">Leadership Challenges</span><span class="done-dot"></span></a>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-group-label">Revision Tools</div>
+        <a href="#study-plan" class="nav-link"><span class="nav-emoji">⏰</span> Study Plan &amp; Timer</a>
+        <a href="#memory-tricks" class="nav-link"><span class="nav-emoji">⚡</span> Memory Flashcards</a>
+        <a href="#exam-tips" class="nav-link"><span class="nav-emoji">✍️</span> Smart Exam Tips</a>
+      </div>
+    </nav>
+
+    <div class="sidebar-footer">
+      <button class="btn-subtle" id="resetProgressBtn" type="button">Reset Checkmarks</button>
+    </div>
+  </aside>
+
+  <div class="main-shell">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+        <div class="search-wrap">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <input type="search" id="searchInput" class="search-input" placeholder="Search Maslow, Freud, OCEAN, politics… (Ctrl+K)" aria-label="Search OB notes" />
+          <button class="search-clear" id="searchClear" aria-label="Clear search" hidden>&times;</button>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button class="pill-btn" id="recallToggle" type="button" title="Blur explanations to test recalling points">
+          <span class="pill-dot"></span><span class="pill-text">Recall Mode</span>
+        </button>
+        <button class="pill-btn" id="cheatSheetBtn" type="button" title="Open printable 2-page cheat sheet">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          <span class="pill-text">Cheat Sheet</span>
+        </button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode">
+          <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="search-banner" id="searchBanner" hidden>
+      <span id="searchResultText"></span>
+      <button type="button" class="link-btn" id="clearSearchBanner">Clear filter</button>
+    </div>
+    <div class="recall-banner" id="recallBanner" hidden>
+      <div><strong>Recall Practice Active:</strong> Explanations, diagrams &amp; tables are blurred. Click any block to peek!</div>
+      <button type="button" class="btn-small" id="exitRecallBtn">Show All</button>
+    </div>
+    <div class="floating-timer" id="floatingTimer" hidden>
+      <div class="timer-meta"><span class="timer-label" id="timerLabel">Study Session</span><span class="timer-display" id="timerDisplay">30:00</span></div>
+      <div class="timer-btns"><button type="button" class="timer-btn" id="timerPauseBtn">Pause</button><button type="button" class="timer-btn" id="timerStopBtn">&times;</button></div>
+    </div>
+
+    <main class="content">
+      <!-- Hero -->
+      <section class="hero" id="top">
+        <div class="hero-kicker"><span class="kicker-dot"></span>MBA Assignment &amp; Exam Prep • Easy English Full Answers</div>
+        <h1 class="hero-title">Organizational Behaviour <span class="amp">&amp;</span> People Analytics</h1>
+        <p class="hero-subtitle">
+          Saare 10 assignment questions ke <strong>easy, readable full answers</strong> — Maslow's Pyramid, Freud's Iceberg Mind, 3-Level OB Model, comparison tables, People Analytics links aur printable cheat sheet ke saath!
+        </p>
+        <div class="hero-stats">
+          <div class="stat-chip"><span class="stat-num">10</span><span class="stat-lbl">Full Answers</span></div>
+          <div class="stat-chip"><span class="stat-num">3</span><span class="stat-lbl">SVG Diagrams</span></div>
+          <div class="stat-chip"><span class="stat-num">8</span><span class="stat-lbl">Flashcards</span></div>
+          <div class="stat-chip"><span class="stat-num">PDF</span><span class="stat-lbl">Cheat Sheet</span></div>
+        </div>
+        <div class="hero-actions">
+          <a href="#questions" class="btn-primary">Start Reading Q1–Q10 ↓</a>
+          <a href="#memory-tricks" class="btn-secondary">Memory Flashcards</a>
+          <a href="#study-plan" class="btn-secondary">Study Plan</a>
+        </div>
+      </section>
+
+      <!-- Universal OB Points -->
+      <section class="section searchable" id="universal-points" data-keywords="universal points productivity morale teamwork turnover absenteeism culture analytics leadership">
+        <div class="section-header">
+          <span class="section-tag">Reusable Everywhere</span>
+          <h2>🎯 8 Universal OB &amp; People Points</h2>
+          <p class="section-desc">Kisi bhi OB question ke "Importance / Benefits" mein relevant 3–4 points use kar sakte ho.</p>
+        </div>
+        <div class="universal-grid">
+          <div class="u-point-card"><span class="u-num">01</span><div><h3>Higher Productivity</h3><p>Understanding people helps managers place them in the right roles and get better output.</p></div></div>
+          <div class="u-point-card"><span class="u-num">02</span><div><h3>Lower Turnover &amp; Absenteeism</h3><p>Happy, respected employees come to work regularly and stay longer with the firm.</p></div></div>
+          <div class="u-point-card"><span class="u-num">03</span><div><h3>Better Teamwork &amp; Trust</h3><p>Clear communication reduces misunderstandings and builds strong cooperation.</p></div></div>
+          <div class="u-point-card"><span class="u-num">04</span><div><h3>Employee Motivation</h3><p>Meeting human needs pushes workers to give extra effort and creativity.</p></div></div>
+          <div class="u-point-card"><span class="u-num">05</span><div><h3>Positive Work Culture</h3><p>Fair leadership and less politics create a safe, stress-free workplace.</p></div></div>
+          <div class="u-point-card"><span class="u-num">06</span><div><h3>Smooth Change Management</h3><p>People accept new technology and rules faster when managers involve them early.</p></div></div>
+          <div class="u-point-card"><span class="u-num">07</span><div><h3>Data-Driven People Analytics</h3><p>Tracking surveys, attendance, and attrition data helps fix HR issues before people quit.</p></div></div>
+          <div class="u-point-card"><span class="u-num">08</span><div><h3>Long-Term Success</h3><p>Satisfied employees serve customers better, driving steady growth and profit.</p></div></div>
+        </div>
+      </section>
+
+      <!-- All 10 Questions -->
+      <section class="section" id="questions">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="section-tag">Attempt All Questions</span>
+            <h2>📖 All 10 Questions</h2>
+            <p class="section-desc">Click any header to expand/collapse, or tick the box when you're confident.</p>
+          </div>
+          <div class="q-controls">
+            <button type="button" class="btn-small" id="expandAllBtn">Expand All</button>
+            <button type="button" class="btn-small" id="collapseAllBtn">Collapse All</button>
+          </div>
+        </div>
+
+        <div class="questions-stack">
+
+          <!-- Q1 -->
+          <article class="q-card searchable" id="q1" data-q="1" data-keywords="q1 define organizational behaviour nature characteristics multidisciplinary science art systems dynamic humanistic levels individual group organization people analytics">
+            <div class="q-card-header" data-toggle-q="1">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="1" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q1</span><span class="prio-pill">★ Must Prepare</span><span class="mark-pill">SVG Model</span></div>
+                <h3 class="q-title">Define Organizational Behaviour. Explain its nature and characteristics.</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="answer-block">
+                <h4 class="ans-heading">Introduction &amp; Meaning</h4>
+                <p class="ans-intro recallable">
+                  An organization is not just buildings, laptops, and machines — it is run by <strong>people</strong>. <strong>Organizational Behaviour (OB)</strong> is the systematic study of <mark>how people think, feel, and act inside an organization</mark> — as individuals, inside teams, and across the whole company — to make the workplace happier and more effective. <em>(Today, <strong>People Analytics</strong> supports OB using real HR data like surveys and performance trends.)</em>
+                </p>
+              </div>
+              <div class="q-grid-2-wide">
+                <div class="answer-block">
+                  <h4 class="ans-heading">Nature &amp; Characteristics of OB</h4>
+                  <ul class="clean-list recallable">
+                    <li><strong>Three Levels of Study:</strong> Studies behaviour at the <em>Individual</em>, <em>Group/Team</em>, and <em>Organization</em> levels.</li>
+                    <li><strong>Multidisciplinary:</strong> Borrows ideas from Psychology (mind), Sociology (groups), Anthropology (culture), Economics, and Data Analytics.</li>
+                    <li><strong>Both Science and Art:</strong> Science because it uses research and data; Art because managing humans needs empathy and skill.</li>
+                    <li><strong>Goal-Oriented:</strong> Main aim is to improve productivity, teamwork, job satisfaction, and company success together.</li>
+                    <li><strong>Humanistic &amp; Optimistic:</strong> Treats employees as valuable humans with feelings and potential — not just machines.</li>
+                    <li><strong>Dynamic &amp; Continuous:</strong> Keeps changing with remote work, AI, culture shifts, and new generations.</li>
+                    <li><strong>Total Systems Approach:</strong> One change (like a strict new rule) affects motivation, teamwork, and turnover everywhere.</li>
+                    <li><strong>Universal &amp; Applied:</strong> Used in businesses, hospitals, schools, startups, and government offices alike.</li>
+                  </ul>
+                </div>
+                <div class="diagram-box">
+                  <div class="diagram-title">3 Levels of Organizational Behaviour</div>
+                  <svg class="ob-svg recallable" viewBox="0 0 260 205" role="img" aria-label="Three nested levels of OB: Individual, Group, Organization">
+                    <rect x="16" y="14" width="228" height="176" rx="14" fill="#be3b4f" fill-opacity="0.1" stroke="#be3b4f" stroke-width="2" />
+                    <text x="130" y="34" text-anchor="middle" font-size="10.5" font-weight="800" fill="#be3b4f">3. Organization Level</text>
+                    <text x="130" y="48" text-anchor="middle" font-size="8.5" fill="currentColor" opacity="0.75">Culture, Structure, Policies, Change</text>
+                    <rect x="38" y="60" width="184" height="114" rx="12" fill="#d97706" fill-opacity="0.12" stroke="#d97706" stroke-width="2" />
+                    <text x="130" y="80" text-anchor="middle" font-size="10.2" font-weight="800" fill="#b45309">2. Group / Team Level</text>
+                    <text x="130" y="94" text-anchor="middle" font-size="8.5" fill="currentColor" opacity="0.75">Teamwork, Leadership, Conflicts, Politics</text>
+                    <rect x="64" y="106" width="132" height="54" rx="10" fill="#0f766e" fill-opacity="0.15" stroke="#0f766e" stroke-width="2" />
+                    <text x="130" y="128" text-anchor="middle" font-size="10" font-weight="800" fill="#0f766e">1. Individual Level</text>
+                    <text x="130" y="143" text-anchor="middle" font-size="8.2" fill="currentColor" opacity="0.75">Personality, Perception, Learning</text>
+                  </svg>
+                  <p class="diagram-note">Each level shapes the next: Individuals → Teams → Whole Organization.</p>
+                </div>
+              </div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>OB helps managers understand the human side of work scientifically and kindly. When combined with People Analytics, it turns everyday workplace problems into clear, winning solutions.</p></div>
+            </div>
+          </article>
+
+          <!-- Q2 -->
+          <article class="q-card searchable" id="q2" data-q="2" data-keywords="q2 individual behaviour organizational behaviour relationship personality attitudes values perception learning motivation culture">
+            <div class="q-card-header" data-toggle-q="2">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="2" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q2</span><span class="mark-pill">Full Answer + Table</span></div>
+                <h3 class="q-title">Explain the relationship between individual behaviour and organizational behaviour.</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="answer-block">
+                <h4 class="ans-heading">Introduction &amp; Two-Way Link</h4>
+                <p class="ans-intro recallable">
+                  An organization is made of individuals — just like a wall is made of bricks. <strong>Individual behaviour</strong> is how one single employee thinks and acts, while <strong>Organizational Behaviour (OB)</strong> is the combined pattern of everyone working together. The relationship is <mark>two-way</mark>: individuals shape the company, and the company's culture shapes individuals back!
+                </p>
+              </div>
+              <div class="q-grid-2">
+                <div class="answer-block">
+                  <h4 class="ans-heading">Individual Factors That Affect Work</h4>
+                  <ul class="clean-list recallable">
+                    <li><strong>Personality:</strong> Introvert vs extrovert, calm vs anxious affects job fit.</li>
+                    <li><strong>Perception &amp; Attitudes:</strong> How an employee views their boss, pay, and company fairness.</li>
+                    <li><strong>Values &amp; Ethics:</strong> Personal honesty decides whether they follow rules without watching.</li>
+                    <li><strong>Learning &amp; Skills:</strong> Faster learners adapt quickly to new tools and software.</li>
+                    <li><strong>Motivation:</strong> Inner drive decides whether they give 100% or bare minimum effort.</li>
+                  </ul>
+                </div>
+                <div class="answer-block">
+                  <h4 class="ans-heading">How Individuals Shape Overall OB</h4>
+                  <ul class="clean-list recallable">
+                    <li><strong>Productivity:</strong> Focused, skilled individuals raise total company output.</li>
+                    <li><strong>Teamwork &amp; Culture:</strong> Friendly, helpful people create a positive office vibe; negative gossip spreads stress.</li>
+                    <li><strong>Attendance &amp; Turnover:</strong> If many individuals feel unhappy, absenteeism and resignations spike.</li>
+                    <li><strong>Innovation:</strong> Creative individuals bring fresh products and smarter processes.</li>
+                    <li><strong>Leadership Pipeline:</strong> Strong individuals grow into tomorrow's motivating managers.</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="answer-block mt-1">
+                <h4 class="ans-heading">Individual Behaviour vs Organizational Behaviour</h4>
+                <div class="table-wrap recallable">
+                  <table class="data-table">
+                    <thead><tr><th>Basis</th><th>Individual Behaviour</th><th>Organizational Behaviour</th></tr></thead>
+                    <tbody>
+                      <tr><td><strong>Focus</strong></td><td>One single person</td><td>Whole company (individuals + teams + structure)</td></tr>
+                      <tr><td><strong>Main Drivers</strong></td><td>Personality, perception, values, mood</td><td>Culture, policies, leadership, reward systems</td></tr>
+                      <tr><td><strong>Influence</strong></td><td>Acts as the <em>building block</em> of OB</td><td>Creates the environment that shapes individual actions</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="example-box mt-1 recallable"><span class="ex-label">Simple Example</span><p>If one customer-care executive is polite and helpful, one customer smiles. If 500 executives share that same habit and the company rewards kindness, the <strong>entire organization</strong> becomes famous for great service.</p></div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>Individual behaviour and organizational behaviour are deeply connected. Hiring the right people and building a fair, supportive culture creates a healthy cycle where both grow together.</p></div>
+            </div>
+          </article>
+
+          <!-- Q3 -->
+          <article class="q-card searchable" id="q3" data-q="3" data-priority="3" data-keywords="q3 perception elements stimuli selection organization interpretation response perceiver target situation halo effect stereotyping">
+            <div class="q-card-header" data-toggle-q="3">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="3" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q3</span><span class="prio-pill">★ Must Prepare</span><span class="mark-pill">Process Diagram</span></div>
+                <h3 class="q-title">Explain the basic elements of perception.</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="answer-block">
+                <h4 class="ans-heading">Meaning of Perception</h4>
+                <p class="ans-def recallable">
+                  <strong>Perception</strong> is the mental process by which people <mark>receive, select, organize, and interpret information</mark> from their surroundings to give meaning to it. Remember: <em>People react to what they <strong>believe</strong> is true, not always to exact reality!</em>
+                </p>
+              </div>
+              <div class="answer-block mt-1">
+                <h4 class="ans-heading">Basic Elements of the Perceptual Process (5 Steps)</h4>
+                <div class="step-pipeline recallable">
+                  <div class="pipe-step"><span class="pipe-num">1</span><div><strong>Stimuli (Input)</strong><small>Seeing, hearing, or sensing an event (e.g., boss walking in silently).</small></div></div>
+                  <div class="pipe-step"><span class="pipe-num">2</span><div><strong>Selection</strong><small>Brain filters what stands out — ignores noise and notices key cues.</small></div></div>
+                  <div class="pipe-step"><span class="pipe-num">3</span><div><strong>Organization</strong><small>Groups scattered facts into a clear pattern or familiar picture.</small></div></div>
+                  <div class="pipe-step"><span class="pipe-num">4</span><div><strong>Interpretation</strong><small>Adds personal meaning ("Boss looks upset — maybe my report had errors").</small></div></div>
+                  <div class="pipe-step"><span class="pipe-num">5</span><div><strong>Response (Behaviour)</strong><small>Takes action based on that meaning (asks for feedback or stays quiet).</small></div></div>
+                </div>
+              </div>
+              <div class="types-grid mt-1 recallable">
+                <div class="type-item"><strong>1. The Perceiver (Who sees)</strong><p>Attitudes, past experience, mood, motives, and expectations change how someone reads a situation.</p></div>
+                <div class="type-item"><strong>2. The Target (What is seen)</strong><p>Loudness, movement, size, novelty, and background make certain people or objects stand out.</p></div>
+                <div class="type-item"><strong>3. The Situation (Context)</strong><p>Time, place, and social setting shift meaning (wearing jeans at a beach vs a board meeting).</p></div>
+              </div>
+              <div class="example-box mt-1 recallable"><span class="ex-label">Common Workplace Errors to Mention</span><p><strong>Halo Effect</strong> (judging whole person by one good trait) • <strong>Stereotyping</strong> (judging by group/age/gender) • <strong>Selective Perception</strong> (hearing only what fits your belief) • <strong>Attribution</strong> (blaming luck vs effort).</p></div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>Understanding perception's elements helps managers communicate clearly, avoid unfair snap judgments, and make objective performance appraisals using facts and People Analytics.</p></div>
+            </div>
+          </article>
+
+          <!-- Q4 -->
+          <article class="q-card searchable" id="q4" data-q="4" data-keywords="q4 learning effectiveness organization training upskilling classical operant social learning productivity retention analytics">
+            <div class="q-card-header" data-toggle-q="4">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="4" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q4</span><span class="mark-pill">Full Answer</span></div>
+                <h3 class="q-title">Explain the effectiveness of learning in an organization.</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="answer-block">
+                <h4 class="ans-heading">Meaning of Learning</h4>
+                <p class="ans-def recallable">
+                  In OB, <strong>learning</strong> means any <mark>relatively permanent change in behaviour or skill</mark> that happens because of <strong>practice, experience, or training</strong> — not temporary mood or luck. A company that constantly trains and improves is called a <em>Learning Organization</em>.
+                </p>
+              </div>
+              <div class="q-grid-2 mt-1">
+                <div class="answer-block">
+                  <h4 class="ans-heading">How Learning Makes an Organization Effective</h4>
+                  <ul class="clean-list recallable">
+                    <li><strong>Higher Productivity &amp; Speed:</strong> Trained employees finish tasks faster with fewer mistakes.</li>
+                    <li><strong>Better Quality &amp; Less Waste:</strong> Knowing the right process reduces defective products and rework costs.</li>
+                    <li><strong>Adaptability to Change:</strong> Teams learn AI, new software, and market shifts smoothly without panic.</li>
+                    <li><strong>Innovation &amp; Fresh Ideas:</strong> Curious learners spot smarter ways to serve customers.</li>
+                    <li><strong>Higher Confidence &amp; Retention:</strong> Employees stay loyal when companies invest in their career growth.</li>
+                    <li><strong>People Analytics ROI:</strong> HR tracks pre- vs post-training scores to prove training improves sales and quality.</li>
+                  </ul>
+                </div>
+                <div class="answer-block">
+                  <h4 class="ans-heading">Key Ways Employees Learn at Work</h4>
+                  <ul class="clean-list recallable">
+                    <li><strong>Operant Conditioning (Rewards):</strong> Praising, bonusing, or promoting desired work repeats good habits.</li>
+                    <li><strong>Social / Observational Learning:</strong> Juniors learn quickly by watching skilled seniors and mentors.</li>
+                    <li><strong>On-the-Job Training &amp; Feedback:</strong> Learning by actually doing real work with helpful corrections.</li>
+                    <li><strong>Classical Conditioning:</strong> Pairing cues (like safety alarms or praise rituals) with safe, prompt behaviour.</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="example-box mt-1 recallable"><span class="ex-label">Simple Example</span><p>An e-commerce company trains warehouse staff on barcode scanners and safety steps for 2 days. Packing errors drop by 40%, order speed rises, and new hires feel confident from week one.</p></div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>Continuous learning is the strongest shield against competition. Organizations that encourage training, feedback, and curiosity perform better, retain talent longer, and stay future-ready.</p></div>
+            </div>
+          </article>
+
+          <!-- Q5 -->
+          <article class="q-card searchable" id="q5" data-q="5" data-keywords="q5 personality trait theory big five ocean allport freud psychoanalytic id ego superego conscious unconscious iceberg">
+            <div class="q-card-header" data-toggle-q="5">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="5" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q5</span><span class="prio-pill">★ Must Prepare</span><span class="mark-pill">SVG Iceberg + Table</span></div>
+                <h3 class="q-title">Explain Trait Theory and Freud's theory of personality.</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="answer-block">
+                <h4 class="ans-heading">Meaning of Personality</h4>
+                <p class="ans-def recallable">
+                  <strong>Personality</strong> is the <mark>unique and fairly stable pattern of thinking, feeling, and behaving</mark> that makes every person different from others. Understanding personality helps HR match candidates to the right roles.
+                </p>
+              </div>
+              <div class="q-grid-2">
+                <div class="approach-card">
+                  <div class="approach-head"><span class="approach-tag tag-teal">A. Trait Theory</span><span class="author-badge">Allport &amp; Big Five</span></div>
+                  <p class="recallable">Says personality is made of measurable, lasting qualities (<strong>traits</strong>) like honesty, shyness, or energy. <strong>Gordon Allport</strong> grouped traits into <em>Cardinal</em> (life-defining), <em>Central</em> (core, e.g., kind), and <em>Secondary</em> (situational preferences).</p>
+                  <h4 class="ans-heading small-mt">Big Five Model (Memory Trick: <code>OCEAN</code>)</h4>
+                  <ul class="clean-list recallable">
+                    <li><strong>O — Openness:</strong> Creative, curious, open to new ideas.</li>
+                    <li><strong>C — Conscientiousness:</strong> Organized, reliable, hardworking *(best job predictor!)*.</li>
+                    <li><strong>E — Extraversion:</strong> Social, talkative, energetic (great for sales/leadership).</li>
+                    <li><strong>A — Agreeableness:</strong> Kind, trusting, cooperative team player.</li>
+                    <li><strong>N — Neuroticism:</strong> Emotional instability / stress-prone vs calm.</li>
+                  </ul>
+                </div>
+
+                <div class="approach-card">
+                  <div class="approach-head"><span class="approach-tag tag-rose">B. Freud's Psychoanalytic Theory</span><span class="author-badge">Sigmund Freud</span></div>
+                  <p class="recallable">Freud believed most human behaviour comes from the <strong>unconscious mind</strong> and inner conflicts between three forces: <strong>Id, Ego, and Superego</strong>.</p>
+                  <svg class="ob-svg recallable" viewBox="0 0 245 155" role="img" aria-label="Freud Iceberg Mind Model showing conscious, preconscious, and unconscious mind">
+                    <rect x="4" y="4" width="237" height="147" rx="8" fill="#0f766e" fill-opacity="0.06" />
+                    <!-- Water line -->
+                    <line x1="10" y1="62" x2="235" y2="62" stroke="#0f766e" stroke-width="2" stroke-dasharray="5 3" />
+                    <!-- Iceberg -->
+                    <polygon points="122,14 156,62 190,138 56,138 88,62" fill="#be3b4f" fill-opacity="0.16" stroke="#be3b4f" stroke-width="2" />
+                    <line x1="78" y1="84" x2="166" y2="84" stroke="#be3b4f" stroke-dasharray="3 3" stroke-opacity="0.6" />
+                    <text x="122" y="46" text-anchor="middle" font-size="9" font-weight="800" fill="#0f766e">Conscious</text>
+                    <text x="122" y="56" text-anchor="middle" font-size="7.5" fill="currentColor">(Small visible tip)</text>
+                    <text x="122" y="77" text-anchor="middle" font-size="8.5" font-weight="700" fill="currentColor">Preconscious (Memory)</text>
+                    <text x="122" y="109" text-anchor="middle" font-size="10" font-weight="800" fill="#be3b4f">Unconscious Mind</text>
+                    <text x="122" y="123" text-anchor="middle" font-size="7.5" fill="currentColor">(Hidden desires, fears, Id)</text>
+                  </svg>
+                  <ul class="clean-list small-mt recallable">
+                    <li><strong>Id (Pleasure Principle):</strong> Wants instant satisfaction, childish &amp; unconscious.</li>
+                    <li><strong>Ego (Reality Principle):</strong> Rational decision-maker balancing Id and real rules.</li>
+                    <li><strong>Superego (Moral Principle):</strong> Inner conscience telling right from wrong.</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="answer-block mt-1">
+                <h4 class="ans-heading">Quick Comparison</h4>
+                <div class="table-wrap recallable">
+                  <table class="data-table">
+                    <thead><tr><th>Basis</th><th>Trait Theory</th><th>Freud's Theory</th></tr></thead>
+                    <tbody>
+                      <tr><td><strong>Core Idea</strong></td><td>Measurable, stable traits (OCEAN)</td><td>Unconscious mind + Id/Ego/Superego conflict</td></tr>
+                      <tr><td><strong>Used in HR?</strong></td><td>Yes — widely used in hiring tests &amp; People Analytics</td><td>Mostly theoretical; helps understand stress/defense</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>Trait Theory gives practical, measurable tools for hiring and team building, while Freud's theory reveals the deep, hidden psychological forces behind human emotions and behaviour.</p></div>
+            </div>
+          </article>
+
+          <!-- Q6 -->
+          <article class="q-card searchable" id="q6" data-q="6" data-keywords="q6 job satisfaction factors salary promotion leadership working conditions security work life balance colleagues recognition">
+            <div class="q-card-header" data-toggle-q="6">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="6" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q6</span><span class="mark-pill">Full Answer</span></div>
+                <h3 class="q-title">Define job satisfaction and explain the factors affecting job satisfaction.</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="answer-block">
+                <h4 class="ans-heading">Meaning &amp; Why It Matters</h4>
+                <p class="ans-def recallable">
+                  <strong>Job Satisfaction</strong> is the <mark>positive, happy feeling an employee has toward their job</mark> when actual work rewards match or beat their expectations. High satisfaction leads to better performance, lower absenteeism, loyal staff, and happier customers.
+                </p>
+              </div>
+              <div class="q-grid-2 mt-1">
+                <div class="pros-cons-card pros">
+                  <h4 class="ans-heading">A. Organizational Factors</h4>
+                  <ul class="clean-list recallable">
+                    <li><strong>Fair Salary &amp; Benefits:</strong> Competitive pay, bonuses, and health insurance make workers feel valued.</li>
+                    <li><strong>Career Growth &amp; Promotion:</strong> Clear learning paths and fair promotions prevent boredom.</li>
+                    <li><strong>Supportive Leadership:</strong> Kind, respectful bosses who listen lift morale far more than harsh bosses.</li>
+                    <li><strong>Working Conditions:</strong> Clean, safe, ergonomic offices (or smooth hybrid WFH tools).</li>
+                    <li><strong>Job Security &amp; Fair Policies:</strong> Stable jobs and transparent rules reduce daily stress.</li>
+                    <li><strong>Work-Life Balance:</strong> Reasonable hours and respect for family time prevent burnout.</li>
+                  </ul>
+                </div>
+                <div class="pros-cons-card cons" style="background: var(--primary-soft); border-color: color-mix(in srgb, var(--primary) 25%, transparent);">
+                  <h4 class="ans-heading" style="color: var(--primary);">B. Personal &amp; Social Factors</h4>
+                  <ul class="clean-list recallable">
+                    <li><strong>Nature of Work:</strong> Interesting, meaningful tasks with freedom (autonomy) beat dull, robotic work.</li>
+                    <li><strong>Relationship with Colleagues:</strong> Friendly teammates make even tough Mondays enjoyable.</li>
+                    <li><strong>Recognition &amp; Praise:</strong> Simple appreciation for good work boosts pride immediately.</li>
+                    <li><strong>Personality &amp; Expectations:</strong> Optimistic people adapt better; mismatched expectations cause disappointment.</li>
+                    <li><strong>People Analytics Link:</strong> Companies track satisfaction via anonymous <em>pulse surveys</em> &amp; <em>eNPS</em> dashboards.</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>Job satisfaction depends on both fair pay/policies and human respect/growth. Satisfied employees stay longer, perform better, and turn into the company's biggest brand ambassadors.</p></div>
+            </div>
+          </article>
+
+          <!-- Q7 -->
+          <article class="q-card searchable" id="q7" data-q="7" data-priority="1" data-keywords="q7 maslow hierarchy needs theory pyramid physiological safety social belonging esteem self actualization diagram">
+            <div class="q-card-header" data-toggle-q="7">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="7" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q7</span><span class="prio-pill">★ Must Prepare</span><span class="mark-pill">SVG Pyramid</span></div>
+                <h3 class="q-title">Explain Maslow's Hierarchy of Needs Theory with a suitable diagram.</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="answer-block">
+                <h4 class="ans-heading">Introduction &amp; Core Idea</h4>
+                <p class="ans-intro recallable">
+                  Proposed by psychologist <strong>Abraham Maslow (1943)</strong>, this is the most famous motivation theory in OB. Maslow said human needs are arranged in a <strong>5-level pyramid</strong> from basic survival needs at the bottom to personal growth at the top. <mark>Once a lower need is reasonably satisfied, the next higher need becomes the main motivator.</mark>
+                </p>
+              </div>
+              <div class="q-grid-2-wide">
+                <div class="diagram-box">
+                  <div class="diagram-title">Maslow's Hierarchy of Needs Pyramid</div>
+                  <svg class="ob-svg recallable" viewBox="0 0 320 250" role="img" aria-label="Five-level Maslow Hierarchy of Needs pyramid diagram">
+                    <!-- 5. Self-Actualization -->
+                    <polygon points="160,14 196,60 124,60" fill="#5b21b6" />
+                    <text x="160" y="49" text-anchor="middle" font-size="8" font-weight="800" fill="#fff">Self-</text>
+                    <text x="160" y="57" text-anchor="middle" font-size="7.2" font-weight="700" fill="#fff">Actualization</text>
+                    <!-- 4. Esteem -->
+                    <polygon points="122,64 198,64 226,108 94,108" fill="#be3b4f" />
+                    <text x="160" y="85" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">4. Esteem Needs</text>
+                    <text x="160" y="99" text-anchor="middle" font-size="7.5" fill="#fff" opacity="0.92">Respect • Status • Recognition</text>
+                    <!-- 3. Social -->
+                    <polygon points="92,112 228,112 256,156 64,156" fill="#d97706" />
+                    <text x="160" y="133" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">3. Social / Belongingness</text>
+                    <text x="160" y="147" text-anchor="middle" font-size="7.5" fill="#fff" opacity="0.92">Friendship • Teamwork • Love</text>
+                    <!-- 2. Safety -->
+                    <polygon points="62,160 258,160 286,204 34,204" fill="#0f766e" />
+                    <text x="160" y="181" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">2. Safety &amp; Security</text>
+                    <text x="160" y="195" text-anchor="middle" font-size="7.5" fill="#fff" opacity="0.92">Job Security • Health • Safe Workplace</text>
+                    <!-- 1. Physiological -->
+                    <polygon points="32,208 288,208 310,244 10,244" fill="#1e3a8a" />
+                    <text x="160" y="226" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">1. Physiological Needs (Basic)</text>
+                    <text x="160" y="238" text-anchor="middle" font-size="7.5" fill="#fff" opacity="0.92">Food • Water • Rest • Basic Salary</text>
+                    <!-- Arrow -->
+                    <text x="22" y="96" font-size="8.2" font-weight="800" fill="currentColor" transform="rotate(-55 22 96)">Lower → Higher ↑</text>
+                  </svg>
+                </div>
+
+                <div class="answer-block">
+                  <h4 class="ans-heading">5 Levels &amp; Workplace Application</h4>
+                  <ol class="clean-list recallable" style="padding-left:1.25rem;">
+                    <li><strong>Physiological Needs (Survival):</strong> Food, water, shelter, rest. <em>At work:</em> Fair basic salary, lunch break, clean drinking water.</li>
+                    <li><strong>Safety &amp; Security Needs:</strong> Protection from danger &amp; loss. <em>At work:</em> Permanent contract, safe machines, PF, medical insurance.</li>
+                    <li><strong>Social / Belongingness Needs:</strong> Friendship, care &amp; acceptance. <em>At work:</em> Friendly team culture, picnics, supportive peers.</li>
+                    <li><strong>Esteem Needs:</strong> Respect, pride, status &amp; recognition. <em>At work:</em> Awards, promotions, job titles, praise from boss.</li>
+                    <li><strong>Self-Actualization Needs:</strong> Becoming the best version of yourself. <em>At work:</em> Creative freedom, challenging projects, leadership opportunities.</li>
+                  </ol>
+                </div>
+              </div>
+              <div class="example-box mt-1 recallable"><span class="ex-label">Quick Note on Limitations</span><p>Not everyone follows the exact same order (some artists chase creativity before big money), and needs can overlap at the same time. Still, Maslow gives managers an easy, timeless roadmap.</p></div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>Maslow's pyramid reminds managers that money alone only satisfies the bottom two levels. To unlock top performance and creativity, companies must also offer belonging, respect, and growth.</p></div>
+            </div>
+          </article>
+
+          <!-- Q8 -->
+          <article class="q-card searchable" id="q8" data-q="8" data-keywords="q8 motivation importance organizational performance intrinsic extrinsic productivity turnover innovation morale">
+            <div class="q-card-header" data-toggle-q="8">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="8" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q8</span><span class="mark-pill">Full Answer</span></div>
+                <h3 class="q-title">Explain the importance of motivation in organizational performance.</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="answer-block">
+                <h4 class="ans-heading">Meaning of Motivation</h4>
+                <p class="ans-def recallable">
+                  <strong>Motivation</strong> is the <mark>inner drive or willingness</mark> that pushes an employee to work energetically toward a goal. It can be <strong>Extrinsic</strong> (money, bonus, promotion, awards) or <strong>Intrinsic</strong> (pride, learning, joy in the work itself). Formula: <em>Performance = Ability × Motivation</em>!
+                </p>
+              </div>
+              <div class="types-grid mt-1 recallable">
+                <div class="type-item"><strong>1. Increases Productivity</strong><p>Motivated staff do more work in less time because they actually care about finishing goals well.</p></div>
+                <div class="type-item"><strong>2. Improves Work Quality</strong><p>Employees pay attention to detail, leading to fewer errors and happier customers.</p></div>
+                <div class="type-item"><strong>3. Reduces Absenteeism &amp; Turnover</strong><p>Energized employees skip fewer days and resist jumping to rival companies, saving hiring costs.</p></div>
+                <div class="type-item"><strong>4. Optimum Resource Use</strong><p>Less wasted time, raw material, and electricity because workers act responsibly.</p></div>
+                <div class="type-item"><strong>5. Builds Positive Team Morale</strong><p>Enthusiasm spreads — motivated people help teammates and reduce workplace conflicts.</p></div>
+                <div class="type-item"><strong>6. Accepts Change Smoothly</strong><p>Instead of fighting new software or targets, motivated teams learn and adapt willingly.</p></div>
+                <div class="type-item"><strong>7. Drives Innovation</strong><p>Workers feel safe suggesting smart ideas and going the extra mile for customers.</p></div>
+                <div class="type-item"><strong>8. Achieves Business Goals</strong><p>Aligns personal dreams (growth, pay) with company targets (sales, profit).</p></div>
+              </div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>Even a genius employee performs poorly without motivation. Combining fair extrinsic rewards with meaningful intrinsic recognition unlocks peak organizational performance.</p></div>
+            </div>
+          </article>
+
+          <!-- Q9 -->
+          <article class="q-card searchable" id="q9" data-q="9" data-keywords="q9 organizational politics power influence causes positive negative effects performance transparency fairness">
+            <div class="q-card-header" data-toggle-q="9">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="9" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q9</span><span class="mark-pill">Full Answer + Table</span></div>
+                <h3 class="q-title">Explain organizational politics and discuss its effects on organizational performance.</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="answer-block">
+                <h4 class="ans-heading">Meaning &amp; Causes</h4>
+                <p class="ans-def recallable">
+                  <strong>Organizational Politics</strong> refers to <mark>informal actions people take to gain power, influence, or personal advantage</mark> (like flattering the boss, forming cliques, or hiding info) outside official job duties. It happens mainly because of <em>scarce promotions/budgets, unclear evaluation rules, high competition, weak leadership, and sudden reorganizations.</em>
+                </p>
+              </div>
+              <div class="q-grid-2 mt-1">
+                <div class="pros-cons-card cons">
+                  <h4 class="ans-heading">⚠️ Negative Effects (Harmful Politics)</h4>
+                  <ul class="clean-list recallable">
+                    <li><strong>Lower Trust &amp; Morale:</strong> Honest workers feel demotivated when "office favorites" get promoted instead of performers.</li>
+                    <li><strong>Stress &amp; Conflict:</strong> Backbiting, blame games, and rumors destroy team peace.</li>
+                    <li><strong>Talent Loss (Turnover):</strong> Top performers quietly resign and leave for fairer companies.</li>
+                    <li><strong>Wasted Time &amp; Wrong Decisions:</strong> Energy goes into playing games instead of serving customers.</li>
+                  </ul>
+                </div>
+                <div class="pros-cons-card pros">
+                  <h4 class="ans-heading">✅ Positive Effects (Constructive Politics)</h4>
+                  <ul class="clean-list recallable">
+                    <li><strong>Building Support &amp; Alliances:</strong> Helps leaders persuade reluctant teams to accept important new projects.</li>
+                    <li><strong>Protecting Team Resources:</strong> A smart manager lobbies fairly to secure needed budget or staff for their team.</li>
+                    <li><strong>Driving Needed Change:</strong> Breaks stuck bureaucracy when formal channels move too slowly.</li>
+                    <li><strong>Career Visibility:</strong> Sharing genuine achievements helps good work get noticed fairly.</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="example-box mt-1 recallable"><span class="ex-label">How Managers Reduce Harmful Politics</span><p>Use <strong>clear, written merit criteria</strong>, open two-way communication, fair budgets, transparent People Analytics appraisal dashboards, and reward teamwork instead of gossip.</p></div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>Organizational politics cannot be removed completely, but transparent rules and ethical leadership keep it healthy and stop toxic games from hurting performance.</p></div>
+            </div>
+          </article>
+
+          <!-- Q10 -->
+          <article class="q-card searchable" id="q10" data-q="10" data-priority="2" data-keywords="q10 contemporary issues challenges leadership hybrid remote ai people analytics diversity dei mental health burnout trust ethics vuca retention quiet quitting sustainability">
+            <div class="q-card-header" data-toggle-q="10">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="10" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q10</span><span class="prio-pill">★ Must Prepare</span><span class="mark-pill">Modern OB Focus</span></div>
+                <h3 class="q-title">Discuss contemporary issues and challenges in leadership.</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="answer-block">
+                <h4 class="ans-heading">Introduction</h4>
+                <p class="ans-intro recallable">
+                  Old-style "command and control" bosses no longer work in today's fast, digital world. Modern <strong>leadership</strong> is about inspiring people, building trust, and guiding diverse teams through constant change — while facing several new challenges.
+                </p>
+              </div>
+              <div class="types-grid recallable">
+                <div class="type-item"><strong>1. Hybrid &amp; Remote Teams</strong><p>Keeping trust, teamwork, and fair visibility alive when some staff work from home and others from the office.</p></div>
+                <div class="type-item"><strong>2. AI &amp; People Analytics</strong><p>Using AI/data tools wisely for hiring and performance without losing human empathy or invading privacy.</p></div>
+                <div class="type-item"><strong>3. Diversity, Equity &amp; Inclusion (DEI)</strong><p>Managing multi-generational teams (Gen Z to Boomers) across genders, cultures, and backgrounds fairly.</p></div>
+                <div class="type-item"><strong>4. Mental Health &amp; Burnout</strong><p>Preventing overwork, screen fatigue, and stress while still hitting ambitious business targets.</p></div>
+                <div class="type-item"><strong>5. Trust &amp; Ethical Leadership</strong><p>Staying honest and transparent in an age of social media scrutiny, scams, and instant news.</p></div>
+                <div class="type-item"><strong>6. Fast Change (VUCA World)</strong><p>Leading calmly through volatile markets, economic shocks, and sudden technology shifts.</p></div>
+                <div class="type-item"><strong>7. Talent Retention &amp; "Quiet Quitting"</strong><p>Re-engaging employees who do only the bare minimum because they feel unheard or under-recognized.</p></div>
+                <div class="type-item"><strong>8. Emotional Intelligence (EQ)</strong><p>Listening deeply, controlling own temper, and reading team emotions — often valued more than IQ today.</p></div>
+                <div class="type-item"><strong>9. Profit vs Sustainability (ESG)</strong><p>Balancing quarterly profits with green goals, fair wages, and social responsibility.</p></div>
+              </div>
+              <div class="example-box mt-1 recallable"><span class="ex-label">Modern Leadership Styles That Solve These</span><p><strong>Transformational</strong> (inspires big vision) • <strong>Servant Leadership</strong> (puts team growth first) • <strong>Authentic Leadership</strong> (honest &amp; self-aware) • <strong>Agile Leadership</strong> (adapts fast to change).</p></div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>Modern leadership is human-first and data-informed. Leaders who pair Emotional Intelligence, ethics, flexibility, and People Analytics turn today's tough challenges into long-term team strength.</p></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Study Plan -->
+      <section class="section searchable" id="study-plan" data-keywords="study plan timer schedule">
+        <div class="section-header"><span class="section-tag">Smart Schedule</span><h2>⏰ Study Plan &amp; Focus Timer</h2></div>
+        <div class="table-wrap card-table">
+          <table class="data-table plan-table">
+            <thead><tr><th style="width:44px">Done</th><th>Time</th><th>Questions</th><th style="width:120px; text-align:right">Timer</th></tr></thead>
+            <tbody>
+              <tr><td><input type="checkbox" class="plan-check" data-plan="p1" /></td><td><span class="time-pill">35 min</span></td><td><strong>Q1, Q2</strong> — OB Nature &amp; Individual vs OB</td><td style="text-align:right"><button class="btn-tiny start-timer-btn" data-mins="35" data-label="Q1 &amp; Q2">▶ 35m</button></td></tr>
+              <tr><td><input type="checkbox" class="plan-check" data-plan="p2" /></td><td><span class="time-pill">35 min</span></td><td><strong>Q3, Q4</strong> — Perception &amp; Learning</td><td style="text-align:right"><button class="btn-tiny start-timer-btn" data-mins="35" data-label="Q3 &amp; Q4">▶ 35m</button></td></tr>
+              <tr><td><input type="checkbox" class="plan-check" data-plan="p3" /></td><td><span class="time-pill">40 min</span></td><td><strong>Q5, Q7</strong> — Trait/Freud &amp; Maslow Pyramid</td><td style="text-align:right"><button class="btn-tiny start-timer-btn" data-mins="40" data-label="Q5 &amp; Q7">▶ 40m</button></td></tr>
+              <tr><td><input type="checkbox" class="plan-check" data-plan="p4" /></td><td><span class="time-pill">30 min</span></td><td><strong>Q6, Q8</strong> — Job Satisfaction &amp; Motivation</td><td style="text-align:right"><button class="btn-tiny start-timer-btn" data-mins="30" data-label="Q6 &amp; Q8">▶ 30m</button></td></tr>
+              <tr><td><input type="checkbox" class="plan-check" data-plan="p5" /></td><td><span class="time-pill">30 min</span></td><td><strong>Q9, Q10</strong> — Politics &amp; Leadership Challenges</td><td style="text-align:right"><button class="btn-tiny start-timer-btn" data-mins="30" data-label="Q9 &amp; Q10">▶ 30m</button></td></tr>
+              <tr><td><input type="checkbox" class="plan-check" data-plan="p6" /></td><td><span class="time-pill morning-pill">Final 15m</span></td><td><strong>Flashcards + Diagrams Quick Revision</strong></td><td style="text-align:right"><button class="btn-tiny start-timer-btn" data-mins="15" data-label="Quick Revision">▶ 15m</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Flashcards -->
+      <section class="section searchable" id="memory-tricks" data-keywords="flashcards ocean maslow freud perception vuca">
+        <div class="section-header"><span class="section-tag">Active Recall • Tap to Flip</span><h2>⚡ Memory Flashcards</h2></div>
+        <div class="flashcard-grid">
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q1</span><strong>3 Levels of OB</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">I → G → O</span><small>Individual • Group • Organization</small></div></div></button>
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q3</span><strong>Perception Steps</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">S-S-O-I-R</span><small>Stimuli • Select • Organize • Interpret • Respond</small></div></div></button>
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q5</span><strong>Big Five Traits</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">OCEAN</span><small>Open • Consc. • Extra • Agree • Neurotic</small></div></div></button>
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q5</span><strong>Freud's 3 Forces</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">Id • Ego • Superego</span><small>Pleasure • Reality • Moral</small></div></div></button>
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q7</span><strong>Maslow (1943) Order</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">P-S-S-E-SA</span><small>Physio • Safety • Social • Esteem • Self-Act.</small></div></div></button>
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q8</span><strong>Performance Formula</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">Ability × Motivation</span><small>Skills alone aren't enough!</small></div></div></button>
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q10</span><strong>VUCA Stands For</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">V-U-C-A</span><small>Volatile • Uncertain • Complex • Ambiguous</small></div></div></button>
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">HR</span><strong>Analytics Tools</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">Pulse &amp; eNPS</span><small>Track satisfaction &amp; attrition early</small></div></div></button>
+        </div>
+      </section>
+
+      <!-- Exam Tips -->
+      <section class="section searchable" id="exam-tips" data-keywords="exam writing tips diagrams maslow iceberg">
+        <div class="final-card">
+          <span class="section-tag tag-light">✍️ High-Scoring Presentation</span>
+          <h2>Full Marks lane ke 5 Smart Tips:</h2>
+          <ol class="top-5-list">
+            <li><strong>Q7 mein Maslow's Pyramid zaroor draw karo</strong> — crisp labels + 1 workplace line per level!</li>
+            <li><strong>Q5 mein OCEAN + Iceberg Mind diagram</strong> banao — examiners love clean visuals.</li>
+            <li><strong>People Analytics ka 1-line touch</strong> Q1, Q4, Q6, Q9, Q10 mein daalne se MBA answers modern lagte hain.</li>
+            <li><strong>Q9 (Politics) mein Positive vs Negative dono likho</strong> — balanced answers score highest.</li>
+            <li><strong>Underline author names &amp; keywords:</strong> <em>Abraham Maslow (1943), Sigmund Freud, Gordon Allport, Halo Effect, VUCA, DEI, EQ.</em></li>
+          </ol>
+          <button type="button" class="btn-white" id="openCheatSheetFooter">Open 2-Page Cheat Sheet (Print / PDF)</button>
+        </div>
+      </section>
+
+      <footer class="page-footer">
+        <p>All the best for Organizational Behaviour &amp; People Analytics! 🌟</p>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Cheat Sheet Modal -->
+  <div class="cheat-modal" id="cheatModal" hidden aria-modal="true" role="dialog" aria-labelledby="cheatModalTitle">
+    <div class="cheat-shell">
+      <div class="cheat-toolbar no-print">
+        <div>
+          <h2 id="cheatModalTitle">OB &amp; People Analytics — 2-Page Cheat Sheet</h2>
+          <p class="muted">All 10 questions &amp; memory acronyms condensed for fast revision or PDF printing.</p>
+        </div>
+        <div class="cheat-btns">
+          <button type="button" class="btn-primary" id="printCheatBtn">🖨 Print / Save PDF</button>
+          <button type="button" class="icon-btn" id="closeCheatBtn" aria-label="Close cheat sheet">&times;</button>
+        </div>
+      </div>
+      <div class="cheat-paper">
+        <div class="cheat-header">
+          <h1>Organizational Behaviour &amp; People Analytics — Cheat Sheet</h1>
+          <p>Easy English • Acronyms • Key Authors • All 10 Questions</p>
+        </div>
+        <div class="cheat-cols">
+          <div class="cs-box"><h3>Q1. OB Nature</h3><p>Study of how people act at <strong>Individual, Group &amp; Org</strong> levels. Multidisciplinary, Science &amp; Art, Humanistic, Goal-oriented, Dynamic, Systems approach + People Analytics.</p></div>
+          <div class="cs-box"><h3>Q2. Individual vs OB</h3><p>Two-way link: individual traits (personality, attitude, values, learning, motivation) shape culture; culture shapes individuals back.</p></div>
+          <div class="cs-box"><h3>Q3. Perception</h3><p><strong>S-S-O-I-R:</strong> Stimuli → Selection → Organization → Interpretation → Response. Factors: Perceiver, Target, Situation. Errors: Halo, Stereotyping, Selective, Attribution.</p></div>
+          <div class="cs-box"><h3>Q4. Learning</h3><p>Relatively permanent change in behaviour via practice/training. Boosts speed, quality, innovation, retention. Ways: Operant, Social/Observational, On-the-job, Classical.</p></div>
+          <div class="cs-box"><h3>Q5. Personality Theories</h3><p><strong>Trait (Allport / Big Five OCEAN):</strong> Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism. <strong>Freud:</strong> Iceberg (Conscious/Pre/Unconscious) + Id/Ego/Superego.</p></div>
+          <div class="cs-box"><h3>Q6. Job Satisfaction</h3><p>Positive feeling toward job. <strong>Org:</strong> pay, growth, boss, safety, policies, work-life. <strong>Personal:</strong> interesting work, friends, praise, expectations. Measured via eNPS / pulse surveys.</p></div>
+          <div class="cs-box"><h3>Q7. Maslow (1943)</h3><p>5-level pyramid: <strong>1. Physiological → 2. Safety → 3. Social → 4. Esteem → 5. Self-Actualization.</strong> Satisfied lower need unlocks next higher need.</p></div>
+          <div class="cs-box"><h3>Q8. Motivation Importance</h3><p><code>Performance = Ability × Motivation</code>. Intrinsic vs Extrinsic. Drives productivity, quality, low turnover, resource efficiency, morale, adaptability &amp; innovation.</p></div>
+          <div class="cs-box"><h3>Q9. Org Politics</h3><p>Informal power play for self-interest. <strong>Negative:</strong> low trust, stress, unfair promotions, turnover. <strong>Positive:</strong> alliances, needed change. Fix: transparency &amp; fair analytics.</p></div>
+          <div class="cs-box"><h3>Q10. Leadership Challenges</h3><p>Hybrid/remote teams, AI &amp; People Analytics, DEI, burnout/mental health, ethics/trust, VUCA change, quiet quitting, EQ, ESG sustainability. Styles: Transformational, Servant, Authentic, Agile.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (() => {
+      const STORAGE_KEY = 'ob_exam_prep_v1';
+      let state = loadState();
+      function loadState() {
+        try {
+          const s = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+          return { theme: s.theme === 'dark' ? 'dark' : 'light', doneQ: s.doneQ || {}, donePlan: s.donePlan || {} };
+        } catch { return { theme: 'light', doneQ: {}, donePlan: {} }; }
+      }
+      function saveState() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {} }
+
+      let toastTimer = null;
+      const toastEl = document.getElementById('toast');
+      function showToast(msg) { toastEl.textContent = msg; toastEl.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200); }
+
+      const html = document.documentElement;
+      function applyTheme(t) { html.setAttribute('data-theme', t); state.theme = t; saveState(); }
+      applyTheme(state.theme);
+      document.getElementById('themeToggle').addEventListener('click', () => applyTheme(state.theme === 'dark' ? 'light' : 'dark'));
+
+      const sidebar = document.getElementById('sidebar');
+      const overlay = document.getElementById('sidebarOverlay');
+      function closeSidebar() { sidebar.classList.remove('open'); overlay.classList.remove('open'); }
+      document.getElementById('menuBtn').addEventListener('click', () => { sidebar.classList.add('open'); overlay.classList.add('open'); });
+      document.getElementById('sidebarClose').addEventListener('click', closeSidebar);
+      overlay.addEventListener('click', closeSidebar);
+      document.querySelectorAll('.sidebar .nav-link').forEach((l) => l.addEventListener('click', () => { if (window.innerWidth <= 1024) closeSidebar(); }));
+
+      function updateProgressUI() {
+        let done = 0;
+        for (let i = 1; i <= 10; i++) {
+          const ok = !!state.doneQ[i];
+          if (ok) done++;
+          document.getElementById(`q${i}`)?.classList.toggle('is-done', ok);
+          const cb = document.querySelector(`[data-q-check="${i}"]`);
+          if (cb) cb.checked = ok;
+          document.querySelector(`.nav-q[data-q="${i}"]`)?.classList.toggle('is-done', ok);
+        }
+        document.getElementById('progressCount').textContent = `${done} / 10`;
+        document.getElementById('progressFill').style.width = `${done * 10}%`;
+        document.getElementById('progressBar').setAttribute('aria-valuenow', String(done));
+        document.getElementById('progressHint').textContent =
+          done === 0 ? 'Mark each question done as you revise.' :
+          done < 5 ? 'Great start! Hit Q1, Q3, Q5, Q7 & Q10 early.' :
+          done < 10 ? 'Almost there! Keep going 💪' : 'All 10 questions ready! You got this 🎉';
+        document.querySelectorAll('.plan-check').forEach((cb) => { cb.checked = !!state.donePlan[cb.dataset.plan]; });
+      }
+      document.querySelectorAll('.done-checkbox').forEach((cb) => {
+        cb.addEventListener('change', (e) => {
+          state.doneQ[e.target.dataset.qCheck] = e.target.checked;
+          saveState(); updateProgressUI();
+          if (e.target.checked) showToast(`Q${e.target.dataset.qCheck} marked ready ✓`);
+        });
+      });
+      document.querySelectorAll('.plan-check').forEach((cb) => {
+        cb.addEventListener('change', (e) => { state.donePlan[e.target.dataset.plan] = e.target.checked; saveState(); });
+      });
+      document.getElementById('resetProgressBtn').addEventListener('click', () => {
+        if (confirm('Reset all checkmarks?')) { state.doneQ = {}; state.donePlan = {}; saveState(); updateProgressUI(); showToast('Progress cleared.'); }
+      });
+      updateProgressUI();
+
+      document.querySelectorAll('[data-toggle-q]').forEach((h) => h.addEventListener('click', () => document.getElementById(`q${h.dataset.toggleQ}`)?.classList.toggle('is-collapsed')));
+      document.getElementById('expandAllBtn').addEventListener('click', () => document.querySelectorAll('.q-card').forEach((c) => c.classList.remove('is-collapsed')));
+      document.getElementById('collapseAllBtn').addEventListener('click', () => document.querySelectorAll('.q-card').forEach((c) => c.classList.add('is-collapsed')));
+
+      const searchInput = document.getElementById('searchInput');
+      const searchClear = document.getElementById('searchClear');
+      const searchBanner = document.getElementById('searchBanner');
+      function runSearch(raw) {
+        const q = raw.trim().toLowerCase();
+        searchClear.hidden = !q;
+        const qCards = document.querySelectorAll('.q-card');
+        const secs = document.querySelectorAll('section.searchable');
+        if (!q) { qCards.forEach((e) => e.classList.remove('search-hidden')); secs.forEach((e) => e.classList.remove('search-hidden')); searchBanner.hidden = true; return; }
+        let qHits = 0, sHits = 0;
+        qCards.forEach((c) => { const hit = (`${c.dataset.keywords || ''} ${c.textContent}`).toLowerCase().includes(q); c.classList.toggle('search-hidden', !hit); if (hit) { qHits++; c.classList.remove('is-collapsed'); } });
+        secs.forEach((s) => { const hit = (`${s.dataset.keywords || ''} ${s.textContent}`).toLowerCase().includes(q); s.classList.toggle('search-hidden', !hit); if (hit) sHits++; });
+        searchBanner.hidden = false;
+        document.getElementById('searchResultText').textContent = `Showing ${qHits} question(s) and ${sHits} section(s) matching "${raw.trim()}"`;
+      }
+      searchInput.addEventListener('input', (e) => runSearch(e.target.value));
+      function resetSearch() { searchInput.value = ''; runSearch(''); searchInput.focus(); }
+      searchClear.addEventListener('click', resetSearch);
+      document.getElementById('clearSearchBanner').addEventListener('click', resetSearch);
+
+      const recallToggle = document.getElementById('recallToggle');
+      const recallBanner = document.getElementById('recallBanner');
+      function setRecall(on) {
+        document.body.classList.toggle('recall-mode', on); recallToggle.classList.toggle('is-active', on); recallBanner.hidden = !on;
+        if (!on) document.querySelectorAll('.recallable.revealed').forEach((e) => e.classList.remove('revealed'));
+        else { document.querySelectorAll('.q-card').forEach((c) => c.classList.remove('is-collapsed')); showToast('Recall Mode ON — click blurred blocks to peek!'); }
+      }
+      recallToggle.addEventListener('click', () => setRecall(!document.body.classList.contains('recall-mode')));
+      document.getElementById('exitRecallBtn').addEventListener('click', () => setRecall(false));
+      document.addEventListener('click', (e) => { if (document.body.classList.contains('recall-mode')) { const blk = e.target.closest('.recallable'); if (blk) blk.classList.toggle('revealed'); } });
+
+      document.querySelectorAll('.flashcard').forEach((fc) => fc.addEventListener('click', () => fc.classList.toggle('is-flipped')));
+
+      const fTimer = document.getElementById('floatingTimer');
+      const tDisp = document.getElementById('timerDisplay');
+      const tPause = document.getElementById('timerPauseBtn');
+      let tId = null, rem = 0, paused = false;
+      function renderT() { tDisp.textContent = `${String(Math.floor(rem/60)).padStart(2,'0')}:${String(rem%60).padStart(2,'0')}`; }
+      function stopT() { clearInterval(tId); tId = null; paused = false; fTimer.hidden = true; tPause.textContent = 'Pause'; }
+      document.querySelectorAll('.start-timer-btn').forEach((b) => b.addEventListener('click', () => {
+        stopT(); rem = Number(b.dataset.mins) * 60; document.getElementById('timerLabel').textContent = b.dataset.label; fTimer.hidden = false; renderT();
+        tId = setInterval(() => { if (paused) return; rem--; if (rem <= 0) { stopT(); showToast(`⏰ Time's up for ${b.dataset.label}!`); return; } renderT(); }, 1000);
+        showToast(`Started ${b.dataset.mins}m timer`);
+      }));
+      tPause.addEventListener('click', () => { paused = !paused; tPause.textContent = paused ? 'Resume' : 'Pause'; });
+      document.getElementById('timerStopBtn').addEventListener('click', stopT);
+
+      const cheatModal = document.getElementById('cheatModal');
+      function openCheat() { cheatModal.hidden = false; document.body.style.overflow = 'hidden'; }
+      function closeCheat() { cheatModal.hidden = true; document.body.style.overflow = ''; }
+      document.getElementById('cheatSheetBtn').addEventListener('click', openCheat);
+      document.getElementById('openCheatSheetFooter').addEventListener('click', openCheat);
+      document.getElementById('closeCheatBtn').addEventListener('click', closeCheat);
+      cheatModal.addEventListener('click', (e) => { if (e.target === cheatModal) closeCheat(); });
+      document.getElementById('printCheatBtn').addEventListener('click', () => window.print());
+
+      document.addEventListener('keydown', (e) => {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); searchInput.focus(); }
+        else if (e.key === 'Escape') { if (!cheatModal.hidden) closeCheat(); }
+      });
+    })();
+  </script>
+</body>
+</html>
