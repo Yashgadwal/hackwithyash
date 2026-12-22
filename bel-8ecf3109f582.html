@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dynamics of Business Environment &amp; Legal Framework — MBA Prep</title>
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f4f6fa;
+      --bg-elev: #ffffff;
+      --bg-soft: #ebeef6;
+      --bg-sidebar: #f8f9fc;
+      --border: #d8deec;
+      --border-strong: #c2cbe0;
+
+      --text: #161d2e;
+      --text-soft: #475066;
+      --text-muted: #6e778f;
+
+      /* Authoritative Corporate Navy & Emerald theme */
+      --primary: #1e3a8a;
+      --primary-soft: #eaf0fd;
+      --primary-hover: #172e6e;
+
+      --accent: #047857;
+      --accent-soft: #e6f6f0;
+
+      --amber: #b45309;
+      --amber-soft: #fef4e2;
+      --amber-border: #f3cf91;
+
+      --danger: #b91c1c;
+      --danger-soft: #feecec;
+
+      --success: #15803d;
+      --success-soft: #eaf8ef;
+
+      --mark-bg: #fff0b3;
+      --mark-text: #3d2c00;
+
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04), 0 4px 12px rgba(15, 23, 42, 0.03);
+      --shadow-md: 0 8px 26px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 18px 48px rgba(15, 23, 42, 0.18);
+
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --sidebar-w: 280px;
+      --topbar-h: 64px;
+
+      --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0c101a;
+      --bg-elev: #141a29;
+      --bg-soft: #1d2538;
+      --bg-sidebar: #101522;
+      --border: #28324a;
+      --border-strong: #394666;
+
+      --text: #eef2fa;
+      --text-soft: #b8c2d9;
+      --text-muted: #8490ad;
+
+      --primary: #60a5fa;
+      --primary-soft: rgba(96, 165, 250, 0.15);
+      --primary-hover: #93c5fd;
+
+      --accent: #34d399;
+      --accent-soft: rgba(52, 211, 153, 0.14);
+
+      --amber: #f5b942;
+      --amber-soft: rgba(245, 185, 66, 0.13);
+      --amber-border: rgba(245, 185, 66, 0.36);
+
+      --danger: #f87171;
+      --danger-soft: rgba(248, 113, 113, 0.13);
+
+      --success: #4ade80;
+      --success-soft: rgba(74, 222, 128, 0.12);
+
+      --mark-bg: rgba(245, 197, 66, 0.24);
+      --mark-text: #ffe599;
+
+      --shadow-sm: 0 2px 8px rgba(0,0,0,0.3);
+      --shadow-md: 0 10px 28px rgba(0,0,0,0.42);
+      --shadow-lg: 0 24px 60px rgba(0,0,0,0.62);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--topbar-h) + 22px); }
+    body { margin: 0; font-family: var(--font-sans); background: var(--bg); color: var(--text); line-height: 1.65; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    h1, h2, h3, h4, p, ul, ol, blockquote { margin-top: 0; }
+    a { color: inherit; text-decoration: none; }
+    button, input { font-family: inherit; }
+    mark { background: var(--mark-bg); color: var(--mark-text); padding: 1px 6px; border-radius: 5px; font-weight: 600; }
+    code { font-family: var(--font-mono); background: var(--bg-soft); padding: 2px 6px; border-radius: 5px; font-size: 0.87em; font-weight: 600; color: var(--primary); }
+    .muted { color: var(--text-muted); }
+    .mt-1 { margin-top: 1.15rem; }
+    .small-mt { margin-top: 0.85rem; }
+
+    /* Sidebar */
+    .sidebar { position: fixed; inset: 0 auto 0 0; width: var(--sidebar-w); background: var(--bg-sidebar); border-right: 1px solid var(--border); display: flex; flex-direction: column; z-index: 40; transition: transform 0.25s ease; }
+    .sidebar-brand { display: flex; align-items: center; gap: 0.75rem; padding: 1rem 1.15rem; border-bottom: 1px solid var(--border); }
+    .brand-mark { width: 38px; height: 38px; border-radius: 10px; background: linear-gradient(135deg, var(--primary), var(--accent)); color: #fff; font-family: var(--font-display); font-weight: 700; font-size: 0.92rem; display: grid; place-items: center; flex-shrink: 0; }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+    .brand-title { font-weight: 800; font-size: 0.92rem; }
+    .brand-sub { font-size: 0.71rem; color: var(--text-muted); }
+    .sidebar-close { display: none; margin-left: auto; font-size: 1.4rem; }
+
+    .progress-card { margin: 0.9rem 1rem 0.6rem; padding: 0.85rem; background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius-md); }
+    .progress-head { display: flex; justify-content: space-between; font-size: 0.78rem; font-weight: 700; margin-bottom: 0.45rem; }
+    .progress-count { font-family: var(--font-mono); color: var(--primary); }
+    .progress-track { height: 7px; background: var(--bg-soft); border-radius: 99px; overflow: hidden; }
+    .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--primary), var(--accent)); border-radius: 99px; transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1); }
+    .progress-hint { margin: 0.45rem 0 0; font-size: 0.72rem; color: var(--text-muted); }
+
+    .nav-scroll { flex: 1; overflow-y: auto; padding: 0.4rem 0.75rem 1rem; }
+    .nav-group { margin-bottom: 1rem; }
+    .nav-group-label { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); padding: 0.4rem 0.6rem 0.3rem; }
+    .nav-link { display: flex; align-items: center; gap: 0.55rem; padding: 0.44rem 0.6rem; border-radius: 8px; font-size: 0.83rem; font-weight: 500; color: var(--text-soft); }
+    .nav-link:hover { background: var(--bg-soft); color: var(--text); }
+    .nav-link.active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+    .nav-emoji { width: 1.2rem; text-align: center; }
+
+    .q-badge { font-family: var(--font-mono); font-size: 0.68rem; font-weight: 700; min-width: 30px; text-align: center; padding: 2px 5px; border-radius: 6px; background: var(--bg-soft); color: var(--text-soft); }
+    .q-badge.prio-top { background: var(--primary-soft); color: var(--primary); }
+    .nav-q-title { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .done-dot { width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid var(--border-strong); flex-shrink: 0; }
+    .nav-q.is-done .done-dot { background: var(--success); border-color: var(--success); }
+    .sidebar-footer { padding: 0.75rem 1rem; border-top: 1px solid var(--border); }
+    .sidebar-overlay { display: none; position: fixed; inset: 0; background: rgba(10,14,26,0.5); z-index: 35; backdrop-filter: blur(2px); }
+
+    /* Shell & Topbar */
+    .main-shell { margin-left: var(--sidebar-w); min-height: 100vh; display: flex; flex-direction: column; }
+    .topbar { position: sticky; top: 0; height: var(--topbar-h); padding: 0 1.75rem; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; gap: 1rem; z-index: 30; }
+    .topbar-left { display: flex; align-items: center; gap: 0.75rem; flex: 1; min-width: 0; }
+    .menu-btn { display: none; }
+    .search-wrap { position: relative; width: 100%; max-width: 400px; }
+    .search-icon { position: absolute; left: 0.75rem; top: 50%; transform: translateY(-50%); color: var(--text-muted); pointer-events: none; }
+    .search-input { width: 100%; height: 38px; padding: 0 2rem 0 2.3rem; border-radius: 99px; border: 1px solid var(--border); background: var(--bg-elev); color: var(--text); font-size: 0.86rem; outline: none; }
+    .search-input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px var(--primary-soft); }
+    .search-clear { position: absolute; right: 0.6rem; top: 50%; transform: translateY(-50%); border: none; background: transparent; color: var(--text-muted); font-size: 1.15rem; cursor: pointer; }
+    .topbar-actions { display: flex; align-items: center; gap: 0.5rem; flex-shrink: 0; }
+
+    .icon-btn { width: 36px; height: 36px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg-elev); color: var(--text); display: grid; place-items: center; cursor: pointer; }
+    .icon-btn:hover { background: var(--bg-soft); border-color: var(--border-strong); }
+    .sun-icon { display: none; } .moon-icon { display: block; }
+    [data-theme="dark"] .sun-icon { display: block; }
+    [data-theme="dark"] .moon-icon { display: none; }
+
+    .pill-btn { display: inline-flex; align-items: center; gap: 0.45rem; height: 36px; padding: 0 0.85rem; border-radius: 99px; border: 1px solid var(--border); background: var(--bg-elev); color: var(--text); font-size: 0.82rem; font-weight: 600; cursor: pointer; }
+    .pill-btn:hover { background: var(--bg-soft); border-color: var(--border-strong); }
+    .pill-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--border-strong); }
+    .pill-btn.is-active { background: var(--amber-soft); border-color: var(--amber-border); color: var(--amber); }
+    .pill-btn.is-active .pill-dot { background: var(--amber); }
+
+    .btn-primary { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.7rem 1.25rem; border-radius: 10px; border: none; background: var(--primary); color: #fff; font-weight: 700; font-size: 0.9rem; cursor: pointer; }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-secondary { display: inline-flex; align-items: center; padding: 0.7rem 1.1rem; border-radius: 10px; border: 1px solid var(--border-strong); background: var(--bg-elev); color: var(--text); font-weight: 600; font-size: 0.88rem; cursor: pointer; }
+    .btn-secondary:hover { background: var(--bg-soft); }
+    .btn-small { padding: 0.42rem 0.78rem; border-radius: 8px; border: 1px solid var(--border); background: var(--bg-elev); color: var(--text-soft); font-size: 0.78rem; font-weight: 600; cursor: pointer; }
+    .btn-small:hover { background: var(--bg-soft); color: var(--text); }
+    .btn-subtle { width: 100%; padding: 0.48rem 0.8rem; border-radius: 8px; border: 1px dashed var(--border-strong); background: transparent; color: var(--text-muted); font-size: 0.78rem; font-weight: 600; cursor: pointer; }
+    .btn-subtle:hover { color: var(--danger); border-color: var(--danger); background: var(--danger-soft); }
+    .btn-tiny { padding: 0.34rem 0.72rem; border-radius: 99px; border: 1px solid var(--primary); background: var(--primary-soft); color: var(--primary); font-size: 0.76rem; font-weight: 700; cursor: pointer; }
+    .btn-tiny:hover { background: var(--primary); color: #fff; }
+    .link-btn { border: none; background: transparent; color: var(--primary); font-weight: 700; cursor: pointer; text-decoration: underline; }
+
+    .search-banner, .recall-banner { margin: 0.9rem auto 0; width: min(100% - 2.5rem, 1020px); padding: 0.75rem 1.05rem; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: space-between; gap: 1rem; font-size: 0.86rem; }
+    .search-banner[hidden], .recall-banner[hidden], .floating-timer[hidden], .cheat-modal[hidden] { display: none !important; }
+    .search-banner { background: var(--primary-soft); border: 1px solid color-mix(in srgb, var(--primary) 28%, transparent); }
+    .recall-banner { background: var(--amber-soft); border: 1px solid var(--amber-border); }
+
+    .floating-timer { position: fixed; right: 1.5rem; bottom: 1.5rem; z-index: 45; display: flex; align-items: center; gap: 1rem; padding: 0.75rem 1rem; border-radius: 14px; background: var(--text); color: var(--bg); box-shadow: var(--shadow-lg); }
+    .timer-meta { display: flex; flex-direction: column; line-height: 1.15; }
+    .timer-label { font-size: 0.7rem; opacity: 0.75; font-weight: 600; }
+    .timer-display { font-family: var(--font-mono); font-size: 1.25rem; font-weight: 700; }
+    .timer-btns { display: flex; gap: 0.35rem; }
+    .timer-btn { padding: 0.32rem 0.65rem; border-radius: 8px; border: 1px solid rgba(255,255,255,0.22); background: rgba(255,255,255,0.1); color: inherit; font-size: 0.76rem; font-weight: 700; cursor: pointer; }
+    [data-theme="dark"] .timer-btn { border-color: rgba(0,0,0,0.22); background: rgba(0,0,0,0.1); }
+
+    .content { width: min(100% - 2.5rem, 1020px); margin: 0 auto; padding: 2rem 0 4rem; }
+
+    /* Hero */
+    .hero {
+      padding: 2.5rem 2.3rem; border-radius: 22px;
+      background:
+        radial-gradient(circle at 92% 10%, color-mix(in srgb, var(--primary) 17%, transparent), transparent 45%),
+        radial-gradient(circle at 8% 92%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 42%),
+        var(--bg-elev);
+      border: 1px solid var(--border); box-shadow: var(--shadow-md); margin-bottom: 2.5rem;
+    }
+    .hero-kicker { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.32rem 0.8rem; border-radius: 99px; background: var(--primary-soft); color: var(--primary); font-size: 0.74rem; font-weight: 700; margin-bottom: 1rem; }
+    .kicker-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--primary); }
+    .hero-title { font-family: var(--font-display); font-size: clamp(1.85rem, 3.8vw, 2.75rem); line-height: 1.12; letter-spacing: -0.025em; margin-bottom: 0.85rem; }
+    .amp { font-style: italic; color: var(--accent); font-weight: 600; }
+    .hero-subtitle { max-width: 70ch; font-size: 0.99rem; color: var(--text-soft); margin-bottom: 1.45rem; }
+    .hero-stats { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-bottom: 1.5rem; }
+    .stat-chip { display: flex; align-items: baseline; gap: 0.45rem; padding: 0.5rem 0.9rem; border-radius: 10px; background: var(--bg-soft); border: 1px solid var(--border); }
+    .stat-num { font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; }
+    .stat-lbl { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+
+    /* Sections */
+    .section { margin-bottom: 2.9rem; }
+    .section-header { margin-bottom: 1.2rem; }
+    .section-header-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .section-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--primary); margin-bottom: 0.3rem; }
+    .tag-light { color: rgba(255,255,255,0.85); }
+    .section-header h2 { font-family: var(--font-display); font-size: clamp(1.45rem, 2.5vw, 1.88rem); letter-spacing: -0.02em; margin-bottom: 0.3rem; line-height: 1.2; }
+    .section-desc { color: var(--text-soft); font-size: 0.94rem; margin-bottom: 0; }
+
+    /* Question Cards */
+    .q-controls { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .questions-stack { display: flex; flex-direction: column; gap: 1.15rem; }
+    .q-card { background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); overflow: hidden; }
+    .q-card.is-done { border-left: 4px solid var(--success); }
+    .q-card-header { display: flex; align-items: center; gap: 0.9rem; padding: 1.1rem 1.35rem; cursor: pointer; user-select: none; }
+    .q-card-header:hover { background: color-mix(in srgb, var(--bg-soft) 55%, transparent); }
+    .q-check { position: relative; width: 22px; height: 22px; flex-shrink: 0; cursor: pointer; }
+    .q-check input { position: absolute; opacity: 0; cursor: pointer; width: 100%; height: 100%; margin: 0; }
+    .checkmark { position: absolute; inset: 0; border-radius: 7px; border: 2px solid var(--border-strong); background: var(--bg-elev); }
+    .q-check input:checked + .checkmark { background: var(--success); border-color: var(--success); }
+    .q-check input:checked + .checkmark::after { content: ''; position: absolute; left: 6px; top: 2px; width: 6px; height: 11px; border: solid #fff; border-width: 0 2.3px 2.3px 0; transform: rotate(45deg); }
+    .q-head-main { flex: 1; min-width: 0; }
+    .q-meta { display: flex; align-items: center; gap: 0.45rem; margin-bottom: 0.25rem; flex-wrap: wrap; }
+    .q-number-pill { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 6px; background: var(--primary); color: #fff; }
+    .prio-pill { font-size: 0.7rem; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: var(--accent-soft); color: var(--accent); }
+    .mark-pill { font-size: 0.7rem; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: var(--amber-soft); color: var(--amber); }
+    .q-title { font-family: var(--font-display); font-size: 1.16rem; line-height: 1.3; margin: 0; }
+    .chevron { font-size: 1.3rem; color: var(--text-muted); transition: transform 0.22s ease; }
+    .q-card.is-collapsed .chevron { transform: rotate(-90deg); }
+    .q-card.is-collapsed .q-card-body { display: none; }
+    .q-card-body { padding: 1.2rem 1.35rem 1.4rem; border-top: 1px solid var(--border); }
+
+    .answer-block { margin-bottom: 0.95rem; }
+    .answer-block:last-child { margin-bottom: 0; }
+    .ans-heading { font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--primary); margin-bottom: 0.55rem; }
+    .ans-intro { margin: 0; padding: 0.85rem 1rem; border-radius: var(--radius-sm); background: color-mix(in srgb, var(--primary-soft) 65%, var(--bg-elev)); border: 1px solid color-mix(in srgb, var(--primary) 20%, transparent); font-size: 0.94rem; line-height: 1.7; }
+    .ans-def { margin: 0; padding: 0.85rem 1rem; border-radius: var(--radius-sm); background: var(--bg-soft); border-left: 3.5px solid var(--primary); font-size: 0.94rem; }
+    .q-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .q-grid-2-wide { display: grid; grid-template-columns: 1.15fr 1fr; gap: 1.1rem; align-items: start; }
+
+    .clean-list { margin: 0; padding-left: 1.15rem; font-size: 0.91rem; color: var(--text-soft); }
+    .clean-list li { margin-bottom: 0.5rem; line-height: 1.62; }
+    .clean-list li strong { color: var(--text); }
+    .two-col-list { columns: 2; column-gap: 1.5rem; }
+
+    .types-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.65rem; }
+    .type-item { padding: 0.78rem 0.92rem; border-radius: 10px; background: var(--bg-soft); border: 1px solid var(--border); }
+    .type-item strong { display: block; font-size: 0.89rem; margin-bottom: 0.22rem; }
+    .type-item p { margin: 0; font-size: 0.83rem; color: var(--text-soft); line-height: 1.5; }
+
+    .approach-card { background: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 1rem 1.1rem; font-size: 0.89rem; }
+    .approach-head { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.6rem; }
+    .approach-tag { font-weight: 800; font-size: 0.78rem; padding: 0.24rem 0.62rem; border-radius: 6px; }
+    .tag-navy { background: var(--primary-soft); color: var(--primary); }
+    .tag-emerald { background: var(--accent-soft); color: var(--accent); }
+    .author-badge { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; color: var(--text-muted); }
+
+    .example-box { padding: 0.88rem 1rem; border-radius: var(--radius-sm); background: var(--amber-soft); border: 1px solid var(--amber-border); font-size: 0.9rem; }
+    .ex-label { display: inline-block; font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--amber); margin-bottom: 0.22rem; }
+    .example-box p { margin: 0; }
+
+    .conclusion-box { padding: 0.9rem 1.05rem; border-radius: var(--radius-sm); background: var(--accent-soft); border: 1px solid color-mix(in srgb, var(--accent) 28%, transparent); font-size: 0.92rem; }
+    .con-label { display: inline-block; font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 0.22rem; }
+    .conclusion-box p { margin: 0; }
+
+    .diagram-box { background: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 1rem; }
+    .diagram-title { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); text-align: center; margin-bottom: 0.65rem; }
+    .law-svg { width: 100%; height: auto; display: block; color: var(--text); background: var(--bg-elev); border: 1px solid var(--border); border-radius: 10px; padding: 0.45rem; }
+    .diagram-note { margin: 0.65rem 0 0; font-size: 0.76rem; color: var(--text-muted); text-align: center; }
+
+    .callout { display: flex; gap: 0.75rem; padding: 0.85rem 1rem; border-radius: var(--radius-md); background: var(--amber-soft); border: 1px solid var(--amber-border); font-size: 0.87rem; margin-top: 0.9rem; }
+
+    .table-wrap { width: 100%; overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius-md); }
+    .card-table { background: var(--bg-elev); box-shadow: var(--shadow-sm); }
+    .data-table { width: 100%; border-collapse: collapse; font-size: 0.87rem; }
+    .data-table th { text-align: left; padding: 0.7rem 0.9rem; background: var(--bg-soft); border-bottom: 1px solid var(--border); font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-soft); }
+    .data-table td { padding: 0.66rem 0.9rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .data-table tbody tr:last-child td { border-bottom: none; }
+
+    .acts-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); gap: 0.7rem; }
+    .act-card { background: var(--bg-elev); border: 1px solid var(--border); border-left: 4px solid var(--primary); border-radius: 10px; padding: 0.8rem 0.95rem; box-shadow: var(--shadow-sm); }
+    .act-year { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; color: var(--accent); }
+    .act-card strong { display: block; font-size: 0.9rem; margin: 0.15rem 0 0.2rem; }
+    .act-card small { font-size: 0.78rem; color: var(--text-muted); }
+
+    .flashcard-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.85rem; }
+    .flashcard { perspective: 1000px; height: 132px; border: none; padding: 0; background: transparent; cursor: pointer; text-align: center; }
+    .fc-inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1); }
+    .flashcard.is-flipped .fc-inner { transform: rotateY(180deg); }
+    .fc-front, .fc-back { position: absolute; inset: 0; backface-visibility: hidden; border-radius: var(--radius-md); border: 1px solid var(--border); padding: 0.9rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.25rem; box-shadow: var(--shadow-sm); }
+    .fc-front { background: var(--bg-elev); color: var(--text); }
+    .fc-front small { font-size: 0.72rem; color: var(--text-muted); }
+    .fc-cat { font-family: var(--font-mono); font-size: 0.68rem; font-weight: 700; padding: 2px 7px; border-radius: 99px; background: var(--primary-soft); color: var(--primary); }
+    .fc-back { background: linear-gradient(135deg, var(--primary), var(--accent)); color: #fff; transform: rotateY(180deg); border-color: transparent; }
+    .fc-code { font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; }
+    .fc-back small { font-size: 0.74rem; opacity: 0.92; }
+
+    .final-card { padding: 2rem 2.2rem; border-radius: 22px; background: linear-gradient(135deg, #1e3a8a 0%, #047857 100%); color: #fff; box-shadow: var(--shadow-md); }
+    .final-card h2 { font-family: var(--font-display); font-size: clamp(1.4rem, 2.5vw, 1.85rem); margin-bottom: 1rem; }
+    .top-5-list { margin: 0 0 1.25rem; padding-left: 1.3rem; font-size: 0.96rem; line-height: 1.85; }
+    .btn-white { padding: 0.72rem 1.25rem; border-radius: 10px; border: none; background: #fff; color: #1e3a8a; font-weight: 800; font-size: 0.9rem; cursor: pointer; }
+
+    .plan-table input[type="checkbox"] { width: 17px; height: 17px; accent-color: var(--success); cursor: pointer; }
+    .time-pill { font-family: var(--font-mono); font-size: 0.76rem; font-weight: 700; padding: 3px 9px; border-radius: 99px; background: var(--bg-soft); border: 1px solid var(--border); white-space: nowrap; }
+    .morning-pill { background: var(--amber-soft); border-color: var(--amber-border); color: var(--amber); }
+    .page-footer { text-align: center; padding: 1rem 0 0; color: var(--text-muted); font-size: 0.88rem; }
+
+    body.recall-mode .recallable { filter: blur(7px); opacity: 0.65; cursor: pointer; user-select: none; transition: filter 0.22s, opacity 0.22s; }
+    body.recall-mode .recallable.revealed { filter: none; opacity: 1; user-select: auto; }
+
+    .cheat-modal { position: fixed; inset: 0; z-index: 60; background: rgba(10,16,28,0.72); backdrop-filter: blur(4px); overflow-y: auto; padding: 1.5rem 1rem; }
+    .cheat-shell { width: min(100%, 960px); margin: 0 auto; background: var(--bg-elev); border-radius: 18px; overflow: hidden; box-shadow: var(--shadow-lg); }
+    .cheat-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.1rem 1.4rem; background: var(--bg-soft); border-bottom: 1px solid var(--border); flex-wrap: wrap; }
+    .cheat-toolbar h2 { font-size: 1.1rem; margin: 0 0 0.15rem; }
+    .cheat-toolbar p { font-size: 0.82rem; margin: 0; }
+    .cheat-btns { display: flex; align-items: center; gap: 0.5rem; }
+    .cheat-paper { background: #fff; color: #161b26; padding: 1.6rem 1.8rem; }
+    .cheat-header { text-align: center; border-bottom: 2px solid #1e3a8a; padding-bottom: 0.6rem; margin-bottom: 1rem; }
+    .cheat-header h1 { font-family: var(--font-display); font-size: 1.32rem; margin: 0 0 0.15rem; color: #161b26; }
+    .cheat-header p { margin: 0; font-size: 0.78rem; color: #525c70; }
+    .cheat-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.55rem; }
+    .cs-box { border: 1px solid #cfd7e6; border-radius: 8px; padding: 0.58rem 0.75rem; font-size: 0.77rem; line-height: 1.42; }
+    .cs-box h3 { font-size: 0.81rem; color: #1e3a8a; margin: 0 0 0.22rem; }
+    .cs-box p { margin: 0 0 0.2rem; }
+
+    .toast { position: fixed; left: 50%; bottom: 1.4rem; transform: translate(-50%, 20px); opacity: 0; pointer-events: none; background: var(--text); color: var(--bg); padding: 0.58rem 1.1rem; border-radius: 99px; font-size: 0.84rem; font-weight: 700; z-index: 80; transition: all 0.22s ease; box-shadow: var(--shadow-lg); }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+    .search-hidden { display: none !important; }
+
+    @media (max-width: 1024px) {
+      .sidebar { transform: translateX(-100%); box-shadow: var(--shadow-lg); }
+      .sidebar.open { transform: translateX(0); }
+      .sidebar-overlay.open { display: block; }
+      .sidebar-close { display: grid; }
+      .main-shell { margin-left: 0; }
+      .menu-btn { display: grid; }
+    }
+    @media (max-width: 760px) {
+      .topbar { padding: 0 1rem; }
+      .pill-text { display: none; }
+      .content { width: min(100% - 1.5rem, 1020px); padding-top: 1.25rem; }
+      .hero { padding: 1.7rem 1.3rem; }
+      .q-grid-2, .q-grid-2-wide, .cheat-cols { grid-template-columns: 1fr; }
+      .two-col-list { columns: 1; }
+      .floating-timer { left: 1rem; right: 1rem; justify-content: space-between; }
+    }
+    @media print {
+      body { background: #fff !important; color: #000 !important; }
+      .sidebar, .topbar, .main-shell, .floating-timer, .toast, .no-print, .search-banner, .recall-banner { display: none !important; }
+      .cheat-modal { position: static !important; background: #fff !important; padding: 0 !important; display: block !important; }
+      .cheat-shell { width: 100% !important; box-shadow: none !important; }
+      .cheat-paper { padding: 0.3in !important; }
+      .cs-box { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <aside class="sidebar" id="sidebar" aria-label="Study guide navigation">
+    <div class="sidebar-brand">
+      <div class="brand-mark" aria-hidden="true">BEL</div>
+      <div class="brand-text">
+        <span class="brand-title">Business Env &amp; Law</span>
+        <span class="brand-sub">IIPS • MBA I Sem (Ujjain)</span>
+      </div>
+      <button class="icon-btn sidebar-close" id="sidebarClose" aria-label="Close navigation">&times;</button>
+    </div>
+
+    <div class="progress-card">
+      <div class="progress-head">
+        <span class="progress-label">Preparation Progress</span>
+        <span class="progress-count" id="progressCount">0 / 10</span>
+      </div>
+      <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" id="progressBar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <p class="progress-hint" id="progressHint">Mark each question done as you write.</p>
+    </div>
+
+    <nav class="nav-scroll">
+      <div class="nav-group">
+        <div class="nav-group-label">Quick Reference</div>
+        <a href="#acts-sheet" class="nav-link"><span class="nav-emoji">⚖️</span> Important Acts &amp; Years</a>
+      </div>
+      <div class="nav-group">
+        <div class="nav-group-label">All 10 Questions</div>
+        <a href="#q1" class="nav-link nav-q" data-q="1"><span class="q-badge">Q1</span><span class="nav-q-title">Business Environment</span><span class="done-dot"></span></a>
+        <a href="#q2" class="nav-link nav-q" data-q="2"><span class="q-badge prio-top">Q2</span><span class="nav-q-title">Internal vs External Env</span><span class="done-dot"></span></a>
+        <a href="#q3" class="nav-link nav-q" data-q="3"><span class="q-badge">Q3</span><span class="nav-q-title">Indian Constitution</span><span class="done-dot"></span></a>
+        <a href="#q4" class="nav-link nav-q" data-q="4"><span class="q-badge prio-top">Q4</span><span class="nav-q-title">NITI Aayog vs PC</span><span class="done-dot"></span></a>
+        <a href="#q5" class="nav-link nav-q" data-q="5"><span class="q-badge">Q5</span><span class="nav-q-title">Demographics &amp; Society</span><span class="done-dot"></span></a>
+        <a href="#q6" class="nav-link nav-q" data-q="6"><span class="q-badge prio-top">Q6</span><span class="nav-q-title">Indian Contract Act 1872</span><span class="done-dot"></span></a>
+        <a href="#q7" class="nav-link nav-q" data-q="7"><span class="q-badge">Q7</span><span class="nav-q-title">CPA 2019 &amp; Cyber Law</span><span class="done-dot"></span></a>
+        <a href="#q8" class="nav-link nav-q" data-q="8"><span class="q-badge">Q8</span><span class="nav-q-title">Sale of Goods Act 1930</span><span class="done-dot"></span></a>
+        <a href="#q9" class="nav-link nav-q" data-q="9"><span class="q-badge prio-top">Q9</span><span class="nav-q-title">Companies Act 2013 vs 1956</span><span class="done-dot"></span></a>
+        <a href="#q10" class="nav-link nav-q" data-q="10"><span class="q-badge prio-top">Q10</span><span class="nav-q-title">Competition Law &amp; CCI</span><span class="done-dot"></span></a>
+      </div>
+      <div class="nav-group">
+        <div class="nav-group-label">Revision Tools</div>
+        <a href="#study-plan" class="nav-link"><span class="nav-emoji">⏰</span> Study Plan &amp; Timer</a>
+        <a href="#memory-tricks" class="nav-link"><span class="nav-emoji">⚡</span> Memory Flashcards</a>
+        <a href="#exam-tips" class="nav-link"><span class="nav-emoji">✍️</span> A-4 Assignment Tips</a>
+      </div>
+    </nav>
+
+    <div class="sidebar-footer">
+      <button class="btn-subtle" id="resetProgressBtn" type="button">Reset Checkmarks</button>
+    </div>
+  </aside>
+
+  <div class="main-shell">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+        <div class="search-wrap">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <input type="search" id="searchInput" class="search-input" placeholder="Search NITI, Contract, CPA, 2013, CCI… (Ctrl+K)" aria-label="Search Business Law notes" />
+          <button class="search-clear" id="searchClear" aria-label="Clear search" hidden>&times;</button>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button class="pill-btn" id="recallToggle" type="button"><span class="pill-dot"></span><span class="pill-text">Recall Mode</span></button>
+        <button class="pill-btn" id="cheatSheetBtn" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          <span class="pill-text">Cheat Sheet</span>
+        </button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode">
+          <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="search-banner" id="searchBanner" hidden><span id="searchResultText"></span><button type="button" class="link-btn" id="clearSearchBanner">Clear filter</button></div>
+    <div class="recall-banner" id="recallBanner" hidden><div><strong>Recall Practice Active:</strong> Explanations, tables &amp; diagrams are blurred. Click any block to peek!</div><button type="button" class="btn-small" id="exitRecallBtn">Show All</button></div>
+    <div class="floating-timer" id="floatingTimer" hidden>
+      <div class="timer-meta"><span class="timer-label" id="timerLabel">Study Session</span><span class="timer-display" id="timerDisplay">30:00</span></div>
+      <div class="timer-btns"><button type="button" class="timer-btn" id="timerPauseBtn">Pause</button><button type="button" class="timer-btn" id="timerStopBtn">&times;</button></div>
+    </div>
+
+    <main class="content">
+      <section class="hero" id="top">
+        <div class="hero-kicker"><span class="kicker-dot"></span>IIPS, Samrat Vikramaditya Vishwavidyalaya, Ujjain • MBA I Sem</div>
+        <h1 class="hero-title">Dynamics of Business Environment <span class="amp">&amp;</span> Legal Framework</h1>
+        <p class="hero-subtitle">
+          Aapke assignment sheet ke <strong>saare 10 questions ke easy English full answers</strong> — Constitution, NITI Aayog, Indian Contract Act, Consumer Protection, Cyber Law, Sale of Goods, Companies Act 2013 &amp; Competition Law — diagrams, exact years &amp; comparison tables ke saath! <em>(Note: Compulsory write all answers on A-4 size pages.)</em>
+        </p>
+        <div class="hero-stats">
+          <div class="stat-chip"><span class="stat-num">10</span><span class="stat-lbl">Full Answers</span></div>
+          <div class="stat-chip"><span class="stat-num">6</span><span class="stat-lbl">Major Acts</span></div>
+          <div class="stat-chip"><span class="stat-num">2</span><span class="stat-lbl">SVG Diagrams</span></div>
+          <div class="stat-chip"><span class="stat-num">PDF</span><span class="stat-lbl">Cheat Sheet</span></div>
+        </div>
+        <div class="hero-actions">
+          <a href="#questions" class="btn-primary">Start Reading Q1–Q10 ↓</a>
+          <a href="#acts-sheet" class="btn-secondary">Acts &amp; Years Sheet</a>
+          <a href="#memory-tricks" class="btn-secondary">Memory Flashcards</a>
+        </div>
+      </section>
+
+      <!-- Acts Quick Sheet -->
+      <section class="section searchable" id="acts-sheet" data-keywords="acts years 1872 1930 1956 2000 2002 2008 2013 2015 2019 contract sale of goods companies consumer cyber competition niti">
+        <div class="section-header"><span class="section-tag">Must Memorize Dates</span><h2>⚖️ Important Acts, Bodies &amp; Years</h2></div>
+        <div class="acts-grid">
+          <div class="act-card"><span class="act-year">1872 • Sec. 2(h)</span><strong>Indian Contract Act</strong><small>Valid contracts, offer &amp; acceptance</small></div>
+          <div class="act-card"><span class="act-year">1930</span><strong>Sale of Goods Act</strong><small>Transfer of movable goods ownership</small></div>
+          <div class="act-card"><span class="act-year">2000 (Amend. 2008)</span><strong>IT Act / Cyber Law</strong><small>E-commerce, digital sign, cybercrimes</small></div>
+          <div class="act-card"><span class="act-year">2002 • CCI</span><strong>Competition Act</strong><small>Stops cartels &amp; dominance abuse</small></div>
+          <div class="act-card"><span class="act-year">2013 (replaced 1956)</span><strong>Companies Act</strong><small>OPC, CSR, E-filing, Women Director</small></div>
+          <div class="act-card"><span class="act-year">2015 (1 Jan)</span><strong>NITI Aayog</strong><small>Replaced Planning Commission (1950)</small></div>
+          <div class="act-card"><span class="act-year">2019 (replaced 1986)</span><strong>Consumer Protection Act</strong><small>6 rights, CCPA, e-commerce rules</small></div>
+        </div>
+      </section>
+
+      <!-- Questions -->
+      <section class="section" id="questions">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="section-tag">A-4 Assignment Ready • Easy English</span>
+            <h2>📖 All 10 Questions</h2>
+            <p class="section-desc">Click any header to expand/collapse, or check the box once written.</p>
+          </div>
+          <div class="q-controls">
+            <button type="button" class="btn-small" id="expandAllBtn">Expand All</button>
+            <button type="button" class="btn-small" id="collapseAllBtn">Collapse All</button>
+          </div>
+        </div>
+
+        <div class="questions-stack">
+
+          <!-- Q1 -->
+          <article class="q-card searchable" id="q1" data-q="1" data-keywords="q1 business environment meaning nature scope example dynamic complex uncertain interrelated">
+            <div class="q-card-header" data-toggle-q="1">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="1" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q1</span><span class="mark-pill">Full Answer</span></div>
+                <h3 class="q-title">What do you mean by Business Environment? Explain the nature and scope with Suitable Example?</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="answer-block">
+                <h4 class="ans-heading">Meaning &amp; Definition</h4>
+                <p class="ans-def recallable">
+                  No business operates on an island. <strong>Business Environment</strong> means the <mark>sum total of all internal and external factors (people, competitors, laws, economy, technology, society)</mark> that surround a business and influence its performance, decisions, and survival.
+                </p>
+              </div>
+              <div class="q-grid-2 mt-1">
+                <div class="answer-block">
+                  <h4 class="ans-heading">Nature (Features)</h4>
+                  <ul class="clean-list recallable">
+                    <li><strong>Dynamic (Always Changing):</strong> Trends, laws, and tech keep shifting rapidly.</li>
+                    <li><strong>Complex:</strong> Many factors act together, making outcomes hard to predict.</li>
+                    <li><strong>Uncertain:</strong> Sudden events (pandemics, price shocks, wars) surprise firms.</li>
+                    <li><strong>Interrelated:</strong> Higher income (economic) boosts demand for health apps (social + tech).</li>
+                    <li><strong>Relative:</strong> Affects different firms differently (e.g., high oil prices hurt airlines but help EVs).</li>
+                    <li><strong>Controllable &amp; Uncontrollable:</strong> Internal factors can be controlled; external ones require adaptation.</li>
+                  </ul>
+                </div>
+                <div class="answer-block">
+                  <h4 class="ans-heading">Scope of Business Environment</h4>
+                  <ul class="clean-list recallable">
+                    <li><strong>Internal Environment:</strong> Employees, funds, vision, culture, machines.</li>
+                    <li><strong>Micro (Task) Environment:</strong> Customers, suppliers, competitors, dealers, public.</li>
+                    <li><strong>Macro Environment (PESTLE):</strong> <em>Political, Economic, Social, Technological, Legal,</em> and <em>Environmental/Global</em> factors.</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="example-box mt-1 recallable"><span class="ex-label">Suitable Example</span><p>When <strong>UPI digital payments</strong> grew in India (<em>Technological</em>), supported by government push (<em>Political/Legal</em>) and smartphone habits (<em>Social</em>), traditional cash-only shops had to add QR codes — while apps like <strong>PhonePe &amp; Paytm</strong> boomed massively.</p></div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>Studying the business environment helps managers spot opportunities early, warn against threats, and keep their company profitable and relevant.</p></div>
+            </div>
+          </article>
+
+          <!-- Q2 -->
+          <article class="q-card searchable" id="q2" data-q="2" data-keywords="q2 internal external environment differentiate decision making pestle micro macro svg">
+            <div class="q-card-header" data-toggle-q="2">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="2" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q2</span><span class="prio-pill">★ Must Prepare</span><span class="mark-pill">SVG Diagram + Table</span></div>
+                <h3 class="q-title">Differentiate between Internal and External Environment. How does External Environment affect Business Decision Making?</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="q-grid-2-wide">
+                <div class="table-wrap recallable">
+                  <table class="data-table">
+                    <thead><tr><th>Basis</th><th>Internal Environment</th><th>External Environment</th></tr></thead>
+                    <tbody>
+                      <tr><td><strong>Location</strong></td><td><em>Inside</em> the organization</td><td><em>Outside</em> the organization</td></tr>
+                      <tr><td><strong>Control</strong></td><td>Largely <strong>controllable</strong> by management</td><td>Mostly <strong>uncontrollable</strong> (must adapt)</td></tr>
+                      <tr><td><strong>Components</strong></td><td>Employees, vision, funds, culture, machines</td><td>Micro (buyers, rivals) &amp; Macro (PESTLE)</td></tr>
+                      <tr><td><strong>Outcome</strong></td><td>Shows <strong>Strengths &amp; Weaknesses</strong></td><td>Creates <strong>Opportunities &amp; Threats</strong></td></tr>
+                      <tr><td><strong>Speed of Change</strong></td><td>Changes gradually via policies</td><td>Changes rapidly &amp; unpredictably</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="diagram-box">
+                  <div class="diagram-title">3 Rings of Business Environment</div>
+                  <svg class="law-svg recallable" viewBox="0 0 260 205" role="img" aria-label="Concentric circles showing Internal Firm, Micro Environment, and Macro PESTLE Environment">
+                    <circle cx="130" cy="102" r="92" fill="#1e3a8a" fill-opacity="0.09" stroke="#1e3a8a" stroke-width="2" />
+                    <text x="130" y="29" text-anchor="middle" font-size="9.5" font-weight="800" fill="#1e3a8a">Macro (PESTLE)</text>
+                    <text x="130" y="42" text-anchor="middle" font-size="7.2" fill="currentColor" opacity="0.8">Political • Economic • Social • Tech • Legal</text>
+                    <circle cx="130" cy="108" r="60" fill="#047857" fill-opacity="0.12" stroke="#047857" stroke-width="2" />
+                    <text x="130" y="66" text-anchor="middle" font-size="9" font-weight="800" fill="#047857">Micro Environment</text>
+                    <text x="130" y="78" text-anchor="middle" font-size="7" fill="currentColor" opacity="0.8">Customers • Rivals • Suppliers</text>
+                    <circle cx="130" cy="116" r="30" fill="#b45309" />
+                    <text x="130" y="114" text-anchor="middle" font-size="8.5" font-weight="800" fill="#fff">Internal</text>
+                    <text x="130" y="126" text-anchor="middle" font-size="7" fill="#fff" opacity="0.9">The Firm</text>
+                  </svg>
+                </div>
+              </div>
+              <div class="answer-block mt-1">
+                <h4 class="ans-heading">How External Environment Affects Business Decision-Making</h4>
+                <ul class="clean-list two-col-list recallable">
+                  <li><strong>Pricing Decisions:</strong> Inflation, GST taxes, and rival prices decide what price a firm can charge.</li>
+                  <li><strong>Product Innovation:</strong> Changing tastes &amp; tech force firms to upgrade (e.g., petrol cars → EVs).</li>
+                  <li><strong>Investment &amp; Loans:</strong> RBI interest rates influence whether firms expand or wait.</li>
+                  <li><strong>Legal Compliance:</strong> Labour, pollution, and consumer laws shape factory operations &amp; packaging.</li>
+                  <li><strong>Marketing &amp; Entry:</strong> Local culture, festivals, and demographics guide ad messages and new store locations.</li>
+                </ul>
+              </div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>Smart managers balance both environments using SWOT analysis — fixing internal weaknesses while adjusting decisions quickly to external PESTLE shifts.</p></div>
+            </div>
+          </article>
+
+          <!-- Q3 -->
+          <article class="q-card searchable" id="q3" data-q="3" data-keywords="q3 indian constitution salient features preamble fundamental rights dpsp secular federal mixed economy article 19">
+            <div class="q-card-header" data-toggle-q="3">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="3" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q3</span><span class="mark-pill">Full Answer</span></div>
+                <h3 class="q-title">Explain the Salient Features of Indian Constitution which affect Business?</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="answer-block">
+                <h4 class="ans-heading">Introduction</h4>
+                <p class="ans-intro recallable">The <strong>Constitution of India</strong> (effective 26 January 1950) is the supreme law of the country. Every business law — from starting a company to paying wages or taxes — must respect constitutional values.</p>
+              </div>
+              <div class="types-grid recallable">
+                <div class="type-item"><strong>1. Preamble (Core Values)</strong><p>Promises <em>Sovereign, Socialist, Secular, Democratic Republic</em> with justice, equality &amp; liberty — encouraging fair, inclusive business.</p></div>
+                <div class="type-item"><strong>2. Fundamental Rights (Art. 19(1)(g))</strong><p>Grants every citizen the <strong>right to practice any profession or run any business/trade</strong>, subject to reasonable public-interest rules.</p></div>
+                <div class="type-item"><strong>3. Right to Equality (Art. 14–16)</strong><p>Prevents unfair discrimination in hiring, wages, or government contracts based on religion, caste, or gender.</p></div>
+                <div class="type-item"><strong>4. Directive Principles (DPSP)</strong><p>Guides the government to ensure fair living wages, worker safety, environmental care, and equal pay for men &amp; women.</p></div>
+                <div class="type-item"><strong>5. Federal Structure &amp; GST</strong><p>Divides power between <em>Centre &amp; States</em> (Union, State, Concurrent lists) affecting licenses, labour laws, and taxes.</p></div>
+                <div class="type-item"><strong>6. Protection Against Exploitation</strong><p>Bans forced labour and child labour below 14 years (Art. 23–24) in factories and mines.</p></div>
+                <div class="type-item"><strong>7. Independent Judiciary</strong><p>Supreme Court &amp; High Courts protect contracts, property rights, and settle business disputes fairly.</p></div>
+                <div class="type-item"><strong>8. Right to Privacy (Art. 21)</strong><p>Requires e-commerce, fintech, and IT companies to safeguard customer personal data.</p></div>
+              </div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>The Indian Constitution gives businesses the <strong>freedom to grow</strong> while protecting workers, customers, fairness, and the nation's social balance.</p></div>
+            </div>
+          </article>
+
+          <!-- Q4 -->
+          <article class="q-card searchable" id="q4" data-q="4" data-keywords="q4 niti aayog planning commission difference 2015 1950 cooperative federalism think tank">
+            <div class="q-card-header" data-toggle-q="4">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="4" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q4</span><span class="prio-pill">★ Must Prepare</span><span class="mark-pill">Comparison Table</span></div>
+                <h3 class="q-title">What is NITI Aayog? Differentiate between Planning Commission and NITI Aayog?</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="answer-block">
+                <h4 class="ans-heading">Meaning of NITI Aayog</h4>
+                <p class="ans-def recallable">
+                  <strong>NITI Aayog</strong> (<em>National Institution for Transforming India</em>) was established on <mark>1 January 2015</mark>, replacing the 65-year-old Planning Commission (1950). It works as the Government of India's <strong>premier policy "Think Tank"</strong>, chaired by the <strong>Prime Minister</strong>, promoting <em>Cooperative Federalism</em> (Centre + States working as equal partners).
+                </p>
+              </div>
+              <div class="table-wrap mt-1 recallable">
+                <table class="data-table">
+                  <thead><tr><th>Basis</th><th>Planning Commission (1950–2014)</th><th>NITI Aayog (2015–Present)</th></tr></thead>
+                  <tbody>
+                    <tr><td><strong>Approach</strong></td><td><strong>Top-Down:</strong> One plan made in Delhi forced on all states</td><td><strong>Bottom-Up:</strong> States actively suggest local needs &amp; plans</td></tr>
+                    <tr><td><strong>Financial Power</strong></td><td>Could allocate funds/grants to states directly</td><td><strong>No fund-allocation power</strong> (Finance Ministry handles funds)</td></tr>
+                    <tr><td><strong>Role of States</strong></td><td>Limited — mostly spectator/requester</td><td>Active partner via Governing Council (all CMs included)</td></tr>
+                    <tr><td><strong>Nature of Plans</strong></td><td>Rigid <strong>5-Year Plans</strong></td><td>Flexible 15-yr Vision, 7-yr Strategy &amp; 3-yr Action Agenda</td></tr>
+                    <tr><td><strong>Main Focus</strong></td><td>Public sector &amp; central command economy</td><td>Think tank, innovation, startups (Atal Innovation Mission), private-sector partnership</td></tr>
+                    <tr><td><strong>Membership</strong></td><td>Centralized full-time bureaucrats</td><td>Includes domain experts, part-time specialists &amp; CEO</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>NITI Aayog moved India from rigid centralized control to flexible, innovation-led, cooperative growth — creating a friendlier environment for startups and modern businesses.</p></div>
+            </div>
+          </article>
+
+          <!-- Q5 -->
+          <article class="q-card searchable" id="q5" data-q="5" data-keywords="q5 demographics class caste varna system indian society impact business youth income rural urban">
+            <div class="q-card-header" data-toggle-q="5">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="5" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q5</span><span class="mark-pill">Full Answer</span></div>
+                <h3 class="q-title">Discuss Demographics, Class/Caste and Varna System of Indian Society and its impact on Business?</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="types-grid recallable">
+                <div class="type-item"><strong>1. Demographics (Population Data)</strong><p>Age, gender, income, education, literacy &amp; rural/urban split. India has the world's largest <strong>youth population</strong> and rising middle class — driving huge demand for smartphones, EdTech, fast food, fashion &amp; housing.</p></div>
+                <div class="type-item"><strong>2. Social Class (Income &amp; Lifestyle)</strong><p>Upper, Middle, Lower-middle, and Aspirational classes buy differently. Brands target each class: luxury cars/malls for upper class, EMIs &amp; ₹10 shampoo sachets for mass/rural markets.</p></div>
+                <div class="type-item"><strong>3. Caste &amp; Varna System</strong><p>Historically, the <em>Varna system</em> classified society into 4 occupation-based groups (<em>Brahmana, Kshatriya, Vaishya, Shudra</em>), which later turned into rigid caste divisions. Modern Constitution strictly bans caste discrimination and promotes equality.</p></div>
+              </div>
+              <div class="answer-block mt-1">
+                <h4 class="ans-heading">Impact on Indian Business</h4>
+                <ul class="clean-list two-col-list recallable">
+                  <li><strong>Product Customization:</strong> Veg/non-veg options, regional languages, festive packs &amp; affordable sachets.</li>
+                  <li><strong>Market Segmentation:</strong> Companies design separate pricing/products for rural vs metro buyers.</li>
+                  <li><strong>Family Business Legacy:</strong> Traditional trading communities (<em>Vaishya</em> heritage) built strong Indian business networks, though modern entrepreneurship is now open to all!</li>
+                  <li><strong>DEI &amp; Merit-Based Hiring:</strong> Modern firms follow equal opportunity policies regardless of caste, gender, or background.</li>
+                </ul>
+              </div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>India's young demographics and diverse classes create massive business opportunities, while modern ethical companies respect diversity and reject old caste barriers in favour of pure merit and inclusion.</p></div>
+            </div>
+          </article>
+
+          <!-- Q6 -->
+          <article class="q-card searchable" id="q6" data-q="6" data-keywords="q6 indian contract act 1872 contract agreement essentials valid contract offer acceptance consideration free consent lawful object examples">
+            <div class="q-card-header" data-toggle-q="6">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="6" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q6</span><span class="prio-pill">★ Must Prepare</span><span class="mark-pill">Formula + Examples</span></div>
+                <h3 class="q-title">Define Contract as per Indian Contract Act, 1872. Explain Essentials of a Valid Contract with examples?</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="answer-block">
+                <h4 class="ans-heading">Definition — Section 2(h), Indian Contract Act, 1872</h4>
+                <p class="ans-def recallable">
+                  <em>"An agreement enforceable by law is a Contract."</em><br/>
+                  <code>Offer + Acceptance = Agreement</code> &nbsp;→&nbsp; <code>Agreement + Legal Enforceability = Valid Contract</code><br/>
+                  <em>(All contracts are agreements, but NOT all agreements are contracts — e.g., promising a friend dinner is social, not legally enforceable.)</em>
+                </p>
+              </div>
+              <div class="answer-block mt-1">
+                <h4 class="ans-heading">Essentials of a Valid Contract (Section 10)</h4>
+                <ul class="clean-list two-col-list recallable">
+                  <li><strong>1. Offer &amp; Acceptance:</strong> Clear proposal + unconditional acceptance (A offers bike for ₹40,000; B agrees).</li>
+                  <li><strong>2. Intention to Create Legal Relation:</strong> Business agreements qualify; casual family promises don't.</li>
+                  <li><strong>3. Lawful Consideration:</strong> Something in return ("<em>quid pro quo</em>") — ₹40,000 cash for the bike.</li>
+                  <li><strong>4. Capacity to Contract:</strong> Both parties must be major (18+), sound mind &amp; not disqualified by law (no minors!).</li>
+                  <li><strong>5. Free Consent:</strong> Agreed willingly — NO coercion (force), undue influence, fraud, misrepresentation, or mistake.</li>
+                  <li><strong>6. Lawful Object:</strong> Purpose must be legal (contract to sell illegal drugs is <em>void</em>).</li>
+                  <li><strong>7. Certainty &amp; Possibility:</strong> Terms must be clear &amp; doable ("sell oil" without quantity is vague; finding treasure by magic is impossible).</li>
+                  <li><strong>8. Not Declared Void &amp; Legal Formalities:</strong> Registration/writing where law requires (e.g., property sale deed).</li>
+                </ul>
+              </div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>The Indian Contract Act, 1872 protects trust in trade. If even one essential (like free consent or lawful object) is missing, the contract becomes void or voidable in court.</p></div>
+            </div>
+          </article>
+
+          <!-- Q7 -->
+          <article class="q-card searchable" id="q7" data-q="7" data-keywords="q7 consumer protection act 2019 ccpa e-commerce rights redressal cyber law 2007 2008 it act 2000 digital signature hacking">
+            <div class="q-card-header" data-toggle-q="7">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="7" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q7</span><span class="mark-pill">Dual Law Answer</span></div>
+                <h3 class="q-title">Define Consumer Protection Act – 2019 and Cyber law 2007?</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="q-grid-2">
+                <div class="approach-card">
+                  <div class="approach-head"><span class="approach-tag tag-navy">A. Consumer Protection Act, 2019</span><span class="author-badge">Replaced 1986 Act</span></div>
+                  <p class="recallable">A modern Indian law protecting buyers from <strong>defective goods, poor services, fake ads, and unfair e-commerce practices</strong>.</p>
+                  <ul class="clean-list small-mt recallable">
+                    <li><strong>6 Consumer Rights:</strong> Safety, Information, Choice, Heard, Redressal &amp; Consumer Education.</li>
+                    <li><strong>Covers E-Commerce &amp; Direct Selling</strong> (Amazon, Flipkart, apps).</li>
+                    <li><strong>CCPA (Central Consumer Protection Authority):</strong> Can recall unsafe products &amp; fine misleading celebrity ads.</li>
+                    <li><strong>3-Tier Commissions:</strong> District (≤₹50L) • State (₹50L–₹2Cr) • National (&gt;₹2Cr) + E-filing &amp; Product Liability.</li>
+                  </ul>
+                </div>
+                <div class="approach-card">
+                  <div class="approach-head"><span class="approach-tag tag-emerald">B. Cyber Law (IT Act Framework)</span><span class="author-badge">IT Act 2000 / 2008</span></div>
+                  <p class="recallable"><strong>Cyber Law</strong> governs online activities, electronic contracts, digital signatures, data privacy, and cybercrimes (hacking, phishing, identity theft, online fraud).</p>
+                  <ul class="clean-list small-mt recallable">
+                    <li><strong>Legal Validity:</strong> Gives legal recognition to emails, e-invoices, online agreements &amp; digital signatures.</li>
+                    <li><strong>Cybercrime Penalties:</strong> Punishes hacking (Sec. 66), identity theft (Sec. 66C), phishing/cheating (Sec. 66D), data theft &amp; cyber terrorism.</li>
+                    <li><strong>Data Protection:</strong> Sec. 43A makes companies compensate victims if weak security leaks personal data.</li>
+                    <li><strong>Safe Business:</strong> Builds trust in online banking, UPI, and e-commerce.</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="callout recallable"><strong>Accuracy Note for Exam:</strong> Your question prints "Cyber Law 2007" — in India, the main Cyber Law is the <strong>Information Technology (IT) Act, 2000</strong> (amended through the <strong>IT Amendment Act, 2008</strong>). Mentioning that clearly shows strong legal knowledge!</div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>CPA 2019 protects buyers in both physical and online markets, while Cyber Law keeps digital business, payments, and personal data safe from online crime.</p></div>
+            </div>
+          </article>
+
+          <!-- Q8 -->
+          <article class="q-card searchable" id="q8" data-q="8" data-keywords="q8 sale of goods act 1930 essentials contract of sale movable goods sale vs agreement to sell price property">
+            <div class="q-card-header" data-toggle-q="8">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="8" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q8</span><span class="mark-pill">Full Answer</span></div>
+                <h3 class="q-title">Discuss Sale of Goods Act, 1930. What are Essentials of Contract of Sale?</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="answer-block">
+                <h4 class="ans-heading">Meaning</h4>
+                <p class="ans-def recallable">
+                  The <strong>Sale of Goods Act, 1930</strong> governs buying and selling of <mark>movable goods</mark> in India (phones, cars, clothes, crops — NOT land/houses, and NOT old money or actionable claims). Under Section 4, a <strong>Contract of Sale</strong> occurs when the seller transfers (<em>Sale</em>) or agrees to transfer (<em>Agreement to Sell</em>) ownership of goods to the buyer for a <strong>money price</strong>.
+                </p>
+              </div>
+              <div class="answer-block mt-1">
+                <h4 class="ans-heading">Essentials of a Contract of Sale</h4>
+                <ul class="clean-list two-col-list recallable">
+                  <li><strong>1. Two Parties:</strong> A buyer and a seller (you can't sell to yourself).</li>
+                  <li><strong>2. Movable Goods Only:</strong> Must be tangible movable property (existing, future, or contingent goods).</li>
+                  <li><strong>3. Transfer of Ownership (Property):</strong> Ownership passes from seller to buyer (not just renting!).</li>
+                  <li><strong>4. Money Price:</strong> Payment must be in money (if goods-for-goods, that is <em>barter</em>, not sale).</li>
+                  <li><strong>5. Valid Contract Essentials:</strong> Free consent, lawful object, capacity &amp; consideration apply.</li>
+                  <li><strong>6. Covers Sale &amp; Agreement to Sell:</strong> Immediate transfer vs future date transfer.</li>
+                </ul>
+              </div>
+              <div class="example-box mt-1 recallable"><span class="ex-label">Quick Distinction: Sale vs Agreement to Sell</span><p>Buying a laptop off the shelf today = <strong>Sale</strong> (ownership &amp; risk shift immediately). Ordering a custom car to be delivered next month = <strong>Agreement to Sell</strong> (ownership shifts next month).</p></div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>The Sale of Goods Act, 1930 clarifies buyer &amp; seller rights, warranties, delivery rules, and remedies for breach — keeping everyday trade fair and smooth.</p></div>
+            </div>
+          </article>
+
+          <!-- Q9 -->
+          <article class="q-card searchable" id="q9" data-q="9" data-priority="1" data-keywords="q9 companies act 2013 1956 difference opc csr independent director woman director nclt e-governance">
+            <div class="q-card-header" data-toggle-q="9">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="9" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q9</span><span class="prio-pill">★ Must Prepare</span><span class="mark-pill">Comparison Table</span></div>
+                <h3 class="q-title">What is companies act 2013? Difference between company act 1956 and 2013?</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="answer-block">
+                <h4 class="ans-heading">Meaning of Companies Act, 2013</h4>
+                <p class="ans-def recallable">
+                  The <strong>Companies Act, 2013</strong> is India's main corporate law regulating how companies are <mark>formed, run, audited, governed, and closed</mark> (enforced via MCA — Ministry of Corporate Affairs). It replaced the outdated 1956 Act to boost <strong>transparency, ease of doing business, investor protection, and CSR</strong>.
+                </p>
+              </div>
+              <div class="table-wrap mt-1 recallable">
+                <table class="data-table">
+                  <thead><tr><th>Basis</th><th>Companies Act, 1956</th><th>Companies Act, 2013</th></tr></thead>
+                  <tbody>
+                    <tr><td><strong>Size (Sections)</strong></td><td>658 Sections, 15 Schedules (very bulky)</td><td><strong>470 Sections</strong>, 7 Schedules (simpler &amp; cleaner)</td></tr>
+                    <tr><td><strong>One Person Company (OPC)</strong></td><td>Not allowed</td><td><strong>Introduced!</strong> 1 person can form a company</td></tr>
+                    <tr><td><strong>Private Co. Max Members</strong></td><td>50 members</td><td>Increased to <strong>200 members</strong></td></tr>
+                    <tr><td><strong>CSR (Social Responsibility)</strong></td><td>Not mandatory</td><td><strong>Mandatory</strong> (2% of avg profit for eligible big firms)</td></tr>
+                    <tr><td><strong>Woman Director</strong></td><td>Not required</td><td>Mandatory for prescribed listed/large companies</td></tr>
+                    <tr><td><strong>E-Governance</strong></td><td>Mostly physical paperwork</td><td>Online filing, e-voting &amp; video-call board meetings</td></tr>
+                    <tr><td><strong>Dispute Body</strong></td><td>Company Law Board (CLB)</td><td><strong>NCLT &amp; NCLAT</strong> (faster tribunals) + SFIO anti-fraud</td></tr>
+                    <tr><td><strong>Independent Directors</strong></td><td>Not strictly defined</td><td>Clearly mandatory with strict duties</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>The Companies Act, 2013 modernized Indian business law — making startups easier to register (OPC) while forcing big corporations to stay honest, transparent, and socially responsible (CSR).</p></div>
+            </div>
+          </article>
+
+          <!-- Q10 -->
+          <article class="q-card searchable" id="q10" data-q="10" data-priority="2" data-keywords="q10 competition law act 2002 cci anti competitive agreements cartel horizontal vertical abuse of dominant position predatory pricing">
+            <div class="q-card-header" data-toggle-q="10">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="10" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q10</span><span class="prio-pill">★ Must Prepare</span><span class="mark-pill">SVG Pillars + Examples</span></div>
+                <h3 class="q-title">Define Competition Law. Explain Anti-Competitive Agreements and Abuse of Dominant Position with examples?</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="q-grid-2-wide">
+                <div class="answer-block">
+                  <h4 class="ans-heading">Meaning of Competition Law</h4>
+                  <p class="ans-def recallable">
+                    In India, the <strong>Competition Act, 2002</strong> (replacing the old MRTP Act, 1969) is enforced by the <strong>Competition Commission of India (CCI)</strong>. Its goal is to <mark>promote healthy, fair competition, protect consumers from high prices, and stop big companies from bullying small rivals</mark>.
+                  </p>
+                </div>
+                <div class="diagram-box">
+                  <div class="diagram-title">3 Pillars of Competition Act, 2002</div>
+                  <svg class="law-svg recallable" viewBox="0 0 265 130" role="img" aria-label="Three pillars of Competition Act 2002">
+                    <rect x="65" y="10" width="135" height="28" rx="7" fill="#1e3a8a" />
+                    <text x="132" y="28" text-anchor="middle" font-size="9" font-weight="800" fill="#fff">CCI (Fair Competition)</text>
+                    <line x1="132" y1="38" x2="45" y2="62" stroke="currentColor" stroke-width="1.5" />
+                    <line x1="132" y1="38" x2="132" y2="62" stroke="currentColor" stroke-width="1.5" />
+                    <line x1="132" y1="38" x2="220" y2="62" stroke="currentColor" stroke-width="1.5" />
+                    <rect x="6" y="62" width="78" height="54" rx="7" fill="#feecec" stroke="#b91c1c" />
+                    <text x="45" y="83" text-anchor="middle" font-size="7.6" font-weight="800" fill="#b91c1c">Sec. 3</text>
+                    <text x="45" y="96" text-anchor="middle" font-size="7" font-weight="700" fill="currentColor">Anti-Competitive</text>
+                    <text x="45" y="107" text-anchor="middle" font-size="7" font-weight="700" fill="currentColor">Agreements</text>
+                    <rect x="93" y="62" width="78" height="54" rx="7" fill="#fef4e2" stroke="#b45309" />
+                    <text x="132" y="83" text-anchor="middle" font-size="7.6" font-weight="800" fill="#b45309">Sec. 4</text>
+                    <text x="132" y="96" text-anchor="middle" font-size="7" font-weight="700" fill="currentColor">Abuse of</text>
+                    <text x="132" y="107" text-anchor="middle" font-size="7" font-weight="700" fill="currentColor">Dominance</text>
+                    <rect x="180" y="62" width="78" height="54" rx="7" fill="#e6f6f0" stroke="#047857" />
+                    <text x="219" y="83" text-anchor="middle" font-size="7.6" font-weight="800" fill="#047857">Sec. 5–6</text>
+                    <text x="219" y="96" text-anchor="middle" font-size="7" font-weight="700" fill="currentColor">Mergers &amp;</text>
+                    <text x="219" y="107" text-anchor="middle" font-size="7" font-weight="700" fill="currentColor">Combinations</text>
+                  </svg>
+                </div>
+              </div>
+              <div class="q-grid-2 mt-1">
+                <div class="approach-card">
+                  <div class="approach-head"><span class="approach-tag tag-navy">A. Anti-Competitive Agreements</span><span class="author-badge">Section 3</span></div>
+                  <p class="recallable">Agreements between businesses that unfairly hurt competition inside India (strictly <strong>void</strong>).</p>
+                  <ul class="clean-list small-mt recallable">
+                    <li><strong>Horizontal (Cartels):</strong> Rivals secretly fix prices, limit supply, or rig bids. <em>Ex: CCI fined cement firms for price cartelization!</em></li>
+                    <li><strong>Vertical:</strong> Deals between maker &amp; dealer — e.g., <em>exclusive supply, refusal to deal,</em> or forcing minimum resale price.</li>
+                  </ul>
+                </div>
+                <div class="approach-card">
+                  <div class="approach-head"><span class="approach-tag tag-emerald">B. Abuse of Dominant Position</span><span class="author-badge">Section 4</span></div>
+                  <p class="recallable">Being <em>big</em> is legal — but using your market power <strong>unfairly</strong> to crush rivals or exploit customers is illegal!</p>
+                  <ul class="clean-list small-mt recallable">
+                    <li><strong>Predatory Pricing:</strong> Selling below cost just to kill smaller rivals, then raising prices later.</li>
+                    <li><strong>Unfair Terms / Refusing Access:</strong> Forcing one-sided contracts or blocking rivals from a platform. <em>Ex: CCI penalized DLF (real estate) &amp; Google (Android) for abusing dominance.</em></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>Competition Law keeps markets open, honest, and consumer-friendly — ensuring businesses win through better quality and innovation, never cartels or bullying.</p></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section searchable" id="study-plan" data-keywords="study plan timer">
+        <div class="section-header"><span class="section-tag">Smart Schedule</span><h2>⏰ Study Plan &amp; Focus Timer</h2></div>
+        <div class="table-wrap card-table">
+          <table class="data-table plan-table">
+            <thead><tr><th style="width:44px">Done</th><th>Time</th><th>Questions</th><th style="width:120px; text-align:right">Timer</th></tr></thead>
+            <tbody>
+              <tr><td><input type="checkbox" class="plan-check" data-plan="p1" /></td><td><span class="time-pill">35 min</span></td><td><strong>Q1, Q2</strong> — Business Env &amp; Internal vs External</td><td style="text-align:right"><button class="btn-tiny start-timer-btn" data-mins="35" data-label="Q1 &amp; Q2">▶ 35m</button></td></tr>
+              <tr><td><input type="checkbox" class="plan-check" data-plan="p2" /></td><td><span class="time-pill">35 min</span></td><td><strong>Q3, Q4, Q5</strong> — Constitution, NITI Aayog, Society</td><td style="text-align:right"><button class="btn-tiny start-timer-btn" data-mins="35" data-label="Q3–Q5">▶ 35m</button></td></tr>
+              <tr><td><input type="checkbox" class="plan-check" data-plan="p3" /></td><td><span class="time-pill">40 min</span></td><td><strong>Q6, Q7, Q8</strong> — Contract, CPA 2019, Cyber, Sale</td><td style="text-align:right"><button class="btn-tiny start-timer-btn" data-mins="40" data-label="Q6–Q8">▶ 40m</button></td></tr>
+              <tr><td><input type="checkbox" class="plan-check" data-plan="p4" /></td><td><span class="time-pill">40 min</span></td><td><strong>Q9, Q10</strong> — Companies Act &amp; Competition Law</td><td style="text-align:right"><button class="btn-tiny start-timer-btn" data-mins="40" data-label="Q9 &amp; Q10">▶ 40m</button></td></tr>
+              <tr><td><input type="checkbox" class="plan-check" data-plan="p5" /></td><td><span class="time-pill morning-pill">Final 15m</span></td><td><strong>Acts &amp; Years + Flashcards Drill</strong></td><td style="text-align:right"><button class="btn-tiny start-timer-btn" data-mins="15" data-label="Laws Quick Drill">▶ 15m</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section searchable" id="memory-tricks" data-keywords="flashcards pestle niti contract cpa cci 2013">
+        <div class="section-header"><span class="section-tag">Active Recall • Tap to Flip</span><h2>⚡ Memory Flashcards</h2></div>
+        <div class="flashcard-grid">
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q2</span><strong>Macro Env. Trick</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">PESTLE</span><small>Pol • Econ • Social • Tech • Legal • Env</small></div></div></button>
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q3</span><strong>Right to Business</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">Article 19(1)(g)</span><small>Freedom of trade &amp; profession</small></div></div></button>
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q4</span><strong>NITI Aayog Launch</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">1 Jan 2015</span><small>Bottom-Up • No fund power</small></div></div></button>
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q6</span><strong>Contract Formula</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">Agreement + Law</span><small>Sec. 2(h), Contract Act 1872</small></div></div></button>
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q7</span><strong>CPA 2019 Authority</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">CCPA</span><small>District ≤50L • State ≤2Cr • Nat &gt;2Cr</small></div></div></button>
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q8</span><strong>Sale of Goods Scope</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">Movable Goods</span><small>Act 1930 • Money price only</small></div></div></button>
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q9</span><strong>Companies Act 2013</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">470 Sections</span><small>OPC • CSR 2% • NCLT • 200 members</small></div></div></button>
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q10</span><strong>Competition Body</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">CCI (Act 2002)</span><small>Sec 3 Cartels • Sec 4 Dominance</small></div></div></button>
+        </div>
+      </section>
+
+      <section class="section searchable" id="exam-tips" data-keywords="a4 assignment tips">
+        <div class="final-card">
+          <span class="section-tag tag-light">✍️ A-4 Assignment Tips (IIPS Ujjain)</span>
+          <h2>Assignment mein Full Marks lane ke 5 Tips:</h2>
+          <ol class="top-5-list">
+            <li><strong>Saare answers A-4 size pages par clean margins ke saath likho</strong> (question sheet par compulsory note hai!).</li>
+            <li><strong>Act ka year &amp; key section underline karo</strong> — e.g., <em>Sec. 2(h) of 1872, 1 Jan 2015, Sec. 3 &amp; 4 of 2002.</em></li>
+            <li><strong>Q2, Q4, Q9 mein comparison tables zaroor banao</strong> — neat, fast to check, high scoring!</li>
+            <li><strong>Q2 (3-ring circle) &amp; Q10 (CCI 3 pillars)</strong> ka neat pencil diagram add karo.</li>
+            <li><strong>Q7 mein politely mention karo</strong> ki main cyber law <em>IT Act, 2000 (amended 2008)</em> hai.</li>
+          </ol>
+          <button type="button" class="btn-white" id="openCheatSheetFooter">Open 2-Page Cheat Sheet (Print / PDF)</button>
+        </div>
+      </section>
+
+      <footer class="page-footer"><p>All the best for Dynamics of Business Environment &amp; Legal Framework! ⚖️</p></footer>
+    </main>
+  </div>
+
+  <div class="cheat-modal" id="cheatModal" hidden aria-modal="true" role="dialog" aria-labelledby="cheatModalTitle">
+    <div class="cheat-shell">
+      <div class="cheat-toolbar no-print">
+        <div><h2 id="cheatModalTitle">Business Environment &amp; Law — Cheat Sheet</h2><p class="muted">All 10 questions, years &amp; key sections condensed for fast revision.</p></div>
+        <div class="cheat-btns"><button type="button" class="btn-primary" id="printCheatBtn">🖨 Print / Save PDF</button><button type="button" class="icon-btn" id="closeCheatBtn">&times;</button></div>
+      </div>
+      <div class="cheat-paper">
+        <div class="cheat-header"><h1>Business Environment &amp; Legal Framework — Cheat Sheet</h1><p>IIPS Ujjain • MBA I Semester • All 10 Questions</p></div>
+        <div class="cheat-cols">
+          <div class="cs-box"><h3>Q1. Business Environment</h3><p>All internal + external forces. Dynamic, complex, uncertain, interrelated, relative. Example: UPI boom (Tech + Legal + Social).</p></div>
+          <div class="cs-box"><h3>Q2. Internal vs External</h3><p>Internal = inside, controllable (S/W). External = Micro + Macro PESTLE, uncontrollable (O/T). Affects pricing, tech, loans, compliance.</p></div>
+          <div class="cs-box"><h3>Q3. Indian Constitution</h3><p>Preamble, Art 19(1)(g) trade right, Equality (14–16), DPSP wages, Federalism/GST, Anti-exploitation (23–24), Courts, Privacy (21).</p></div>
+          <div class="cs-box"><h3>Q4. NITI Aayog vs PC</h3><p>1 Jan 2015 replaced PC (1950). Bottom-Up, no fund power, CMs partners, flexible vision plans, innovation think tank.</p></div>
+          <div class="cs-box"><h3>Q5. Society &amp; Demographics</h3><p>Youth population, income classes (sachets vs luxury), Caste/Varna legacy vs modern merit &amp; DEI hiring.</p></div>
+          <div class="cs-box"><h3>Q6. Contract Act, 1872</h3><p>Sec 2(h): Agreement + Legal enforceability. Essentials: Offer/Accept, Legal intent, Consideration, Capacity, Free consent, Lawful object, Certainty.</p></div>
+          <div class="cs-box"><h3>Q7. CPA 2019 &amp; Cyber Law</h3><p>CPA 2019: 6 rights, e-commerce, CCPA, 3-tier courts. Cyber Law (IT Act 2000/2008): e-signatures, cybercrime penalties, Sec 43A data.</p></div>
+          <div class="cs-box"><h3>Q8. Sale of Goods Act, 1930</h3><p>Movable goods only. Essentials: 2 parties, transfer of ownership, money price, valid contract rules. Sale vs Agreement to Sell.</p></div>
+          <div class="cs-box"><h3>Q9. Companies Act 2013 vs 1956</h3><p>470 vs 658 sections • OPC • 200 Pvt members • CSR 2% • Woman &amp; Independent Dir • E-filing • NCLT/NCLAT.</p></div>
+          <div class="cs-box"><h3>Q10. Competition Act, 2002</h3><p>CCI. Sec 3: Anti-competitive (Cartels/Vertical). Sec 4: Abuse of dominance (Predatory pricing, DLF/Google). Sec 5–6: Mergers.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (() => {
+      const STORAGE_KEY = 'bel_exam_prep_v1';
+      let state = loadState();
+      function loadState() {
+        try { const s = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); return { theme: s.theme === 'dark' ? 'dark' : 'light', doneQ: s.doneQ || {}, donePlan: s.donePlan || {} }; }
+        catch { return { theme: 'light', doneQ: {}, donePlan: {} }; }
+      }
+      function saveState() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {} }
+      let toastTimer = null; const toastEl = document.getElementById('toast');
+      function showToast(msg) { toastEl.textContent = msg; toastEl.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200); }
+      const html = document.documentElement;
+      function applyTheme(t) { html.setAttribute('data-theme', t); state.theme = t; saveState(); }
+      applyTheme(state.theme);
+      document.getElementById('themeToggle').addEventListener('click', () => applyTheme(state.theme === 'dark' ? 'light' : 'dark'));
+
+      const sidebar = document.getElementById('sidebar'), overlay = document.getElementById('sidebarOverlay');
+      function closeSidebar() { sidebar.classList.remove('open'); overlay.classList.remove('open'); }
+      document.getElementById('menuBtn').addEventListener('click', () => { sidebar.classList.add('open'); overlay.classList.add('open'); });
+      document.getElementById('sidebarClose').addEventListener('click', closeSidebar);
+      overlay.addEventListener('click', closeSidebar);
+      document.querySelectorAll('.sidebar .nav-link').forEach((l) => l.addEventListener('click', () => { if (window.innerWidth <= 1024) closeSidebar(); }));
+
+      function updateProgressUI() {
+        let done = 0;
+        for (let i = 1; i <= 10; i++) {
+          const ok = !!state.doneQ[i]; if (ok) done++;
+          document.getElementById(`q${i}`)?.classList.toggle('is-done', ok);
+          const cb = document.querySelector(`[data-q-check="${i}"]`); if (cb) cb.checked = ok;
+          document.querySelector(`.nav-q[data-q="${i}"]`)?.classList.toggle('is-done', ok);
+        }
+        document.getElementById('progressCount').textContent = `${done} / 10`;
+        document.getElementById('progressFill').style.width = `${done * 10}%`;
+        document.getElementById('progressBar').setAttribute('aria-valuenow', String(done));
+        document.getElementById('progressHint').textContent = done === 0 ? 'Mark each question done as you write.' : done < 10 ? 'Keep going! Neat A-4 sheets score big 💪' : 'All 10 questions ready! 🎉';
+        document.querySelectorAll('.plan-check').forEach((cb) => { cb.checked = !!state.donePlan[cb.dataset.plan]; });
+      }
+      document.querySelectorAll('.done-checkbox').forEach((cb) => cb.addEventListener('change', (e) => { state.doneQ[e.target.dataset.qCheck] = e.target.checked; saveState(); updateProgressUI(); if (e.target.checked) showToast(`Q${e.target.dataset.qCheck} marked ready ✓`); }));
+      document.querySelectorAll('.plan-check').forEach((cb) => cb.addEventListener('change', (e) => { state.donePlan[e.target.dataset.plan] = e.target.checked; saveState(); }));
+      document.getElementById('resetProgressBtn').addEventListener('click', () => { if (confirm('Reset all checkmarks?')) { state.doneQ = {}; state.donePlan = {}; saveState(); updateProgressUI(); showToast('Progress cleared.'); } });
+      updateProgressUI();
+
+      document.querySelectorAll('[data-toggle-q]').forEach((h) => h.addEventListener('click', () => document.getElementById(`q${h.dataset.toggleQ}`)?.classList.toggle('is-collapsed')));
+      document.getElementById('expandAllBtn').addEventListener('click', () => document.querySelectorAll('.q-card').forEach((c) => c.classList.remove('is-collapsed')));
+      document.getElementById('collapseAllBtn').addEventListener('click', () => document.querySelectorAll('.q-card').forEach((c) => c.classList.add('is-collapsed')));
+
+      const searchInput = document.getElementById('searchInput'), searchClear = document.getElementById('searchClear'), searchBanner = document.getElementById('searchBanner');
+      function runSearch(raw) {
+        const q = raw.trim().toLowerCase(); searchClear.hidden = !q;
+        const qCards = document.querySelectorAll('.q-card'), secs = document.querySelectorAll('section.searchable');
+        if (!q) { qCards.forEach((e) => e.classList.remove('search-hidden')); secs.forEach((e) => e.classList.remove('search-hidden')); searchBanner.hidden = true; return; }
+        let qHits = 0, sHits = 0;
+        qCards.forEach((c) => { const hit = (`${c.dataset.keywords || ''} ${c.textContent}`).toLowerCase().includes(q); c.classList.toggle('search-hidden', !hit); if (hit) { qHits++; c.classList.remove('is-collapsed'); } });
+        secs.forEach((s) => { const hit = (`${s.dataset.keywords || ''} ${s.textContent}`).toLowerCase().includes(q); s.classList.toggle('search-hidden', !hit); if (hit) sHits++; });
+        searchBanner.hidden = false; document.getElementById('searchResultText').textContent = `Showing ${qHits} question(s) and ${sHits} section(s) matching "${raw.trim()}"`;
+      }
+      searchInput.addEventListener('input', (e) => runSearch(e.target.value));
+      function resetSearch() { searchInput.value = ''; runSearch(''); searchInput.focus(); }
+      searchClear.addEventListener('click', resetSearch); document.getElementById('clearSearchBanner').addEventListener('click', resetSearch);
+
+      const recallToggle = document.getElementById('recallToggle'), recallBanner = document.getElementById('recallBanner');
+      function setRecall(on) {
+        document.body.classList.toggle('recall-mode', on); recallToggle.classList.toggle('is-active', on); recallBanner.hidden = !on;
+        if (!on) document.querySelectorAll('.recallable.revealed').forEach((e) => e.classList.remove('revealed'));
+        else { document.querySelectorAll('.q-card').forEach((c) => c.classList.remove('is-collapsed')); showToast('Recall Mode ON — click blurred blocks to peek!'); }
+      }
+      recallToggle.addEventListener('click', () => setRecall(!document.body.classList.contains('recall-mode')));
+      document.getElementById('exitRecallBtn').addEventListener('click', () => setRecall(false));
+      document.addEventListener('click', (e) => { if (document.body.classList.contains('recall-mode')) { const blk = e.target.closest('.recallable'); if (blk) blk.classList.toggle('revealed'); } });
+
+      document.querySelectorAll('.flashcard').forEach((fc) => fc.addEventListener('click', () => fc.classList.toggle('is-flipped')));
+
+      const fTimer = document.getElementById('floatingTimer'), tDisp = document.getElementById('timerDisplay'), tPause = document.getElementById('timerPauseBtn');
+      let tId = null, rem = 0, paused = false;
+      function renderT() { tDisp.textContent = `${String(Math.floor(rem/60)).padStart(2,'0')}:${String(rem%60).padStart(2,'0')}`; }
+      function stopT() { clearInterval(tId); tId = null; paused = false; fTimer.hidden = true; tPause.textContent = 'Pause'; }
+      document.querySelectorAll('.start-timer-btn').forEach((b) => b.addEventListener('click', () => {
+        stopT(); rem = Number(b.dataset.mins) * 60; document.getElementById('timerLabel').textContent = b.dataset.label; fTimer.hidden = false; renderT();
+        tId = setInterval(() => { if (paused) return; rem--; if (rem <= 0) { stopT(); showToast(`⏰ Time's up for ${b.dataset.label}!`); return; } renderT(); }, 1000);
+        showToast(`Started ${b.dataset.mins}m timer`);
+      }));
+      tPause.addEventListener('click', () => { paused = !paused; tPause.textContent = paused ? 'Resume' : 'Pause'; });
+      document.getElementById('timerStopBtn').addEventListener('click', stopT);
+
+      const cheatModal = document.getElementById('cheatModal');
+      function openCheat() { cheatModal.hidden = false; document.body.style.overflow = 'hidden'; }
+      function closeCheat() { cheatModal.hidden = true; document.body.style.overflow = ''; }
+      document.getElementById('cheatSheetBtn').addEventListener('click', openCheat);
+      document.getElementById('openCheatSheetFooter').addEventListener('click', openCheat);
+      document.getElementById('closeCheatBtn').addEventListener('click', closeCheat);
+      cheatModal.addEventListener('click', (e) => { if (e.target === cheatModal) closeCheat(); });
+      document.getElementById('printCheatBtn').addEventListener('click', () => window.print());
+      document.addEventListener('keydown', (e) => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); searchInput.focus(); } else if (e.key === 'Escape' && !cheatModal.hidden) closeCheat(); });
+    })();
+  </script>
+</body>
+</html>

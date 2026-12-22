@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indian Knowledge System (IKS) — MBA Assignment &amp; Exam Prep</title>
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #fbf7f2;
+      --bg-elev: #ffffff;
+      --bg-soft: #f5ece0;
+      --bg-sidebar: #fcf9f4;
+      --border: #e9dac6;
+      --border-strong: #d9c3a5;
+
+      --text: #231b15;
+      --text-soft: #57493d;
+      --text-muted: #806f5e;
+
+      /* Warm Saffron / Amber & Deep Maroon for IKS */
+      --primary: #b45309;
+      --primary-soft: #fef3e0;
+      --primary-hover: #92400e;
+
+      --accent: #881337;
+      --accent-soft: #fdecef;
+
+      --teal: #0f766e;
+      --teal-soft: #e6f5f3;
+
+      --amber: #b45309;
+      --amber-soft: #fef4e2;
+      --amber-border: #f3cf91;
+
+      --danger: #b91c1c;
+      --danger-soft: #feecec;
+
+      --success: #15803d;
+      --success-soft: #eaf8ef;
+
+      --mark-bg: #fff0b3;
+      --mark-text: #3d2c00;
+
+      --shadow-sm: 0 1px 2px rgba(36, 22, 10, 0.04), 0 4px 12px rgba(36, 22, 10, 0.03);
+      --shadow-md: 0 8px 26px rgba(48, 28, 12, 0.08);
+      --shadow-lg: 0 18px 48px rgba(28, 16, 8, 0.18);
+
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --sidebar-w: 280px;
+      --topbar-h: 64px;
+
+      --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+    }
+
+    [data-theme="dark"] {
+      --bg: #14100d;
+      --bg-elev: #1e1813;
+      --bg-soft: #2a2119;
+      --bg-sidebar: #17120e;
+      --border: #3a2e23;
+      --border-strong: #4f3f30;
+
+      --text: #f7f0e8;
+      --text-soft: #ccbca9;
+      --text-muted: #998876;
+
+      --primary: #f59e0b;
+      --primary-soft: rgba(245, 158, 11, 0.15);
+      --primary-hover: #fbbf24;
+
+      --accent: #fb7185;
+      --accent-soft: rgba(251, 113, 133, 0.14);
+
+      --teal: #4ad0c3;
+      --teal-soft: rgba(74, 208, 195, 0.13);
+
+      --amber: #f5b942;
+      --amber-soft: rgba(245, 185, 66, 0.13);
+      --amber-border: rgba(245, 185, 66, 0.36);
+
+      --danger: #f87171;
+      --danger-soft: rgba(248, 113, 113, 0.13);
+
+      --success: #4ade80;
+      --success-soft: rgba(74, 222, 128, 0.12);
+
+      --mark-bg: rgba(245, 197, 66, 0.24);
+      --mark-text: #ffe599;
+
+      --shadow-sm: 0 2px 8px rgba(0,0,0,0.3);
+      --shadow-md: 0 10px 28px rgba(0,0,0,0.42);
+      --shadow-lg: 0 24px 60px rgba(0,0,0,0.62);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--topbar-h) + 22px); }
+    body { margin: 0; font-family: var(--font-sans); background: var(--bg); color: var(--text); line-height: 1.65; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    h1, h2, h3, h4, p, ul, ol, blockquote { margin-top: 0; }
+    a { color: inherit; text-decoration: none; }
+    button, input { font-family: inherit; }
+    mark { background: var(--mark-bg); color: var(--mark-text); padding: 1px 6px; border-radius: 5px; font-weight: 600; }
+    code { font-family: var(--font-mono); background: var(--bg-soft); padding: 2px 6px; border-radius: 5px; font-size: 0.87em; font-weight: 600; color: var(--primary); }
+    .muted { color: var(--text-muted); }
+    .mt-1 { margin-top: 1.15rem; }
+    .small-mt { margin-top: 0.85rem; }
+
+    /* Sidebar */
+    .sidebar { position: fixed; inset: 0 auto 0 0; width: var(--sidebar-w); background: var(--bg-sidebar); border-right: 1px solid var(--border); display: flex; flex-direction: column; z-index: 40; transition: transform 0.25s ease; }
+    .sidebar-brand { display: flex; align-items: center; gap: 0.75rem; padding: 1rem 1.15rem; border-bottom: 1px solid var(--border); }
+    .brand-mark { width: 38px; height: 38px; border-radius: 10px; background: linear-gradient(135deg, var(--primary), var(--accent)); color: #fff; font-family: var(--font-display); font-weight: 700; font-size: 0.95rem; display: grid; place-items: center; flex-shrink: 0; }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+    .brand-title { font-weight: 800; font-size: 0.94rem; }
+    .brand-sub { font-size: 0.73rem; color: var(--text-muted); }
+    .sidebar-close { display: none; margin-left: auto; font-size: 1.4rem; }
+
+    .progress-card { margin: 0.9rem 1rem 0.6rem; padding: 0.85rem; background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius-md); }
+    .progress-head { display: flex; justify-content: space-between; font-size: 0.78rem; font-weight: 700; margin-bottom: 0.45rem; }
+    .progress-count { font-family: var(--font-mono); color: var(--primary); }
+    .progress-track { height: 7px; background: var(--bg-soft); border-radius: 99px; overflow: hidden; }
+    .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--primary), var(--accent)); border-radius: 99px; transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1); }
+    .progress-hint { margin: 0.45rem 0 0; font-size: 0.72rem; color: var(--text-muted); }
+
+    .nav-scroll { flex: 1; overflow-y: auto; padding: 0.4rem 0.75rem 1rem; }
+    .nav-group { margin-bottom: 1rem; }
+    .nav-group-label { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); padding: 0.4rem 0.6rem 0.3rem; }
+    .nav-link { display: flex; align-items: center; gap: 0.55rem; padding: 0.44rem 0.6rem; border-radius: 8px; font-size: 0.83rem; font-weight: 500; color: var(--text-soft); transition: background 0.15s, color 0.15s; }
+    .nav-link:hover { background: var(--bg-soft); color: var(--text); }
+    .nav-link.active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+    .nav-emoji { width: 1.2rem; text-align: center; }
+
+    .q-badge { font-family: var(--font-mono); font-size: 0.68rem; font-weight: 700; min-width: 30px; text-align: center; padding: 2px 5px; border-radius: 6px; background: var(--bg-soft); color: var(--text-soft); }
+    .q-badge.prio-top { background: var(--primary-soft); color: var(--primary); }
+    .nav-q-title { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .done-dot { width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid var(--border-strong); flex-shrink: 0; }
+    .nav-q.is-done .done-dot { background: var(--success); border-color: var(--success); }
+    .sidebar-footer { padding: 0.75rem 1rem; border-top: 1px solid var(--border); }
+    .sidebar-overlay { display: none; position: fixed; inset: 0; background: rgba(20,12,6,0.48); z-index: 35; backdrop-filter: blur(2px); }
+
+    /* Shell & Topbar */
+    .main-shell { margin-left: var(--sidebar-w); min-height: 100vh; display: flex; flex-direction: column; }
+    .topbar { position: sticky; top: 0; height: var(--topbar-h); padding: 0 1.75rem; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; gap: 1rem; z-index: 30; }
+    .topbar-left { display: flex; align-items: center; gap: 0.75rem; flex: 1; min-width: 0; }
+    .menu-btn { display: none; }
+    .search-wrap { position: relative; width: 100%; max-width: 400px; }
+    .search-icon { position: absolute; left: 0.75rem; top: 50%; transform: translateY(-50%); color: var(--text-muted); pointer-events: none; }
+    .search-input { width: 100%; height: 38px; padding: 0 2rem 0 2.3rem; border-radius: 99px; border: 1px solid var(--border); background: var(--bg-elev); color: var(--text); font-size: 0.86rem; outline: none; }
+    .search-input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px var(--primary-soft); }
+    .search-clear { position: absolute; right: 0.6rem; top: 50%; transform: translateY(-50%); border: none; background: transparent; color: var(--text-muted); font-size: 1.15rem; cursor: pointer; }
+    .topbar-actions { display: flex; align-items: center; gap: 0.5rem; flex-shrink: 0; }
+
+    .icon-btn { width: 36px; height: 36px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg-elev); color: var(--text); display: grid; place-items: center; cursor: pointer; }
+    .icon-btn:hover { background: var(--bg-soft); border-color: var(--border-strong); }
+    .sun-icon { display: none; } .moon-icon { display: block; }
+    [data-theme="dark"] .sun-icon { display: block; }
+    [data-theme="dark"] .moon-icon { display: none; }
+
+    .pill-btn { display: inline-flex; align-items: center; gap: 0.45rem; height: 36px; padding: 0 0.85rem; border-radius: 99px; border: 1px solid var(--border); background: var(--bg-elev); color: var(--text); font-size: 0.82rem; font-weight: 600; cursor: pointer; }
+    .pill-btn:hover { background: var(--bg-soft); border-color: var(--border-strong); }
+    .pill-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--border-strong); }
+    .pill-btn.is-active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+    .pill-btn.is-active .pill-dot { background: var(--accent); }
+
+    .btn-primary { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.7rem 1.25rem; border-radius: 10px; border: none; background: var(--primary); color: #fff; font-weight: 700; font-size: 0.9rem; cursor: pointer; }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-secondary { display: inline-flex; align-items: center; padding: 0.7rem 1.1rem; border-radius: 10px; border: 1px solid var(--border-strong); background: var(--bg-elev); color: var(--text); font-weight: 600; font-size: 0.88rem; cursor: pointer; }
+    .btn-secondary:hover { background: var(--bg-soft); }
+    .btn-small { padding: 0.42rem 0.78rem; border-radius: 8px; border: 1px solid var(--border); background: var(--bg-elev); color: var(--text-soft); font-size: 0.78rem; font-weight: 600; cursor: pointer; }
+    .btn-small:hover { background: var(--bg-soft); color: var(--text); }
+    .btn-subtle { width: 100%; padding: 0.48rem 0.8rem; border-radius: 8px; border: 1px dashed var(--border-strong); background: transparent; color: var(--text-muted); font-size: 0.78rem; font-weight: 600; cursor: pointer; }
+    .btn-subtle:hover { color: var(--danger); border-color: var(--danger); background: var(--danger-soft); }
+    .btn-tiny { padding: 0.34rem 0.72rem; border-radius: 99px; border: 1px solid var(--primary); background: var(--primary-soft); color: var(--primary); font-size: 0.76rem; font-weight: 700; cursor: pointer; }
+    .btn-tiny:hover { background: var(--primary); color: #fff; }
+    .link-btn { border: none; background: transparent; color: var(--primary); font-weight: 700; cursor: pointer; text-decoration: underline; }
+
+    .search-banner, .recall-banner { margin: 0.9rem auto 0; width: min(100% - 2.5rem, 1020px); padding: 0.75rem 1.05rem; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: space-between; gap: 1rem; font-size: 0.86rem; }
+    .search-banner[hidden], .recall-banner[hidden], .floating-timer[hidden], .cheat-modal[hidden] { display: none !important; }
+    .search-banner { background: var(--primary-soft); border: 1px solid color-mix(in srgb, var(--primary) 28%, transparent); }
+    .recall-banner { background: var(--accent-soft); border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent); }
+
+    .floating-timer { position: fixed; right: 1.5rem; bottom: 1.5rem; z-index: 45; display: flex; align-items: center; gap: 1rem; padding: 0.75rem 1rem; border-radius: 14px; background: var(--text); color: var(--bg); box-shadow: var(--shadow-lg); }
+    .timer-meta { display: flex; flex-direction: column; line-height: 1.15; }
+    .timer-label { font-size: 0.7rem; opacity: 0.75; font-weight: 600; }
+    .timer-display { font-family: var(--font-mono); font-size: 1.25rem; font-weight: 700; }
+    .timer-btns { display: flex; gap: 0.35rem; }
+    .timer-btn { padding: 0.32rem 0.65rem; border-radius: 8px; border: 1px solid rgba(255,255,255,0.22); background: rgba(255,255,255,0.1); color: inherit; font-size: 0.76rem; font-weight: 700; cursor: pointer; }
+    [data-theme="dark"] .timer-btn { border-color: rgba(0,0,0,0.22); background: rgba(0,0,0,0.1); }
+
+    .content { width: min(100% - 2.5rem, 1020px); margin: 0 auto; padding: 2rem 0 4rem; }
+
+    /* Hero */
+    .hero {
+      padding: 2.5rem 2.3rem; border-radius: 22px;
+      background:
+        radial-gradient(circle at 92% 10%, color-mix(in srgb, var(--primary) 20%, transparent), transparent 45%),
+        radial-gradient(circle at 8% 92%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 42%),
+        var(--bg-elev);
+      border: 1px solid var(--border); box-shadow: var(--shadow-md); margin-bottom: 2.5rem;
+    }
+    .hero-kicker { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.32rem 0.8rem; border-radius: 99px; background: var(--primary-soft); color: var(--primary); font-size: 0.76rem; font-weight: 700; margin-bottom: 1rem; }
+    .kicker-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--primary); }
+    .hero-title { font-family: var(--font-display); font-size: clamp(1.95rem, 4vw, 2.9rem); line-height: 1.1; letter-spacing: -0.025em; margin-bottom: 0.85rem; }
+    .amp { font-style: italic; color: var(--accent); font-weight: 600; }
+    .hero-subtitle { max-width: 68ch; font-size: 1rem; color: var(--text-soft); margin-bottom: 1.45rem; }
+    .hero-stats { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-bottom: 1.5rem; }
+    .stat-chip { display: flex; align-items: baseline; gap: 0.45rem; padding: 0.5rem 0.9rem; border-radius: 10px; background: var(--bg-soft); border: 1px solid var(--border); }
+    .stat-num { font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; }
+    .stat-lbl { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+
+    /* Sections */
+    .section { margin-bottom: 2.9rem; }
+    .section-header { margin-bottom: 1.2rem; }
+    .section-header-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .section-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--primary); margin-bottom: 0.3rem; }
+    .tag-light { color: rgba(255,255,255,0.85); }
+    .section-header h2 { font-family: var(--font-display); font-size: clamp(1.45rem, 2.5vw, 1.88rem); letter-spacing: -0.02em; margin-bottom: 0.3rem; line-height: 1.2; }
+    .section-desc { color: var(--text-soft); font-size: 0.94rem; margin-bottom: 0; }
+
+    .universal-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+    .u-point-card { display: flex; gap: 0.8rem; padding: 0.9rem 1rem; background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); }
+    .u-num { font-family: var(--font-mono); font-size: 0.76rem; font-weight: 700; color: var(--primary); background: var(--primary-soft); height: 28px; min-width: 28px; display: grid; place-items: center; border-radius: 8px; flex-shrink: 0; }
+    .u-point-card h3 { font-size: 0.92rem; margin-bottom: 0.15rem; }
+    .u-point-card p { font-size: 0.84rem; color: var(--text-soft); margin: 0; }
+
+    /* Question Cards */
+    .q-controls { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .questions-stack { display: flex; flex-direction: column; gap: 1.15rem; }
+    .q-card { background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); overflow: hidden; }
+    .q-card.is-done { border-left: 4px solid var(--success); }
+    .q-card-header { display: flex; align-items: center; gap: 0.9rem; padding: 1.1rem 1.35rem; cursor: pointer; user-select: none; }
+    .q-card-header:hover { background: color-mix(in srgb, var(--bg-soft) 55%, transparent); }
+    .q-check { position: relative; width: 22px; height: 22px; flex-shrink: 0; cursor: pointer; }
+    .q-check input { position: absolute; opacity: 0; cursor: pointer; width: 100%; height: 100%; margin: 0; }
+    .checkmark { position: absolute; inset: 0; border-radius: 7px; border: 2px solid var(--border-strong); background: var(--bg-elev); }
+    .q-check input:checked + .checkmark { background: var(--success); border-color: var(--success); }
+    .q-check input:checked + .checkmark::after { content: ''; position: absolute; left: 6px; top: 2px; width: 6px; height: 11px; border: solid #fff; border-width: 0 2.3px 2.3px 0; transform: rotate(45deg); }
+    .q-head-main { flex: 1; min-width: 0; }
+    .q-meta { display: flex; align-items: center; gap: 0.45rem; margin-bottom: 0.25rem; flex-wrap: wrap; }
+    .q-number-pill { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 6px; background: var(--primary); color: #fff; }
+    .prio-pill { font-size: 0.7rem; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: var(--accent-soft); color: var(--accent); }
+    .mark-pill { font-size: 0.7rem; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: var(--teal-soft); color: var(--teal); }
+    .q-title { font-family: var(--font-display); font-size: 1.18rem; line-height: 1.3; margin: 0; }
+    .chevron { font-size: 1.3rem; color: var(--text-muted); transition: transform 0.22s ease; }
+    .q-card.is-collapsed .chevron { transform: rotate(-90deg); }
+    .q-card.is-collapsed .q-card-body { display: none; }
+    .q-card-body { padding: 1.2rem 1.35rem 1.4rem; border-top: 1px solid var(--border); }
+
+    .answer-block { margin-bottom: 0.95rem; }
+    .answer-block:last-child { margin-bottom: 0; }
+    .ans-heading { font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--primary); margin-bottom: 0.55rem; }
+    .ans-intro { margin: 0; padding: 0.85rem 1rem; border-radius: var(--radius-sm); background: color-mix(in srgb, var(--primary-soft) 65%, var(--bg-elev)); border: 1px solid color-mix(in srgb, var(--primary) 20%, transparent); font-size: 0.94rem; line-height: 1.7; }
+    .ans-def { margin: 0; padding: 0.85rem 1rem; border-radius: var(--radius-sm); background: var(--bg-soft); border-left: 3.5px solid var(--primary); font-size: 0.94rem; }
+    .q-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .q-grid-2-wide { display: grid; grid-template-columns: 1.15fr 1fr; gap: 1.1rem; align-items: start; }
+
+    .clean-list { margin: 0; padding-left: 1.15rem; font-size: 0.91rem; color: var(--text-soft); }
+    .clean-list li { margin-bottom: 0.5rem; line-height: 1.62; }
+    .clean-list li strong { color: var(--text); }
+    .two-col-list { columns: 2; column-gap: 1.5rem; }
+
+    .types-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.65rem; }
+    .type-item { padding: 0.78rem 0.92rem; border-radius: 10px; background: var(--bg-soft); border: 1px solid var(--border); }
+    .type-item strong { display: block; font-size: 0.89rem; margin-bottom: 0.22rem; }
+    .type-item p { margin: 0; font-size: 0.83rem; color: var(--text-soft); line-height: 1.5; }
+
+    .approach-card { background: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 1rem 1.1rem; font-size: 0.89rem; }
+    .approach-head { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.6rem; }
+    .approach-tag { font-weight: 800; font-size: 0.78rem; padding: 0.24rem 0.62rem; border-radius: 6px; }
+    .tag-saffron { background: var(--primary-soft); color: var(--primary); }
+    .tag-maroon { background: var(--accent-soft); color: var(--accent); }
+    .author-badge { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; color: var(--text-muted); }
+
+    .pros-cons-card { padding: 0.95rem 1.05rem; border-radius: var(--radius-md); border: 1px solid var(--border); }
+    .pros { background: var(--success-soft); border-color: color-mix(in srgb, var(--success) 25%, transparent); }
+    .pros .ans-heading { color: var(--success); }
+    .cons { background: var(--danger-soft); border-color: color-mix(in srgb, var(--danger) 25%, transparent); }
+    .cons .ans-heading { color: var(--danger); }
+
+    .example-box { padding: 0.88rem 1rem; border-radius: var(--radius-sm); background: var(--amber-soft); border: 1px solid var(--amber-border); font-size: 0.9rem; }
+    .ex-label { display: inline-block; font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--amber); margin-bottom: 0.22rem; }
+    .example-box p { margin: 0; }
+
+    .conclusion-box { padding: 0.9rem 1.05rem; border-radius: var(--radius-sm); background: var(--teal-soft); border: 1px solid color-mix(in srgb, var(--teal) 28%, transparent); font-size: 0.92rem; }
+    .con-label { display: inline-block; font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--teal); margin-bottom: 0.22rem; }
+    .conclusion-box p { margin: 0; }
+
+    .diagram-box { background: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 1rem; }
+    .diagram-title { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); text-align: center; margin-bottom: 0.65rem; }
+    .iks-svg { width: 100%; height: auto; display: block; color: var(--text); background: var(--bg-elev); border: 1px solid var(--border); border-radius: 10px; padding: 0.45rem; }
+    .diagram-note { margin: 0.65rem 0 0; font-size: 0.76rem; color: var(--text-muted); text-align: center; }
+
+    .table-wrap { width: 100%; overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius-md); }
+    .card-table { background: var(--bg-elev); box-shadow: var(--shadow-sm); }
+    .data-table { width: 100%; border-collapse: collapse; font-size: 0.87rem; }
+    .data-table th { text-align: left; padding: 0.7rem 0.9rem; background: var(--bg-soft); border-bottom: 1px solid var(--border); font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-soft); }
+    .data-table td { padding: 0.66rem 0.9rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .data-table tbody tr:last-child td { border-bottom: none; }
+
+    .flashcard-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.85rem; }
+    .flashcard { perspective: 1000px; height: 132px; border: none; padding: 0; background: transparent; cursor: pointer; text-align: center; }
+    .fc-inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1); }
+    .flashcard.is-flipped .fc-inner { transform: rotateY(180deg); }
+    .fc-front, .fc-back { position: absolute; inset: 0; backface-visibility: hidden; border-radius: var(--radius-md); border: 1px solid var(--border); padding: 0.9rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.25rem; box-shadow: var(--shadow-sm); }
+    .fc-front { background: var(--bg-elev); color: var(--text); }
+    .fc-front small { font-size: 0.72rem; color: var(--text-muted); }
+    .fc-cat { font-family: var(--font-mono); font-size: 0.68rem; font-weight: 700; padding: 2px 7px; border-radius: 99px; background: var(--primary-soft); color: var(--primary); }
+    .fc-back { background: linear-gradient(135deg, var(--primary), var(--accent)); color: #fff; transform: rotateY(180deg); border-color: transparent; }
+    .fc-code { font-family: var(--font-display); font-size: 1.06rem; font-weight: 700; }
+    .fc-back small { font-size: 0.74rem; opacity: 0.92; }
+
+    .final-card { padding: 2rem 2.2rem; border-radius: 22px; background: linear-gradient(135deg, #92400e 0%, #881337 100%); color: #fff; box-shadow: var(--shadow-md); }
+    .final-card h2 { font-family: var(--font-display); font-size: clamp(1.4rem, 2.5vw, 1.85rem); margin-bottom: 1rem; }
+    .top-5-list { margin: 0 0 1.25rem; padding-left: 1.3rem; font-size: 0.96rem; line-height: 1.85; }
+    .btn-white { padding: 0.72rem 1.25rem; border-radius: 10px; border: none; background: #fff; color: #78350f; font-weight: 800; font-size: 0.9rem; cursor: pointer; }
+
+    .plan-table input[type="checkbox"] { width: 17px; height: 17px; accent-color: var(--success); cursor: pointer; }
+    .time-pill { font-family: var(--font-mono); font-size: 0.76rem; font-weight: 700; padding: 3px 9px; border-radius: 99px; background: var(--bg-soft); border: 1px solid var(--border); white-space: nowrap; }
+    .morning-pill { background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 30%, transparent); color: var(--accent); }
+    .page-footer { text-align: center; padding: 1rem 0 0; color: var(--text-muted); font-size: 0.88rem; }
+
+    body.recall-mode .recallable { filter: blur(7px); opacity: 0.65; cursor: pointer; user-select: none; transition: filter 0.22s, opacity 0.22s; }
+    body.recall-mode .recallable.revealed { filter: none; opacity: 1; user-select: auto; }
+
+    .cheat-modal { position: fixed; inset: 0; z-index: 60; background: rgba(24,12,6,0.72); backdrop-filter: blur(4px); overflow-y: auto; padding: 1.5rem 1rem; }
+    .cheat-shell { width: min(100%, 960px); margin: 0 auto; background: var(--bg-elev); border-radius: 18px; overflow: hidden; box-shadow: var(--shadow-lg); }
+    .cheat-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.1rem 1.4rem; background: var(--bg-soft); border-bottom: 1px solid var(--border); flex-wrap: wrap; }
+    .cheat-toolbar h2 { font-size: 1.1rem; margin: 0 0 0.15rem; }
+    .cheat-toolbar p { font-size: 0.82rem; margin: 0; }
+    .cheat-btns { display: flex; align-items: center; gap: 0.5rem; }
+    .cheat-paper { background: #fff; color: #161b26; padding: 1.6rem 1.8rem; }
+    .cheat-header { text-align: center; border-bottom: 2px solid #b45309; padding-bottom: 0.6rem; margin-bottom: 1rem; }
+    .cheat-header h1 { font-family: var(--font-display); font-size: 1.32rem; margin: 0 0 0.15rem; color: #161b26; }
+    .cheat-header p { margin: 0; font-size: 0.78rem; color: #525c70; }
+    .cheat-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.55rem; }
+    .cs-box { border: 1px solid #e0d3c1; border-radius: 8px; padding: 0.58rem 0.75rem; font-size: 0.77rem; line-height: 1.42; }
+    .cs-box h3 { font-size: 0.81rem; color: #92400e; margin: 0 0 0.22rem; }
+    .cs-box p { margin: 0 0 0.2rem; }
+
+    .toast { position: fixed; left: 50%; bottom: 1.4rem; transform: translate(-50%, 20px); opacity: 0; pointer-events: none; background: var(--text); color: var(--bg); padding: 0.58rem 1.1rem; border-radius: 99px; font-size: 0.84rem; font-weight: 700; z-index: 80; transition: all 0.22s ease; box-shadow: var(--shadow-lg); }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+    .search-hidden { display: none !important; }
+
+    @media (max-width: 1024px) {
+      .sidebar { transform: translateX(-100%); box-shadow: var(--shadow-lg); }
+      .sidebar.open { transform: translateX(0); }
+      .sidebar-overlay.open { display: block; }
+      .sidebar-close { display: grid; }
+      .main-shell { margin-left: 0; }
+      .menu-btn { display: grid; }
+    }
+    @media (max-width: 760px) {
+      .topbar { padding: 0 1rem; }
+      .pill-text { display: none; }
+      .content { width: min(100% - 1.5rem, 1020px); padding-top: 1.25rem; }
+      .hero { padding: 1.7rem 1.3rem; }
+      .universal-grid, .q-grid-2, .q-grid-2-wide, .cheat-cols { grid-template-columns: 1fr; }
+      .two-col-list { columns: 1; }
+      .floating-timer { left: 1rem; right: 1rem; justify-content: space-between; }
+    }
+    @media print {
+      body { background: #fff !important; color: #000 !important; }
+      .sidebar, .topbar, .main-shell, .floating-timer, .toast, .no-print, .search-banner, .recall-banner { display: none !important; }
+      .cheat-modal { position: static !important; background: #fff !important; padding: 0 !important; display: block !important; }
+      .cheat-shell { width: 100% !important; box-shadow: none !important; }
+      .cheat-paper { padding: 0.3in !important; }
+      .cs-box { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <aside class="sidebar" id="sidebar" aria-label="Study guide navigation">
+    <div class="sidebar-brand">
+      <div class="brand-mark" aria-hidden="true">IKS</div>
+      <div class="brand-text">
+        <span class="brand-title">Indian Knowledge System</span>
+        <span class="brand-sub">MBA Assignment &amp; Exam</span>
+      </div>
+      <button class="icon-btn sidebar-close" id="sidebarClose" aria-label="Close navigation">&times;</button>
+    </div>
+
+    <div class="progress-card">
+      <div class="progress-head">
+        <span class="progress-label">Preparation Progress</span>
+        <span class="progress-count" id="progressCount">0 / 10</span>
+      </div>
+      <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" id="progressBar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <p class="progress-hint" id="progressHint">Mark each question done as you revise.</p>
+    </div>
+
+    <nav class="nav-scroll">
+      <div class="nav-group">
+        <div class="nav-group-label">Smart Toolkit</div>
+        <a href="#universal-points" class="nav-link"><span class="nav-emoji">🎯</span> Universal IKS Points</a>
+      </div>
+      <div class="nav-group">
+        <div class="nav-group-label">All 10 Questions</div>
+        <a href="#q1" class="nav-link nav-q" data-q="1"><span class="q-badge prio-top">Q1</span><span class="nav-q-title">IKS Meaning &amp; Scope</span><span class="done-dot"></span></a>
+        <a href="#q2" class="nav-link nav-q" data-q="2"><span class="q-badge">Q2</span><span class="nav-q-title">Sources &amp; Traditions</span><span class="done-dot"></span></a>
+        <a href="#q3" class="nav-link nav-q" data-q="3"><span class="q-badge prio-top">Q3</span><span class="nav-q-title">Purusharthas</span><span class="done-dot"></span></a>
+        <a href="#q4" class="nav-link nav-q" data-q="4"><span class="q-badge">Q4</span><span class="nav-q-title">Raja-Dharma &amp; Lokasangraha</span><span class="done-dot"></span></a>
+        <a href="#q5" class="nav-link nav-q" data-q="5"><span class="q-badge prio-top">Q5</span><span class="nav-q-title">Mahabharata &amp; Ramayana</span><span class="done-dot"></span></a>
+        <a href="#q6" class="nav-link nav-q" data-q="6"><span class="q-badge prio-top">Q6</span><span class="nav-q-title">Arthashastra &amp; Finance</span><span class="done-dot"></span></a>
+        <a href="#q7" class="nav-link nav-q" data-q="7"><span class="q-badge">Q7</span><span class="nav-q-title">Teamwork &amp; Sangha</span><span class="done-dot"></span></a>
+        <a href="#q8" class="nav-link nav-q" data-q="8"><span class="q-badge">Q8</span><span class="nav-q-title">Empathy &amp; Conflict Res.</span><span class="done-dot"></span></a>
+        <a href="#q9" class="nav-link nav-q" data-q="9"><span class="q-badge prio-top">Q9</span><span class="nav-q-title">Stress, Yoga &amp; Pranayama</span><span class="done-dot"></span></a>
+        <a href="#q10" class="nav-link nav-q" data-q="10"><span class="q-badge">Q10</span><span class="nav-q-title">Personality &amp; Life Skills</span><span class="done-dot"></span></a>
+      </div>
+      <div class="nav-group">
+        <div class="nav-group-label">Revision Tools</div>
+        <a href="#study-plan" class="nav-link"><span class="nav-emoji">⏰</span> Study Plan &amp; Timer</a>
+        <a href="#memory-tricks" class="nav-link"><span class="nav-emoji">⚡</span> Memory Flashcards</a>
+        <a href="#exam-tips" class="nav-link"><span class="nav-emoji">✍️</span> Smart Exam Tips</a>
+      </div>
+    </nav>
+
+    <div class="sidebar-footer">
+      <button class="btn-subtle" id="resetProgressBtn" type="button">Reset Checkmarks</button>
+    </div>
+  </aside>
+
+  <div class="main-shell">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+        <div class="search-wrap">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <input type="search" id="searchInput" class="search-input" placeholder="Search Dharma, Kautilya, Sangha, Pranayama… (Ctrl+K)" aria-label="Search IKS notes" />
+          <button class="search-clear" id="searchClear" aria-label="Clear search" hidden>&times;</button>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button class="pill-btn" id="recallToggle" type="button"><span class="pill-dot"></span><span class="pill-text">Recall Mode</span></button>
+        <button class="pill-btn" id="cheatSheetBtn" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          <span class="pill-text">Cheat Sheet</span>
+        </button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode">
+          <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="search-banner" id="searchBanner" hidden><span id="searchResultText"></span><button type="button" class="link-btn" id="clearSearchBanner">Clear filter</button></div>
+    <div class="recall-banner" id="recallBanner" hidden><div><strong>Recall Practice Active:</strong> Explanations, diagrams &amp; tables are blurred. Click any block to peek!</div><button type="button" class="btn-small" id="exitRecallBtn">Show All</button></div>
+    <div class="floating-timer" id="floatingTimer" hidden>
+      <div class="timer-meta"><span class="timer-label" id="timerLabel">Study Session</span><span class="timer-display" id="timerDisplay">30:00</span></div>
+      <div class="timer-btns"><button type="button" class="timer-btn" id="timerPauseBtn">Pause</button><button type="button" class="timer-btn" id="timerStopBtn">&times;</button></div>
+    </div>
+
+    <main class="content">
+      <section class="hero" id="top">
+        <div class="hero-kicker"><span class="kicker-dot"></span>MBA Assignment &amp; Exam Prep • Easy English Full Answers</div>
+        <h1 class="hero-title">Indian Knowledge System <span class="amp">(IKS)</span></h1>
+        <p class="hero-subtitle">
+          Ancient Indian wisdom ko modern management &amp; life skills se jodte hue <strong>saare 10 assignment questions ke easy, detailed full answers</strong> — custom SVG diagrams, comparison tables, Sanskrit terms ke simple meanings aur printable cheat sheet ke saath!
+        </p>
+        <div class="hero-stats">
+          <div class="stat-chip"><span class="stat-num">10</span><span class="stat-lbl">Full Answers</span></div>
+          <div class="stat-chip"><span class="stat-num">3</span><span class="stat-lbl">SVG Diagrams</span></div>
+          <div class="stat-chip"><span class="stat-num">8</span><span class="stat-lbl">Flashcards</span></div>
+          <div class="stat-chip"><span class="stat-num">PDF</span><span class="stat-lbl">Cheat Sheet</span></div>
+        </div>
+        <div class="hero-actions">
+          <a href="#questions" class="btn-primary">Start Reading Q1–Q10 ↓</a>
+          <a href="#memory-tricks" class="btn-secondary">Memory Flashcards</a>
+          <a href="#study-plan" class="btn-secondary">Study Plan</a>
+        </div>
+      </section>
+
+      <section class="section searchable" id="universal-points" data-keywords="universal iks dharma ethics sustainability holistic well being leadership harmony">
+        <div class="section-header">
+          <span class="section-tag">Reusable Everywhere</span>
+          <h2>🎯 Universal IKS Points (Har Answer Mein Kaam Aayenge)</h2>
+        </div>
+        <div class="universal-grid">
+          <div class="u-point-card"><span class="u-num">01</span><div><h3>Holistic Growth</h3><p>Develops mind, body, emotions, and ethics together — not just money or marks.</p></div></div>
+          <div class="u-point-card"><span class="u-num">02</span><div><h3>Ethical Values (Dharma)</h3><p>Teaches honesty, duty, fairness, and doing what is right even when no one watches.</p></div></div>
+          <div class="u-point-card"><span class="u-num">03</span><div><h3>Sustainability &amp; Nature Care</h3><p>Promotes living in harmony with nature and avoiding greed or wastage.</p></div></div>
+          <div class="u-point-card"><span class="u-num">04</span><div><h3>Mental Peace &amp; Balance</h3><p>Yoga, meditation, and Pranayama reduce modern stress and boost clear thinking.</p></div></div>
+          <div class="u-point-card"><span class="u-num">05</span><div><h3>Unity &amp; Teamwork</h3><p>Follows <em>Vasudhaiva Kutumbakam</em> ("the world is one family") for respectful collaboration.</p></div></div>
+          <div class="u-point-card"><span class="u-num">06</span><div><h3>Timeless Practical Wisdom</h3><p>Ancient lessons from Gita, Ramayana, and Arthashastra still solve today's corporate challenges.</p></div></div>
+        </div>
+      </section>
+
+      <section class="section" id="questions">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="section-tag">Easy English • Full 10–15 Mark Answers</span>
+            <h2>📖 All 10 Questions</h2>
+            <p class="section-desc">Click any header to expand/collapse, or tick the box once prepared.</p>
+          </div>
+          <div class="q-controls">
+            <button type="button" class="btn-small" id="expandAllBtn">Expand All</button>
+            <button type="button" class="btn-small" id="collapseAllBtn">Collapse All</button>
+          </div>
+        </div>
+
+        <div class="questions-stack">
+
+          <!-- Q1 -->
+          <article class="q-card searchable" id="q1" data-q="1" data-keywords="q1 define iks indian knowledge system meaning scope relevance importance modern society sustainability ethics">
+            <div class="q-card-header" data-toggle-q="1">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="1" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q1</span><span class="prio-pill">★ Must Prepare</span><span class="mark-pill">Full Answer</span></div>
+                <h3 class="q-title">Define Indian Knowledge System (IKS). Explain its meaning, scope, relevance and importance in modern society.</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="answer-block">
+                <h4 class="ans-heading">Introduction &amp; Meaning</h4>
+                <p class="ans-intro recallable">
+                  India has one of the world's oldest and richest traditions of learning, built over thousands of years. The <strong>Indian Knowledge System (IKS)</strong> means the <mark>organized body of ancient and traditional Indian wisdom, sciences, arts, values, and practical skills</mark> passed down through texts, teachers (Gurus), and everyday practices.
+                </p>
+              </div>
+              <div class="answer-block">
+                <h4 class="ans-heading">Scope of IKS (Major Fields Covered)</h4>
+                <div class="types-grid recallable">
+                  <div class="type-item"><strong>1. Philosophy &amp; Ethics</strong><p>Upanishads, Bhagavad Gita, Nyaya (logic), and Yoga guiding truth, duty, and right living.</p></div>
+                  <div class="type-item"><strong>2. Health &amp; Wellness</strong><p><strong>Ayurveda</strong> (natural medicine), Yoga, meditation, and Pranayama for body-mind balance.</p></div>
+                  <div class="type-item"><strong>3. Mathematics &amp; Astronomy</strong><p>Zero, decimal system, algebra, geometry, Aryabhata's &amp; Bhaskaracharya's astronomy.</p></div>
+                  <div class="type-item"><strong>4. Economics &amp; Governance</strong><p>Kautilya's <strong>Arthashastra</strong>, Vidura Niti, taxation, trade, law, and ethical leadership.</p></div>
+                  <div class="type-item"><strong>5. Environment &amp; Architecture</strong><p>Vastu Shastra, step-wells (water harvesting), organic farming, and nature conservation.</p></div>
+                  <div class="type-item"><strong>6. Arts, Language &amp; Literature</strong><p>Sanskrit grammar (Panini), music, dance (Natyashastra), poetry, and epics.</p></div>
+                </div>
+              </div>
+              <div class="answer-block mt-1">
+                <h4 class="ans-heading">Relevance &amp; Importance in Modern Society</h4>
+                <ul class="clean-list two-col-list recallable">
+                  <li><strong>Stress Relief &amp; Mental Health:</strong> Yoga and meditation solve modern burnout, anxiety, and lifestyle diseases.</li>
+                  <li><strong>Ethical Business &amp; Leadership:</strong> <em>Dharma</em> promotes honest corporate governance and reduces scams/corruption.</li>
+                  <li><strong>Environmental Sustainability:</strong> Respecting rivers, trees, and soil helps fight climate change and plastic waste.</li>
+                  <li><strong>Holistic Education:</strong> NEP 2020 promotes IKS to build character and critical thinking alongside technical jobs.</li>
+                  <li><strong>Cultural Identity &amp; Pride:</strong> Helps youth understand India's global contributions to science, maths, and values.</li>
+                  <li><strong>Peaceful Living:</strong> <em>Vasudhaiva Kutumbakam</em> encourages harmony, tolerance, and global cooperation.</li>
+                </ul>
+              </div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>IKS is not outdated history — it is practical, timeless wisdom. Combining IKS values with modern technology creates a healthier, kinder, greener, and more successful society.</p></div>
+            </div>
+          </article>
+
+          <!-- Q2 -->
+          <article class="q-card searchable" id="q2" data-q="2" data-keywords="q2 sources traditions iks vedas upanishads puranas epics ramayana mahabharata arthashastra ayurveda buddhism jainism oral guru shishya">
+            <div class="q-card-header" data-toggle-q="2">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="2" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q2</span><span class="mark-pill">SVG Map</span></div>
+                <h3 class="q-title">Discuss the major sources and traditions of Indian Knowledge System. Explain their contribution to personal and professional development.</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="q-grid-2-wide">
+                <div class="answer-block">
+                  <h4 class="ans-heading">Major Sources of IKS</h4>
+                  <ul class="clean-list recallable">
+                    <li><strong>The 4 Vedas (Rig, Yajur, Sama, Atharva):</strong> Earliest knowledge on nature, hymns, rituals, health, and harmony.</li>
+                    <li><strong>Upanishads &amp; Bhagavad Gita:</strong> Deep wisdom on self-awareness, purpose, duty, and calm decision-making.</li>
+                    <li><strong>Epics (Ramayana &amp; Mahabharata):</strong> Real-life stories on leadership, ethics, family values, and teamwork.</li>
+                    <li><strong>Shastras &amp; Sutras:</strong> Specialized texts — <em>Arthashastra</em> (management/politics), <em>Yoga Sutras</em> (Patanjali), <em>Charaka Samhita</em> (Ayurveda), <em>Natyashastra</em> (arts).</li>
+                    <li><strong>Buddhist &amp; Jain Traditions:</strong> Teachings on mindfulness, non-violence (<em>Ahimsa</em>), ethics, and community living (<em>Sangha</em>).</li>
+                    <li><strong>Oral &amp; Folk Traditions:</strong> <em>Guru–Shishya Parampara</em>, proverbs, Ayurveda home remedies, and local crafts passed down generations.</li>
+                  </ul>
+                </div>
+                <div class="diagram-box">
+                  <div class="diagram-title">Sources &amp; Traditions of IKS</div>
+                  <svg class="iks-svg recallable" viewBox="0 0 265 210" role="img" aria-label="Hub map showing major sources of Indian Knowledge System">
+                    <circle cx="132" cy="105" r="36" fill="#b45309" />
+                    <text x="132" y="102" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">IKS</text>
+                    <text x="132" y="116" text-anchor="middle" font-size="7.2" fill="#fff" opacity="0.9">Wisdom Hub</text>
+                    <g font-size="7.8" font-weight="700" text-anchor="middle">
+                      <line x1="132" y1="69" x2="132" y2="38" stroke="#b45309" stroke-width="1.6" />
+                      <rect x="86" y="14" width="92" height="24" rx="7" fill="#fef3e0" stroke="#b45309" />
+                      <text x="132" y="29" fill="#92400e">4 Vedas &amp; Upanishads</text>
+
+                      <line x1="164" y1="88" x2="196" y2="62" stroke="#881337" stroke-width="1.6" />
+                      <rect x="172" y="42" width="84" height="24" rx="7" fill="#fdecef" stroke="#881337" />
+                      <text x="214" y="57" fill="#881337">Epics &amp; Gita</text>
+
+                      <line x1="164" y1="122" x2="196" y2="148" stroke="#0f766e" stroke-width="1.6" />
+                      <rect x="170" y="142" width="88" height="24" rx="7" fill="#e6f5f3" stroke="#0f766e" />
+                      <text x="214" y="157" fill="#0f766e">Arthashastra</text>
+
+                      <line x1="132" y1="141" x2="132" y2="174" stroke="#b45309" stroke-width="1.6" />
+                      <rect x="80" y="172" width="104" height="24" rx="7" fill="#fef3e0" stroke="#b45309" />
+                      <text x="132" y="187" fill="#92400e">Ayurveda &amp; Yoga</text>
+
+                      <line x1="100" y1="122" x2="68" y2="148" stroke="#0f766e" stroke-width="1.6" />
+                      <rect x="8" y="142" width="84" height="24" rx="7" fill="#e6f5f3" stroke="#0f766e" />
+                      <text x="50" y="157" fill="#0f766e">Buddhist &amp; Jain</text>
+
+                      <line x1="100" y1="88" x2="68" y2="62" stroke="#881337" stroke-width="1.6" />
+                      <rect x="8" y="42" width="84" height="24" rx="7" fill="#fdecef" stroke="#881337" />
+                      <text x="50" y="57" fill="#881337">Guru–Shishya</text>
+                    </g>
+                  </svg>
+                </div>
+              </div>
+              <div class="q-grid-2 mt-1">
+                <div class="pros-cons-card pros"><h4 class="ans-heading">Personal Development</h4><ul class="clean-list recallable"><li><strong>Self-control &amp; Inner Peace:</strong> Through Yoga, meditation &amp; mindfulness.</li><li><strong>Strong Moral Character:</strong> Truth, respect, non-violence &amp; humility.</li><li><strong>Healthy Lifestyle:</strong> Balanced diet, daily routine &amp; stress control.</li></ul></div>
+                <div class="pros-cons-card" style="background: var(--primary-soft); border-color: color-mix(in srgb, var(--primary) 28%, transparent);"><h4 class="ans-heading">Professional Development</h4><ul class="clean-list recallable"><li><strong>Ethical Leadership &amp; Governance:</strong> Inspired by Gita &amp; Arthashastra.</li><li><strong>Decision-Making &amp; Logic:</strong> Clear analytical thinking (Nyaya).</li><li><strong>Teamwork &amp; Communication:</strong> Empathy, listening &amp; collective responsibility.</li></ul></div>
+              </div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>From the Vedas to folk traditions, IKS offers a rich library of values and skills that shape balanced individuals and responsible modern professionals.</p></div>
+            </div>
+          </article>
+
+          <!-- Q3 -->
+          <article class="q-card searchable" id="q3" data-q="3" data-keywords="q3 purusharthas dharma artha kama moksha life goals personality development balance">
+            <div class="q-card-header" data-toggle-q="3">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="3" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q3</span><span class="prio-pill">★ Must Prepare</span><span class="mark-pill">SVG Balance Diagram</span></div>
+                <h3 class="q-title">Explain the concept of Purusharthas in ancient Indian thought. How do they guide human life and personality development?</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="answer-block">
+                <h4 class="ans-heading">Meaning of Purusharthas</h4>
+                <p class="ans-def recallable">
+                  <em>"Purusha"</em> = human being, <em>"Artha"</em> = purpose/goal. The <strong>Purusharthas</strong> are the <mark>four noble aims of a balanced human life</mark> in Indian philosophy: <strong>Dharma, Artha, Kama, and Moksha</strong>. Together they show how to earn wealth, enjoy life, stay honest, and grow spiritually without going to extremes.
+                </p>
+              </div>
+              <div class="q-grid-2-wide mt-1">
+                <div class="types-grid recallable" style="grid-template-columns: 1fr;">
+                  <div class="type-item"><strong>1. Dharma (Righteousness &amp; Duty) — The Foundation</strong><p>Honesty, ethics, fairness, and doing your duty to family, work, and society. Every goal must stay inside Dharma.</p></div>
+                  <div class="type-item"><strong>2. Artha (Wealth &amp; Material Success)</strong><p>Earning money, career growth, and financial security through <em>honest, ethical means</em> (not greed or cheating).</p></div>
+                  <div class="type-item"><strong>3. Kama (Joy, Love &amp; Healthy Desires)</strong><p>Enjoying family, arts, hobbies, comfort, and relationships in a respectful, balanced way.</p></div>
+                  <div class="type-item"><strong>4. Moksha (Inner Freedom &amp; Fulfillment)</strong><p>Freedom from ego, anger, greed, and worry — finding deep inner peace and meaning in life.</p></div>
+                </div>
+                <div class="diagram-box">
+                  <div class="diagram-title">Purushartha Life Balance Model</div>
+                  <svg class="iks-svg recallable" viewBox="0 0 260 220" role="img" aria-label="Purushartha diagram showing Dharma as base supporting Artha and Kama leading to Moksha">
+                    <rect x="30" y="168" width="200" height="36" rx="9" fill="#881337" />
+                    <text x="130" y="185" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">1. DHARMA (Foundation)</text>
+                    <text x="130" y="198" text-anchor="middle" font-size="7.2" fill="#fff" opacity="0.9">Ethics • Duty • Honesty</text>
+
+                    <rect x="30" y="102" width="94" height="54" rx="9" fill="#b45309" />
+                    <text x="77" y="125" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">2. ARTHA</text>
+                    <text x="77" y="139" text-anchor="middle" font-size="7.2" fill="#fff">Ethical Wealth</text>
+                    <text x="77" y="149" text-anchor="middle" font-size="6.8" fill="#fff">&amp; Career</text>
+
+                    <rect x="136" y="102" width="94" height="54" rx="9" fill="#0f766e" />
+                    <text x="183" y="125" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">3. KAMA</text>
+                    <text x="183" y="139" text-anchor="middle" font-size="7.2" fill="#fff">Healthy Joy</text>
+                    <text x="183" y="149" text-anchor="middle" font-size="6.8" fill="#fff">&amp; Relations</text>
+
+                    <polygon points="130,18 228,88 32,88" fill="#5b21b6" />
+                    <text x="130" y="62" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">4. MOKSHA</text>
+                    <text x="130" y="76" text-anchor="middle" font-size="7.4" fill="#fff">Inner Peace &amp; Purpose</text>
+                  </svg>
+                  <p class="diagram-note">Without Dharma, Artha becomes greed &amp; Kama becomes addiction!</p>
+                </div>
+              </div>
+              <div class="answer-block mt-1">
+                <h4 class="ans-heading">How Purusharthas Guide Personality Development</h4>
+                <ul class="clean-list two-col-list recallable">
+                  <li><strong>Balanced Life:</strong> Prevents becoming only a workaholic or only pleasure-seeking.</li>
+                  <li><strong>Strong Integrity:</strong> Dharma keeps ambition honest and builds lasting trust.</li>
+                  <li><strong>Work-Life Harmony:</strong> Encourages career success (Artha) alongside family joy (Kama).</li>
+                  <li><strong>Emotional Maturity:</strong> Moksha reduces ego, jealousy, and anxiety, building calm confidence.</li>
+                </ul>
+              </div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>Purusharthas give a complete roadmap for a happy, ethical, prosperous, and peaceful life — shaping well-rounded personalities and responsible leaders.</p></div>
+            </div>
+          </article>
+
+          <!-- Q4 -->
+          <article class="q-card searchable" id="q4" data-q="4" data-keywords="q4 raja dharma lokasangraha leadership bhagavad gita ethics welfare servant leadership">
+            <div class="q-card-header" data-toggle-q="4">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="4" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q4</span><span class="mark-pill">Full Answer</span></div>
+                <h3 class="q-title">Explain the concept of Raja-Dharma and Lokasangraha. Discuss their importance in effective leadership.</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="q-grid-2">
+                <div class="approach-card">
+                  <div class="approach-head"><span class="approach-tag tag-saffron">A. Raja-Dharma</span><span class="author-badge">Duty of a Ruler / Leader</span></div>
+                  <p class="recallable"><strong>Raja-Dharma</strong> means the <mark>sacred duty of a king or leader to protect, serve, and ensure justice for all people</mark> — placing public welfare above personal comfort. Kautilya wrote: <em>"In the happiness of the subjects lies the leader's happiness."</em></p>
+                  <ul class="clean-list small-mt recallable">
+                    <li>Fairness &amp; justice without bias.</li>
+                    <li>Protection &amp; welfare of employees/citizens.</li>
+                    <li>Self-discipline, humility &amp; listening to advice.</li>
+                    <li>Courage to make tough decisions ethically.</li>
+                  </ul>
+                </div>
+                <div class="approach-card">
+                  <div class="approach-head"><span class="approach-tag tag-maroon">B. Lokasangraha</span><span class="author-badge">Bhagavad Gita</span></div>
+                  <p class="recallable"><strong>Lokasangraha</strong> means <mark>working selflessly for the welfare, unity, and stability of society</mark> (not just personal gain). Krishna teaches in the Gita that great leaders must keep acting responsibly because <em>ordinary people copy whatever leaders do!</em></p>
+                  <ul class="clean-list small-mt recallable">
+                    <li>Leading by personal example (role modeling).</li>
+                    <li>Caring for society &amp; environment (modern CSR/ESG).</li>
+                    <li>Uniting teams around a bigger meaningful mission.</li>
+                    <li>Working with detachment from selfish ego.</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="answer-block mt-1">
+                <h4 class="ans-heading">Importance in Effective Modern Leadership</h4>
+                <ul class="clean-list two-col-list recallable">
+                  <li><strong>Builds Deep Trust:</strong> Employees stay loyal to fair, selfless leaders.</li>
+                  <li><strong>Servant Leadership:</strong> Mirrors modern corporate ideas of serving teams and stakeholders.</li>
+                  <li><strong>Reduces Corruption &amp; Favoritism:</strong> Raja-Dharma enforces honest governance.</li>
+                  <li><strong>Inspires Purpose:</strong> Lokasangraha motivates employees beyond just salary — like Ratan Tata's legacy of philanthropy.</li>
+                </ul>
+              </div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>Raja-Dharma teaches <em>fair duty</em> and Lokasangraha teaches <em>selfless service for the greater good</em> — together forming the timeless heart of ethical, admired leadership.</p></div>
+            </div>
+          </article>
+
+          <!-- Q5 -->
+          <article class="q-card searchable" id="q5" data-q="5" data-keywords="q5 mahabharata ramayana leadership models krishna rama arjuna yudhishthira hanuman modern management">
+            <div class="q-card-header" data-toggle-q="5">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="5" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q5</span><span class="prio-pill">★ Must Prepare</span><span class="mark-pill">Comparison Table</span></div>
+                <h3 class="q-title">Discuss the leadership models from the Mahabharata and Ramayana. Explain their relevance to modern management.</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="answer-block">
+                <h4 class="ans-heading">Introduction</h4>
+                <p class="ans-intro recallable">The <strong>Ramayana</strong> and <strong>Mahabharata</strong> are not just stories — they are rich case studies of leadership, teamwork, strategy, ethics, and crisis management that modern B-schools still study today.</p>
+              </div>
+              <div class="table-wrap recallable">
+                <table class="data-table">
+                  <thead><tr><th>Leader / Epic</th><th>Leadership Style &amp; Key Qualities</th><th>Modern Management Lesson</th></tr></thead>
+                  <tbody>
+                    <tr><td><strong>Shri Rama</strong><br/><small>(Ramayana)</small></td><td><em>Maryada Purushottam</em> — ideal, ethical, calm, compassionate, promises kept, respects every team member (even Kevat &amp; Shabari).</td><td><strong>Ethical &amp; Servant Leadership:</strong> Build trust, follow values even in tough times, value diversity.</td></tr>
+                    <tr><td><strong>Hanuman</strong><br/><small>(Ramayana)</small></td><td>Devoted, humble, problem-solver, high initiative, turns crises into wins (Lanka, Sanjeevani).</td><td><strong>Ownership &amp; Execution:</strong> Empower loyal team members who go the extra mile without ego.</td></tr>
+                    <tr><td><strong>Shri Krishna</strong><br/><small>(Mahabharata)</small></td><td>Master strategist, mentor, calm communicator, counsels Arjuna during stress (Gita), wins through wisdom &amp; planning.</td><td><strong>Strategic &amp; Transformational Coaching:</strong> Guide teams through clarity, vision &amp; emotional balance.</td></tr>
+                    <tr><td><strong>Yudhishthira</strong><br/><small>(Mahabharata)</small></td><td>Truthful, just, calm, consults elders and brothers before major decisions.</td><td><strong>Consultative &amp; Fair Governance:</strong> Keep transparency and justice inside the company.</td></tr>
+                    <tr><td><strong>Arjuna</strong><br/><small>(Mahabharata)</small></td><td>Focused goal-setter (bird's eye story), skilled, continuously learns and seeks guidance.</td><td><strong>Focus &amp; Upskilling:</strong> Sharp focus on targets + openness to coaching creates excellence.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="example-box mt-1 recallable"><span class="ex-label">Relevance to Modern Management</span><p><strong>Ramayana</strong> shines in building <em>values-driven culture &amp; inclusion</em>. <strong>Mahabharata</strong> shines in <em>competitive strategy, mentorship, conflict resolution, and crisis handling</em>. Together they teach both heart (EQ) and mind (strategy).</p></div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>Epic leadership models remain deeply relevant because human challenges — ego, doubt, conflict, and ethics — never change. Modern managers succeed best by combining Rama's integrity, Hanuman's execution, and Krishna's wisdom.</p></div>
+            </div>
+          </article>
+
+          <!-- Q6 -->
+          <article class="q-card searchable" id="q6" data-q="6" data-keywords="q6 arthashastra kautilya chanakya financial decisions management taxation treasury budget risk corruption audit">
+            <div class="q-card-header" data-toggle-q="6">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="6" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q6</span><span class="prio-pill">★ Must Prepare</span><span class="mark-pill">Full Answer</span></div>
+                <h3 class="q-title">Explain the principles of Arthashastra and their application in financial decisions and management.</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="answer-block">
+                <h4 class="ans-heading">Introduction &amp; Author</h4>
+                <p class="ans-intro recallable">
+                  Written by <strong>Kautilya (Chanakya / Vishnugupta)</strong> around the 4th century BCE, the <strong>Arthashastra</strong> is one of the world's earliest books on <em>economics, finance, public administration, law, and strategic management</em>. Kautilya said: <mark>"All activities depend on finance (Kosha / treasury); therefore, look after the treasury first."</mark>
+                </p>
+              </div>
+              <div class="types-grid recallable">
+                <div class="type-item"><strong>1. Treasury First (Financial Discipline)</strong><p>Strong cash reserves keep a state/firm safe in emergencies. <em>Modern link:</em> Cash-flow management &amp; emergency funds.</p></div>
+                <div class="type-item"><strong>2. Fair Taxation (Bee Principle)</strong><p>Tax like a honeybee collects nectar — gently, without hurting the flower. <em>Modern link:</em> Fair pricing &amp; sustainable revenue.</p></div>
+                <div class="type-item"><strong>3. Strict Budgeting &amp; Accounting</strong><p>Keep written accounts of every income/expense and audit officers regularly. <em>Modern link:</em> Budgets, audits &amp; MIS controls.</p></div>
+                <div class="type-item"><strong>4. Anti-Corruption &amp; Accountability</strong><p>Kautilya warned officials handling money can easily slip ("like tasting honey on the tongue"). <em>Modern link:</em> Internal controls &amp; compliance.</p></div>
+                <div class="type-item"><strong>5. Saptanga Theory (7 Pillars)</strong><p>King, ministers, territory, fort, treasury, army, allies = balanced system. <em>Modern link:</em> Strong org structure + partnerships.</p></div>
+                <div class="type-item"><strong>6. Cost vs Benefit &amp; Risk Planning</strong><p>Spend only where long-term returns beat costs; always keep backup plans. <em>Modern link:</em> Capital budgeting &amp; ROI analysis.</p></div>
+              </div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>Kautilya's Arthashastra mirrors modern corporate finance, auditing, pricing, and risk management remarkably closely. Financial discipline, fair earnings, and honest governance remain the keys to lasting business success.</p></div>
+            </div>
+          </article>
+
+          <!-- Q7 -->
+          <article class="q-card searchable" id="q7" data-q="7" data-keywords="q7 teamwork collective responsibility sangha buddhism consensus unity shared goal">
+            <div class="q-card-header" data-toggle-q="7">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="7" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q7</span><span class="mark-pill">Full Answer</span></div>
+                <h3 class="q-title">Define teamwork and collective responsibility. Explain the concept of Sangha in Indian Knowledge System.</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="q-grid-2">
+                <div class="type-item recallable"><strong>Teamwork</strong><p>When a group of people with different skills <strong>work together smoothly toward one shared goal</strong>, helping each other and putting team success above personal ego.</p></div>
+                <div class="type-item recallable"><strong>Collective Responsibility</strong><p>Everyone in the group shares <strong>joint ownership</strong> for both success and mistakes — no blame game! Every member helps maintain quality and rules.</p></div>
+              </div>
+              <div class="answer-block mt-1">
+                <h4 class="ans-heading">Concept of Sangha in IKS</h4>
+                <p class="ans-def recallable">
+                  In ancient Indian thought (especially <strong>Buddhist &amp; Jain traditions</strong>, and early Indian republics called <em>Gana-Sanghas</em>), <strong>Sangha</strong> means a <mark>disciplined, united community or assembly working together through shared values, equality, and democratic discussion</mark>. The Rigveda echoes this spirit: <em>"Sam gacchadhvam, sam vadadhvam"</em> — "Move together, speak in harmony, think as one."
+                </p>
+              </div>
+              <div class="answer-block mt-1">
+                <h4 class="ans-heading">Key Features of Sangha Applicable to Modern Teams</h4>
+                <ul class="clean-list two-col-list recallable">
+                  <li><strong>Shared Purpose &amp; Values:</strong> Clear common mission unites everyone.</li>
+                  <li><strong>Equality &amp; Respect:</strong> Every member gets a voice regardless of status.</li>
+                  <li><strong>Decision by Consensus:</strong> Open debate followed by group agreement builds commitment.</li>
+                  <li><strong>Shared Code of Conduct (Vinaya):</strong> Clear rules prevent chaos and keep fairness.</li>
+                  <li><strong>Mutual Support:</strong> Seniors mentor juniors; stronger members help weaker ones.</li>
+                  <li><strong>No Personal Ego:</strong> Team achievement comes first — great lesson for agile corporate teams!</li>
+                </ul>
+              </div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>The ancient idea of Sangha proves India valued democratic, ego-free teamwork long before modern management books. Practicing Sangha principles builds loyal, high-performing teams.</p></div>
+            </div>
+          </article>
+
+          <!-- Q8 -->
+          <article class="q-card searchable" id="q8" data-q="8" data-keywords="q8 cooperation empathy respect conflict resolution workplace relationships ahimsa samvada">
+            <div class="q-card-header" data-toggle-q="8">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="8" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q8</span><span class="mark-pill">Full Answer</span></div>
+                <h3 class="q-title">Discuss the importance of cooperation, empathy, respect and conflict resolution in workplace relationships.</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="types-grid recallable">
+                <div class="type-item"><strong>1. Cooperation (Sahayoga)</strong><p>Working hand-in-hand instead of competing selfishly. Breaks department silos, speeds up projects, and lowers daily workload.</p></div>
+                <div class="type-item"><strong>2. Empathy (Karuna / Sahanubhuti)</strong><p>Putting yourself in a colleague's shoes to understand their feelings and pressures. Builds deep trust, psychological safety, and loyalty.</p></div>
+                <div class="type-item"><strong>3. Mutual Respect (Sammana)</strong><p>Treating every worker — intern to CEO, cleaner to director — with dignity. Cuts bullying, boosts pride, and encourages open ideas.</p></div>
+                <div class="type-item"><strong>4. Conflict Resolution (Samvada)</strong><p>Solving disagreements calmly through open listening and win-win dialogue — not anger or ego — before small issues explode.</p></div>
+              </div>
+              <div class="example-box mt-1 recallable"><span class="ex-label">IKS Values Behind Healthy Workplaces</span><p><strong>Ahimsa</strong> (no harm in words or actions) • <strong>Satya</strong> (honest, kind speech) • <strong>Maitri</strong> (friendliness) • <strong>Kshama</strong> (forgiveness after solving a mistake).</p></div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>Cooperation, empathy, respect, and peaceful conflict resolution turn an ordinary office into a supportive second home — cutting turnover and raising team performance.</p></div>
+            </div>
+          </article>
+
+          <!-- Q9 -->
+          <article class="q-card searchable" id="q9" data-q="9" data-priority="1" data-keywords="q9 stress management causes consequences meditation pranayama mental well being yoga dhyana anulom vilom bhramari">
+            <div class="q-card-header" data-toggle-q="9">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="9" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q9</span><span class="prio-pill">★ Must Prepare</span><span class="mark-pill">SVG Cycle</span></div>
+                <h3 class="q-title">What is stress management? Explain the causes and consequences of stress and the role of meditation and Pranayama in mental well-being.</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="answer-block">
+                <h4 class="ans-heading">Meaning of Stress &amp; Stress Management</h4>
+                <p class="ans-def recallable">
+                  <strong>Stress</strong> is the body and mind's tense reaction when pressure or demands feel bigger than our energy or time. <strong>Stress Management</strong> means using healthy habits and techniques to <mark>control, reduce, and handle pressure calmly</mark> so it doesn't harm health or work.
+                </p>
+              </div>
+              <div class="q-grid-2 mt-1">
+                <div class="pros-cons-card cons"><h4 class="ans-heading">Causes of Stress</h4><ul class="clean-list recallable"><li><strong>Work Pressure:</strong> Tight deadlines, heavy workload &amp; long hours.</li><li><strong>Unclear Roles / Boss Conflict:</strong> Confusion or unfair treatment.</li><li><strong>Job Insecurity &amp; Money Worries:</strong> Fear of layoffs or rising bills.</li><li><strong>Poor Work-Life Balance:</strong> No rest, sleep, or family time.</li><li><strong>Digital Overload:</strong> Constant notifications and screen fatigue.</li></ul></div>
+                <div class="pros-cons-card" style="background: var(--amber-soft); border-color: var(--amber-border);"><h4 class="ans-heading" style="color: var(--amber);">Consequences of Uncontrolled Stress</h4><ul class="clean-list recallable"><li><strong>Physical:</strong> Headaches, BP, weak immunity, heart risk, poor sleep.</li><li><strong>Mental:</strong> Anxiety, irritation, memory loss, burnout, depression.</li><li><strong>Work Impact:</strong> More errors, absenteeism, conflicts &amp; low output.</li></ul></div>
+              </div>
+              <div class="q-grid-2-wide mt-1">
+                <div class="answer-block">
+                  <h4 class="ans-heading">Role of Meditation &amp; Pranayama</h4>
+                  <ul class="clean-list recallable">
+                    <li><strong>Pranayama (Yogic Breath Control):</strong> Deep, rhythmic breathing calms the nervous system, lowers stress hormones, and boosts oxygen to the brain. <em>Examples:</em> <strong>Anulom-Vilom</strong> (balance), <strong>Bhramari</strong> (calms anxiety), <strong>Deep Belly Breathing</strong>.</li>
+                    <li><strong>Meditation (Dhyana):</strong> Quietly focusing attention on the breath or a mantra slows racing thoughts, builds emotional stability, sharpens concentration, and improves sleep &amp; decision-making.</li>
+                    <li><strong>Long-term Workplace Benefit:</strong> Just 10–15 minutes daily keeps employees calm, patient, creative, and resilient even during tough deadlines!</li>
+                  </ul>
+                </div>
+                <div class="diagram-box">
+                  <div class="diagram-title">Stress → Calm Recovery Loop</div>
+                  <svg class="iks-svg recallable" viewBox="0 0 250 165" role="img" aria-label="Cycle showing stress triggers, Pranayama and Meditation, leading to calm mind and better performance">
+                    <rect x="16" y="16" width="96" height="44" rx="9" fill="#feecec" stroke="#b91c1c" />
+                    <text x="64" y="35" text-anchor="middle" font-size="8.5" font-weight="800" fill="#b91c1c">Stress Triggers</text>
+                    <text x="64" y="48" text-anchor="middle" font-size="7" fill="currentColor">Deadlines, Anxiety</text>
+                    <line x1="112" y1="38" x2="138" y2="38" stroke="currentColor" stroke-width="1.8" />
+                    <rect x="138" y="16" width="96" height="44" rx="9" fill="#fef3e0" stroke="#b45309" />
+                    <text x="186" y="35" text-anchor="middle" font-size="8.5" font-weight="800" fill="#b45309">Pranayama</text>
+                    <text x="186" y="48" text-anchor="middle" font-size="7" fill="currentColor">Deep Breath Control</text>
+                    <line x1="186" y1="60" x2="186" y2="96" stroke="currentColor" stroke-width="1.8" />
+                    <rect x="138" y="96" width="96" height="44" rx="9" fill="#e6f5f3" stroke="#0f766e" />
+                    <text x="186" y="115" text-anchor="middle" font-size="8.5" font-weight="800" fill="#0f766e">Meditation</text>
+                    <text x="186" y="128" text-anchor="middle" font-size="7" fill="currentColor">Calm Focus (Dhyana)</text>
+                    <line x1="138" y1="118" x2="112" y2="118" stroke="currentColor" stroke-width="1.8" />
+                    <rect x="16" y="96" width="96" height="44" rx="9" fill="#eaf8ef" stroke="#15803d" />
+                    <text x="64" y="115" text-anchor="middle" font-size="8.5" font-weight="800" fill="#15803d">Well-Being</text>
+                    <text x="64" y="128" text-anchor="middle" font-size="7" fill="currentColor">Health &amp; Better Work</text>
+                  </svg>
+                </div>
+              </div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>Pranayama and meditation are free, natural, and scientifically proven tools from IKS that protect mental health and help professionals stay peaceful and productive.</p></div>
+            </div>
+          </article>
+
+          <!-- Q10 -->
+          <article class="q-card searchable" id="q10" data-q="10" data-keywords="q10 personality development life skills indian tradition confidence motivation self discipline character building panchakosha gunas">
+            <div class="q-card-header" data-toggle-q="10">
+              <label class="q-check" onclick="event.stopPropagation()"><input type="checkbox" class="done-checkbox" data-q-check="10" /><span class="checkmark"></span></label>
+              <div class="q-head-main">
+                <div class="q-meta"><span class="q-number-pill">Q10</span><span class="mark-pill">Full Answer</span></div>
+                <h3 class="q-title">Explain personality development and life skills in Indian tradition. Discuss the importance of confidence, motivation, self-discipline and character building.</h3>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+            <div class="q-card-body">
+              <div class="answer-block">
+                <h4 class="ans-heading">Personality Development in Indian Tradition</h4>
+                <p class="ans-intro recallable">
+                  Unlike modern views that focus only on outward looks or smooth English, Indian tradition views personality as <strong>inner + outer growth</strong> — developing all five layers (<em>Panchakosha</em>: physical, energy/breath, mind, wisdom, and bliss) and building <strong>Sattvic qualities</strong> (calmness, truth, kindness, clarity) over laziness (<em>Tamas</em>) or restless greed (<em>Rajas</em>).
+                </p>
+              </div>
+              <div class="types-grid recallable">
+                <div class="type-item"><strong>1. Confidence (Atmavishwas)</strong><p>Believing calmly in your abilities without arrogance. Swami Vivekananda taught: <em>"All power is within you."</em> Builds courage to speak up, lead, and recover from failure.</p></div>
+                <div class="type-item"><strong>2. Motivation (Prerna)</strong><p>Inner drive to work with energy and purpose. Inspired by the Gita's <em>Karma Yoga</em> — focus deeply on honest effort without getting paralysed by fear of results.</p></div>
+                <div class="type-item"><strong>3. Self-Discipline (Atma-Sanyam)</strong><p>Controlling habits, time, anger, and distractions. Consistency beats talent when building study routines, fitness, and career success.</p></div>
+                <div class="type-item"><strong>4. Character Building (Charitra Nirman)</strong><p>Honesty, humility, respect, compassion, and keeping promises. Degrees get you hired; <strong>character earns lifelong trust and leadership</strong>.</p></div>
+              </div>
+              <div class="example-box mt-1 recallable"><span class="ex-label">Key Traditional Life Skills</span><p><strong>Time discipline (Dinacharya)</strong> • <strong>Mindful listening</strong> • <strong>Service (Seva)</strong> • <strong>Gratitude</strong> • <strong>Respect for elders &amp; nature</strong> • <strong>Calmness in ups &amp; downs (Samatva)</strong>.</p></div>
+              <div class="conclusion-box mt-1 recallable"><span class="con-label">Conclusion</span><p>Indian tradition teaches that true personality shines from within. Building confidence, purpose-driven motivation, self-discipline, and strong character creates successful professionals and noble human beings.</p></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section searchable" id="study-plan" data-keywords="study plan timer">
+        <div class="section-header"><span class="section-tag">Smart Schedule</span><h2>⏰ Study Plan &amp; Focus Timer</h2></div>
+        <div class="table-wrap card-table">
+          <table class="data-table plan-table">
+            <thead><tr><th style="width:44px">Done</th><th>Time</th><th>Questions</th><th style="width:120px; text-align:right">Timer</th></tr></thead>
+            <tbody>
+              <tr><td><input type="checkbox" class="plan-check" data-plan="p1" /></td><td><span class="time-pill">35 min</span></td><td><strong>Q1, Q2</strong> — IKS Meaning, Scope &amp; Sources</td><td style="text-align:right"><button class="btn-tiny start-timer-btn" data-mins="35" data-label="Q1 &amp; Q2">▶ 35m</button></td></tr>
+              <tr><td><input type="checkbox" class="plan-check" data-plan="p2" /></td><td><span class="time-pill">35 min</span></td><td><strong>Q3, Q4</strong> — Purusharthas, Raja-Dharma &amp; Lokasangraha</td><td style="text-align:right"><button class="btn-tiny start-timer-btn" data-mins="35" data-label="Q3 &amp; Q4">▶ 35m</button></td></tr>
+              <tr><td><input type="checkbox" class="plan-check" data-plan="p3" /></td><td><span class="time-pill">40 min</span></td><td><strong>Q5, Q6</strong> — Epics Leadership &amp; Arthashastra</td><td style="text-align:right"><button class="btn-tiny start-timer-btn" data-mins="40" data-label="Q5 &amp; Q6">▶ 40m</button></td></tr>
+              <tr><td><input type="checkbox" class="plan-check" data-plan="p4" /></td><td><span class="time-pill">30 min</span></td><td><strong>Q7, Q8</strong> — Sangha &amp; Workplace Relationships</td><td style="text-align:right"><button class="btn-tiny start-timer-btn" data-mins="30" data-label="Q7 &amp; Q8">▶ 30m</button></td></tr>
+              <tr><td><input type="checkbox" class="plan-check" data-plan="p5" /></td><td><span class="time-pill">35 min</span></td><td><strong>Q9, Q10</strong> — Stress, Pranayama &amp; Life Skills</td><td style="text-align:right"><button class="btn-tiny start-timer-btn" data-mins="35" data-label="Q9 &amp; Q10">▶ 35m</button></td></tr>
+              <tr><td><input type="checkbox" class="plan-check" data-plan="p6" /></td><td><span class="time-pill morning-pill">Final 15m</span></td><td><strong>Flashcards + Sanskrit Terms Drill</strong></td><td style="text-align:right"><button class="btn-tiny start-timer-btn" data-mins="15" data-label="IKS Quick Drill">▶ 15m</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section searchable" id="memory-tricks" data-keywords="flashcards purusharthas kautilya saptanga sangha dhyana">
+        <div class="section-header"><span class="section-tag">Active Recall • Tap to Flip</span><h2>⚡ Memory Flashcards</h2></div>
+        <div class="flashcard-grid">
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q3</span><strong>4 Purusharthas</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">D • A • K • M</span><small>Dharma • Artha • Kama • Moksha</small></div></div></button>
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q4</span><strong>Lokasangraha</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">Social Welfare</span><small>Selfless action for society (Gita)</small></div></div></button>
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q6</span><strong>Arthashastra Author</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">Kautilya (Chanakya)</span><small>4th century BCE • Treasury first</small></div></div></button>
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q6</span><strong>Taxation Rule</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">Honeybee Principle</span><small>Collect gently without harm</small></div></div></button>
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q7</span><strong>Meaning of Sangha</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">United Community</span><small>Consensus, equality &amp; shared rules</small></div></div></button>
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q9</span><strong>Breath Control</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">Pranayama</span><small>Anulom-Vilom • Bhramari</small></div></div></button>
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q10</span><strong>3 Gunas</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">Sattva • Rajas • Tamas</span><small>Calm • Active • Lazy</small></div></div></button>
+          <button type="button" class="flashcard"><div class="fc-inner"><div class="fc-front"><span class="fc-cat">Q1</span><strong>World Is One Family</strong><small>Tap to reveal</small></div><div class="fc-back"><span class="fc-code">Vasudhaiva Kutumbakam</span><small>Global harmony &amp; unity</small></div></div></button>
+        </div>
+      </section>
+
+      <section class="section searchable" id="exam-tips" data-keywords="exam tips">
+        <div class="final-card">
+          <span class="section-tag tag-light">✍️ High-Scoring Presentation</span>
+          <h2>Full Marks lane ke 5 Smart Tips:</h2>
+          <ol class="top-5-list">
+            <li><strong>Sanskrit terms bracket mein likh kar underline karo</strong> — jaise <em>Dharma, Lokasangraha, Sangha, Ahimsa, Atma-Sanyam.</em></li>
+            <li><strong>Q3 (Purusharthas) &amp; Q2 (IKS Sources) mein chhota diagram zaroor banao</strong>.</li>
+            <li><strong>Har answer mein 1 modern corporate link jodo</strong> (e.g., Ratan Tata for Lokasangraha, CSR, audits, mindfulness).</li>
+            <li><strong>Q5 mein table format use karo</strong> — Shri Rama, Hanuman, Krishna, Yudhishthira, Arjuna.</li>
+            <li><strong>Clean headings + Intro + Conclusion</strong> se 2.5–3.5 pages aaram se cover ho jayenge.</li>
+          </ol>
+          <button type="button" class="btn-white" id="openCheatSheetFooter">Open 2-Page Cheat Sheet (Print / PDF)</button>
+        </div>
+      </section>
+
+      <footer class="page-footer"><p>All the best for Indian Knowledge System (IKS)! 🪔</p></footer>
+    </main>
+  </div>
+
+  <div class="cheat-modal" id="cheatModal" hidden aria-modal="true" role="dialog" aria-labelledby="cheatModalTitle">
+    <div class="cheat-shell">
+      <div class="cheat-toolbar no-print">
+        <div><h2 id="cheatModalTitle">IKS — 2-Page Revision Cheat Sheet</h2><p class="muted">All 10 questions condensed for quick revision or PDF print.</p></div>
+        <div class="cheat-btns"><button type="button" class="btn-primary" id="printCheatBtn">🖨 Print / Save PDF</button><button type="button" class="icon-btn" id="closeCheatBtn">&times;</button></div>
+      </div>
+      <div class="cheat-paper">
+        <div class="cheat-header"><h1>Indian Knowledge System (IKS) — Cheat Sheet</h1><p>Easy English • Sanskrit Terms • Modern Links • All 10 Questions</p></div>
+        <div class="cheat-cols">
+          <div class="cs-box"><h3>Q1. IKS Meaning &amp; Relevance</h3><p>Traditional Indian sciences, philosophy, Ayurveda, Yoga, maths, Arthashastra, arts. Modern value: mental peace, ethics, sustainability, NEP 2020.</p></div>
+          <div class="cs-box"><h3>Q2. Sources &amp; Traditions</h3><p>4 Vedas, Upanishads/Gita, Epics, Shastras (Arthashastra, Charaka, Yoga Sutras), Buddhist/Jain, Guru–Shishya oral tradition.</p></div>
+          <div class="cs-box"><h3>Q3. Purusharthas</h3><p><strong>Dharma</strong> (ethics base) + <strong>Artha</strong> (honest wealth) + <strong>Kama</strong> (balanced joy) → <strong>Moksha</strong> (inner freedom).</p></div>
+          <div class="cs-box"><h3>Q4. Raja-Dharma &amp; Lokasangraha</h3><p><strong>Raja-Dharma:</strong> fair duty &amp; protection. <strong>Lokasangraha:</strong> selfless work for society's welfare (Gita) → ethical/servant leadership.</p></div>
+          <div class="cs-box"><h3>Q5. Epics Leadership</h3><p><strong>Rama</strong> (ethics), <strong>Hanuman</strong> (ownership), <strong>Krishna</strong> (strategy/coach), <strong>Yudhishthira</strong> (justice), <strong>Arjuna</strong> (focus/learning).</p></div>
+          <div class="cs-box"><h3>Q6. Arthashastra (Kautilya)</h3><p>Treasury first, honeybee tax, strict audits, anti-corruption, Saptanga (7 pillars), cost-benefit &amp; risk backup.</p></div>
+          <div class="cs-box"><h3>Q7. Teamwork &amp; Sangha</h3><p>Shared goal + joint ownership. <strong>Sangha:</strong> consensus, equality, Vinaya discipline, ego-free collaboration.</p></div>
+          <div class="cs-box"><h3>Q8. Workplace Relationships</h3><p>Cooperation (Sahayoga), Empathy (Karuna), Respect (Sammana), Conflict Resolution (Samvada) + Ahimsa/Satya.</p></div>
+          <div class="cs-box"><h3>Q9. Stress &amp; Pranayama</h3><p>Causes: deadlines, insecurity, digital overload. Effects: health/burnout. <strong>Pranayama</strong> (Anulom-Vilom, Bhramari) &amp; <strong>Dhyana</strong> calm mind.</p></div>
+          <div class="cs-box"><h3>Q10. Personality &amp; Life Skills</h3><p>Inner + outer growth (Panchakosha, Sattva). Confidence (Atmavishwas), Motivation (Karma Yoga), Self-discipline, Character.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (() => {
+      const STORAGE_KEY = 'iks_exam_prep_v1';
+      let state = loadState();
+      function loadState() {
+        try { const s = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); return { theme: s.theme === 'dark' ? 'dark' : 'light', doneQ: s.doneQ || {}, donePlan: s.donePlan || {} }; }
+        catch { return { theme: 'light', doneQ: {}, donePlan: {} }; }
+      }
+      function saveState() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {} }
+      let toastTimer = null; const toastEl = document.getElementById('toast');
+      function showToast(msg) { toastEl.textContent = msg; toastEl.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200); }
+      const html = document.documentElement;
+      function applyTheme(t) { html.setAttribute('data-theme', t); state.theme = t; saveState(); }
+      applyTheme(state.theme);
+      document.getElementById('themeToggle').addEventListener('click', () => applyTheme(state.theme === 'dark' ? 'light' : 'dark'));
+
+      const sidebar = document.getElementById('sidebar'), overlay = document.getElementById('sidebarOverlay');
+      function closeSidebar() { sidebar.classList.remove('open'); overlay.classList.remove('open'); }
+      document.getElementById('menuBtn').addEventListener('click', () => { sidebar.classList.add('open'); overlay.classList.add('open'); });
+      document.getElementById('sidebarClose').addEventListener('click', closeSidebar);
+      overlay.addEventListener('click', closeSidebar);
+      document.querySelectorAll('.sidebar .nav-link').forEach((l) => l.addEventListener('click', () => { if (window.innerWidth <= 1024) closeSidebar(); }));
+
+      function updateProgressUI() {
+        let done = 0;
+        for (let i = 1; i <= 10; i++) {
+          const ok = !!state.doneQ[i]; if (ok) done++;
+          document.getElementById(`q${i}`)?.classList.toggle('is-done', ok);
+          const cb = document.querySelector(`[data-q-check="${i}"]`); if (cb) cb.checked = ok;
+          document.querySelector(`.nav-q[data-q="${i}"]`)?.classList.toggle('is-done', ok);
+        }
+        document.getElementById('progressCount').textContent = `${done} / 10`;
+        document.getElementById('progressFill').style.width = `${done * 10}%`;
+        document.getElementById('progressBar').setAttribute('aria-valuenow', String(done));
+        document.getElementById('progressHint').textContent = done === 0 ? 'Mark each question done as you revise.' : done < 10 ? 'Great progress! Keep going 💪' : 'All 10 questions ready! 🎉';
+        document.querySelectorAll('.plan-check').forEach((cb) => { cb.checked = !!state.donePlan[cb.dataset.plan]; });
+      }
+      document.querySelectorAll('.done-checkbox').forEach((cb) => cb.addEventListener('change', (e) => { state.doneQ[e.target.dataset.qCheck] = e.target.checked; saveState(); updateProgressUI(); if (e.target.checked) showToast(`Q${e.target.dataset.qCheck} marked ready ✓`); }));
+      document.querySelectorAll('.plan-check').forEach((cb) => cb.addEventListener('change', (e) => { state.donePlan[e.target.dataset.plan] = e.target.checked; saveState(); }));
+      document.getElementById('resetProgressBtn').addEventListener('click', () => { if (confirm('Reset all checkmarks?')) { state.doneQ = {}; state.donePlan = {}; saveState(); updateProgressUI(); showToast('Progress cleared.'); } });
+      updateProgressUI();
+
+      document.querySelectorAll('[data-toggle-q]').forEach((h) => h.addEventListener('click', () => document.getElementById(`q${h.dataset.toggleQ}`)?.classList.toggle('is-collapsed')));
+      document.getElementById('expandAllBtn').addEventListener('click', () => document.querySelectorAll('.q-card').forEach((c) => c.classList.remove('is-collapsed')));
+      document.getElementById('collapseAllBtn').addEventListener('click', () => document.querySelectorAll('.q-card').forEach((c) => c.classList.add('is-collapsed')));
+
+      const searchInput = document.getElementById('searchInput'), searchClear = document.getElementById('searchClear'), searchBanner = document.getElementById('searchBanner');
+      function runSearch(raw) {
+        const q = raw.trim().toLowerCase(); searchClear.hidden = !q;
+        const qCards = document.querySelectorAll('.q-card'), secs = document.querySelectorAll('section.searchable');
+        if (!q) { qCards.forEach((e) => e.classList.remove('search-hidden')); secs.forEach((e) => e.classList.remove('search-hidden')); searchBanner.hidden = true; return; }
+        let qHits = 0, sHits = 0;
+        qCards.forEach((c) => { const hit = (`${c.dataset.keywords || ''} ${c.textContent}`).toLowerCase().includes(q); c.classList.toggle('search-hidden', !hit); if (hit) { qHits++; c.classList.remove('is-collapsed'); } });
+        secs.forEach((s) => { const hit = (`${s.dataset.keywords || ''} ${s.textContent}`).toLowerCase().includes(q); s.classList.toggle('search-hidden', !hit); if (hit) sHits++; });
+        searchBanner.hidden = false; document.getElementById('searchResultText').textContent = `Showing ${qHits} question(s) and ${sHits} section(s) matching "${raw.trim()}"`;
+      }
+      searchInput.addEventListener('input', (e) => runSearch(e.target.value));
+      function resetSearch() { searchInput.value = ''; runSearch(''); searchInput.focus(); }
+      searchClear.addEventListener('click', resetSearch); document.getElementById('clearSearchBanner').addEventListener('click', resetSearch);
+
+      const recallToggle = document.getElementById('recallToggle'), recallBanner = document.getElementById('recallBanner');
+      function setRecall(on) {
+        document.body.classList.toggle('recall-mode', on); recallToggle.classList.toggle('is-active', on); recallBanner.hidden = !on;
+        if (!on) document.querySelectorAll('.recallable.revealed').forEach((e) => e.classList.remove('revealed'));
+        else { document.querySelectorAll('.q-card').forEach((c) => c.classList.remove('is-collapsed')); showToast('Recall Mode ON — click blurred blocks to peek!'); }
+      }
+      recallToggle.addEventListener('click', () => setRecall(!document.body.classList.contains('recall-mode')));
+      document.getElementById('exitRecallBtn').addEventListener('click', () => setRecall(false));
+      document.addEventListener('click', (e) => { if (document.body.classList.contains('recall-mode')) { const blk = e.target.closest('.recallable'); if (blk) blk.classList.toggle('revealed'); } });
+
+      document.querySelectorAll('.flashcard').forEach((fc) => fc.addEventListener('click', () => fc.classList.toggle('is-flipped')));
+
+      const fTimer = document.getElementById('floatingTimer'), tDisp = document.getElementById('timerDisplay'), tPause = document.getElementById('timerPauseBtn');
+      let tId = null, rem = 0, paused = false;
+      function renderT() { tDisp.textContent = `${String(Math.floor(rem/60)).padStart(2,'0')}:${String(rem%60).padStart(2,'0')}`; }
+      function stopT() { clearInterval(tId); tId = null; paused = false; fTimer.hidden = true; tPause.textContent = 'Pause'; }
+      document.querySelectorAll('.start-timer-btn').forEach((b) => b.addEventListener('click', () => {
+        stopT(); rem = Number(b.dataset.mins) * 60; document.getElementById('timerLabel').textContent = b.dataset.label; fTimer.hidden = false; renderT();
+        tId = setInterval(() => { if (paused) return; rem--; if (rem <= 0) { stopT(); showToast(`⏰ Time's up for ${b.dataset.label}!`); return; } renderT(); }, 1000);
+        showToast(`Started ${b.dataset.mins}m timer`);
+      }));
+      tPause.addEventListener('click', () => { paused = !paused; tPause.textContent = paused ? 'Resume' : 'Pause'; });
+      document.getElementById('timerStopBtn').addEventListener('click', stopT);
+
+      const cheatModal = document.getElementById('cheatModal');
+      function openCheat() { cheatModal.hidden = false; document.body.style.overflow = 'hidden'; }
+      function closeCheat() { cheatModal.hidden = true; document.body.style.overflow = ''; }
+      document.getElementById('cheatSheetBtn').addEventListener('click', openCheat);
+      document.getElementById('openCheatSheetFooter').addEventListener('click', openCheat);
+      document.getElementById('closeCheatBtn').addEventListener('click', closeCheat);
+      cheatModal.addEventListener('click', (e) => { if (e.target === cheatModal) closeCheat(); });
+      document.getElementById('printCheatBtn').addEventListener('click', () => window.print());
+      document.addEventListener('keydown', (e) => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); searchInput.focus(); } else if (e.key === 'Escape' && !cheatModal.hidden) closeCheat(); });
+    })();
+  </script>
+</body>
+</html>
